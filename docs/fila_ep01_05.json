@@ -1,0 +1,564 @@
+[
+ {
+  "tipo": "cena",
+  "ep": 1,
+  "nome": "N2_griot_nova.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/N2_griot_nova.png",
+  "prompt": "Pátio de aldeia iorubá ao entardecer, sob uma grande árvore de folhas largas; céu laranja e rosado, sol baixo à direita ao fundo, casas de barro com telhado de palha. No centro-esquerda do quadro, uma avó idosa de pele marrom-escura, cabelo branco curto sob um lenço de estampa azul e dourada, sentada num banquinho, gesticulando com a mão aberta para as crianças; rosto sorridente e vivo no terço de cima (y 450 a 750). À frente dela, sentadas numa esteira de palha, cinco crianças de roupas coloridas olhando para ela com olhos grandes; ao fundo, um casal de pé sob a árvore. Luz dourada de fim de tarde vinda da direita. Canto inferior direito: só esteira e chão de terra liso. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas. Sem referência de orixá (personagens de cenário).",
+  "referencias": [],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: menina no canto da Libras; 2a ok (6 crianças em vez de 5, aceitável: figurantes)"
+ },
+ {
+  "tipo": "cena",
+  "ep": 1,
+  "nome": "N4_recebendo.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/N4_recebendo.png",
+  "prompt": "Pátio de nuvens do Orum ao amanhecer dourado: piso de nuvens espessas e luminosas, três pilares de pedra clara com grafismos de triângulos e losangos, cada um amarrado por pano branco que esvoaça, céu lilás e dourado com raios de sol descendo do alto esquerdo. No centro-esquerda, corpo inteiro (pés em y ~1650, cabeça em y 450 a 650), Obatalá em pé, de frente, levemente voltado para a luz: ancião alto, ereto, pele marrom-escura, barba curta branca, todo de branco e prata: adê alto de contas brancas com pomba no topo e chorão fino de contas brancas e de cristal, espaçado e translúcido, até o nariz, olhos legíveis; bata de manga curta, saia de pregas e manto branco; três voltas de contas brancas; braceletes de prata; opaxorô prateado com pomba na mão direita, ponta no chão; mão esquerda aberta, palma para cima, à altura do ombro. Luz dourada de recorte nas bordas do pano. Canto inferior direito: só nuvem lisa. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png` (conferir adê com chorão fino, opaxorô na mão direita, tudo branco e prata, contas, braceletes).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 1,
+  "nome": "N5_recebendo_mao.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/N5_recebendo_mao.png",
+  "prompt": "Plano médio de Obatalá da cintura para cima, no mesmo pátio de nuvens, no centro-esquerda (rosto em y 450 a 700, no terço de cima), o rosto voltado para cima, sereno, de olhos legíveis através do chorão fino; todo de branco e prata, adê com pomba, 3 voltas de contas brancas, braceletes de prata; opaxorô prateado na mão direita (à esquerda do quadro, de pé, com a pomba no alto); a mão esquerda aberta, palma para cima, à altura do ombro, recebendo um feixe de luz dourada vinda do alto. Fundo: pilar de pedra e pano branco desfocados, nuvens douradas. Espaço livre acima da mão aberta para os objetos (cels) descerem. Canto inferior direito: só pano branco liso e nuvem. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cel",
+  "ep": 1,
+  "nome": "C_obatala_andando.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/C_obatala_andando.png",
+  "prompt": "",
+  "obs": "Prompt não está explícito: montar pela decupagem do episódio (procure o nome do arquivo) como folha/cel em fundo cinza liso #808080, corpo inteiro, a partir da folha do personagem.",
+  "referencias": [],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "cel; alpha em C_obatala_andando_alpha.png"
+ },
+ {
+  "tipo": "cena",
+  "ep": 1,
+  "nome": "N7_olhar_mar.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/N7_olhar_mar.png",
+  "prompt": "Obatalá de costas, em pé na borda de um penhasco de nuvens douradas, olhando para um mar azul-profundo muito vasto sob um céu de raios dourados e nuvens rosadas; ele no centro-esquerda do quadro, corpo inteiro de costas (cabeça em y 700 a 900), todo de branco e prata: manto branco ao vento, adê alto de contas brancas com pomba (visto de trás, com o chorão fino caindo pelas costas), 3 voltas de contas visíveis no pescoço, bracelete de prata, opaxorô prateado com pomba na mão direita, ponta no chão. Rastro de sol brilhando na água ao fundo. Uma corrente dourada, fina, descendo da borda até a água, à direita do quadro. Canto inferior direito: só água azul e brilhos suaves. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png` (vista de trás: adê, manto, cajado na mão direita).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "corrente fina passa na borda esquerda do canto da Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 1,
+  "nome": "N8_festa_orum.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/N8_festa_orum.png",
+  "prompt": "Festa em um terraço de nuvens do Orum ao pôr do sol: tecidos coloridos pendurados em guirlandas, lanternas acesas, mesas de madeira baixas com cestos de frutas (abacaxi, banana, manga, batata-doce) e tigelas de comida, grandes cabaças e potes de barro com vinho de palma branco e espumoso em primeiro plano (embaixo, à esquerda e centro), tambores deitados à direita. Pessoas do Orum alegres, de roupas coloridas e estampadas, brindando em copos e rindo, em grupos no centro e ao fundo (sem Obatalá). Cenário de nuvens douradas e arcos de pedra ao fundo, sol baixo. Canto inferior direito: potes e chão lisos, sem rostos. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas. Sem referência de orixá.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "gerado sem ligar C_obatala (cena sem Obatalá)"
+ },
+ {
+  "tipo": "cena",
+  "ep": 1,
+  "nome": "N9_tentado.png",
+  "arquivo": "episodios/ep01/anime80/arte/cenarios/N9_tentado.png",
+  "prompt": "Close de Obatalá do peito para cima, no lado esquerdo e centro do quadro, de três quartos, olhando de lado para a direita e para o alto com um meio sorriso sereno e hesitante; rosto no terço de cima (y 450 a 750), os olhos legíveis através do chorão fino do adê. Todo de branco e prata: adê alto de contas brancas com pomba no topo, 3 voltas de contas brancas, braceletes de prata, manto branco. À esquerda, o opaxorô prateado com pomba e sininhos segurado pela mão direita dele. Ao fundo, desfocados, lanternas douradas e tecidos coloridos da festa e um céu azul-turquesa com nuvens. Luz dourada de recorte nas bordas. O alto do quadro (y 250 a 700) com céu calmo para a cartela. Canto inferior direito: só pano branco liso. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "lanternas desfocadas no fundo do canto da Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N1_festa_obatala.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N1_festa_obatala.png",
+  "prompt": "Festa num terraço de nuvens do Orum ao pôr do sol dourado: guirlandas de tecidos coloridos, lanternas acesas, mesas baixas com frutas e comida, grandes cabaças com vinho de palma branco e espumoso. No centro-esquerda, sentado numa esteira, Obatalá (corpo até os joelhos, rosto em y 450 a 700), ancião alto e digno todo de branco e prata: adê alto de contas brancas com pomba no topo e chorão fino e translúcido de contas brancas e de cristal, olhos legíveis; bata e manto brancos, 3 voltas de contas brancas, braceletes de prata; o opaxorô prateado com pomba encostado de pé a uma coluna ao lado dele, já fora da mão; ele recebe com a mão direita um pequeno copo de cabaça com vinho de palma de uma pessoa de cabeça baixa, de costas, na borda do quadro, com sorriso sereno. Em volta, gente do Orum de roupas coloridas, rindo e brindando; tambores à direita ao fundo. Canto inferior direito: só chão e potes lisos, sem rostos. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N2_obatala_dorme.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N2_obatala_dorme.png",
+  "prompt": "O mesmo terraço do Orum, já quase vazio, luz de fim de tarde dourada e rosada. No centro-esquerda, Obatalá sentado no chão encostado a uma coluna de pedra clara, de cabeça baixa, de olhos fechados, adormecido, mãos soltas no colo; todo de branco e prata: adê alto de contas brancas com pomba e chorão fino que pende para a frente, 3 voltas de contas brancas, braceletes de prata; o opaxorô encostado de pé à coluna ao lado dele; um copo de cabaça vazio no chão. Ao lado dele no chão (centro-direita, y ~1250), uma concha espiral grande creme com listras marrons, cheia de terra escura. Luz dourada suave sobre a concha. Canto inferior direito: só chão liso e nuvem baixa. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N3_oduduwa_concha.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N3_oduduwa_concha.png",
+  "prompt": "Terraço do Orum no fim da tarde, luz dourada. Em primeiro plano no centro-esquerda, Oduduwa em pé, corpo inteiro (pés em y ~1700, rosto em y 450 a 700), de frente, queixo erguido, olhar firme para a frente e para baixo: homem forte e atlético de ombros largos, pele marrom-escura, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada sob o adê cônico alto de contas brancas com desenhos de triângulo em cristal, três pombinhas brancas (topo e laterais) e chorão fino e translúcido de contas brancas, olhos legíveis; torso nu, pano branco cruzado do ombro à cintura, pano de cintura longo branco com nó, 3 voltas de contas brancas e de cristal, braçadeiras e braceletes de prata, descalço. Nas duas mãos, à frente do peito, a concha espiral creme com listras marrons cheia de terra escura. Uma galinha branca com cinco dedos nos pés (bem visível), de pé a seus pés, e uma corrente dourada que desce do céu, presa ao alto à esquerda do quadro. Ao fundo, à esquerda e pequeno, Obatalá adormecido de branco encostado à coluna, opaxorô ao lado. Canto inferior direito: só chão e nuvem lisas. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referências ligadas: Oduduwa → `C_oduduwa.png` (adê cônico com 3 pombinhas e chorão fino, branco e prata, concha nas duas mãos); Obatalá ao fundo → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png",
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N4_descida_corrente.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N4_descida_corrente.png",
+  "prompt": "Céu azul-claro e dourado, nuvens douradas e raios de luz no alto; uma grande corrente de ouro desce reta do alto ao centro do quadro até o mar azul brilhante lá embaixo (horizonte em y ~1650, sol baixo e luminoso). Oduduwa desce de cabeça para cima, agarrado à corrente com a mão esquerda no alto e os pés nos elos, corpo no centro do quadro (rosto em y 500 a 800): adê cônico de contas brancas com três pombinhas e chorão fino, cabeça raspada, linhas de Ifé, torso nu, pano branco cruzado voando ao vento, pano de cintura branco, contas brancas e de cristal, braçadeiras de prata; com a mão direita, segura junto ao peito a galinha branca; a concha espiral com terra presa na cintura por um pano branco. Expressão firme e decidida. Canto inferior direito: só mar e céu. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Oduduwa → `C_oduduwa.png` (tudo branco e prata, nunca terracota).",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: cidade na praia (a terra ainda não existe)"
+ },
+ {
+  "tipo": "cel",
+  "ep": 2,
+  "nome": "C_oduduwa_corrente.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/C_oduduwa_corrente.png",
+  "prompt": "",
+  "obs": "Prompt não está explícito: montar pela decupagem do episódio (procure o nome do arquivo) como folha/cel em fundo cinza liso #808080, corpo inteiro, a partir da folha do personagem.",
+  "referencias": [],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "cel; alpha em C_oduduwa_corrente_alpha.png; concha com textura meio trançada"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N6_terra_cai.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N6_terra_cai.png",
+  "prompt": "Visto de baixo para cima e de lado: as mãos fortes e marrom-escuras de Oduduwa, com braçadeiras de prata nos braços, inclinando a concha espiral creme com listras marrons de cima para baixo no centro-esquerda do quadro (concha em y 500 a 900); um fio largo de terra escura e dourada cai da concha em direção ao mar azul e brilhante, que ocupa o terço de baixo; ao tocar a água, a terra faz um pequeno anel de espuma e luz. Parte do braço, do pano branco cruzado e do queixo de Oduduwa na borda superior, rosto fora do centro; a corrente dourada visível à direita, descendo. Céu azul e dourado. Canto inferior direito: só mar e brilhos. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Oduduwa → `C_oduduwa.png` (concha, braçadeiras, branco e prata).",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: cidade na beira do mar e concha parecendo cesto"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N7_galinha_cisca.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N7_galinha_cisca.png",
+  "prompt": "Vista de cima e de frente de uma pequena ilha recém-nascida de terra escura e quente cercada por mar azul e brilhante, com a luz do sol dourada vinda do alto. No centro do quadro (y 1050 a 1400), uma galinha branca de cinco dedos nos pés ciscando com força, torrões de terra voando; a terra vai se alargando em anéis ao redor dela. Ao fundo à esquerda, bem pequeno, Oduduwa em pé na ponta da corrente dourada, ereto, de branco e prata com o adê cônico de três pombinhas, olhando a galinha com os braços cruzados à frente; a corrente sobe ao céu. Canto inferior direito: só mar e brilhos. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Oduduwa → `C_oduduwa.png` (só para a figura pequena ao fundo).",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: castelo na ilha recém-nascida"
+ },
+ {
+  "tipo": "cena",
+  "ep": 2,
+  "nome": "N9_obatala_dorme_close.png",
+  "arquivo": "episodios/ep02/anime80/arte/cenarios/N9_obatala_dorme_close.png",
+  "prompt": "Close de Obatalá adormecido, do peito para cima, no centro-esquerda do quadro, cabeça levemente tombada para o lado, olhos fechados, expressão serena, rosto no terço de cima (y 450 a 750); o chorão fino do adê cai para a frente deixando os olhos e a boca legíveis; todo branco e prata: adê alto de contas brancas com pomba, 3 voltas de contas brancas, braceletes de prata, barba curta branca; o opaxorô prateado com pomba ao lado, encostado. Luz dourada suave que pulsa pela esquerda, nuvens douradas ao fundo; o alto do quadro (y 250 a 700) calmo, para a cartela. Canto inferior direito: só pano branco liso. Estilo anime de TV dos anos 80, cel shading, traço limpo, cores quentes e luminosas. Referência ligada: Obatalá → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B1_obatala_orum.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B1_obatala_orum.png",
+  "prompt": "O Orum: um pátio vasto de nuvens brancas e piso de luz dourada pálida, sob um céu de manhã eterna, rosa-claro e dourado, com raios suaves. Obatalá em pé, de frente, corpo inteiro, no centro-esquerda do quadro (x 200 a 640, pé em y ~1500), peso nas duas pernas, opaxorô vertical na mão direita com a ponta apoiada, mão esquerda aberta com a palma para cima à altura do ombro, olhar sereno e alto; o rosto com o chorão no terço de cima (y 420 a 700). Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita. Pombas brancas pequenas voando ao longe.  Composição vertical 9:16; o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png` (conferir adê com chorão fino, contas, braceletes de prata, opaxorô com pomba na mão direita).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: colunas clássicas ao fundo"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B2_rosto.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B2_rosto.png",
+  "prompt": "Plano vertical longo de Obatalá da cintura para cima, de frente, ligeiramente de três quartos: embaixo, as pregas amplas do manto e da bata branca ocupando o terço de baixo e o meio (y 1000 a 1700); no meio, as três voltas de contas brancas; no terço de cima o rosto sereno com o adê e o chorão fino (olhos e boca legíveis), rosto em y 420 a 760, olhar tranquilo à frente. Fundo desfocado de céu dourado do Orum. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita; o opaxorô aparece só como haste prateada na borda esquerda do quadro.  Composição vertical 9:16; o manto liso no canto inferior direito, sem objeto. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png` (mesmo adê, chorão, contas e tecido branco).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B3_contas.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B3_contas.png",
+  "prompt": "Close sem rosto (corte logo abaixo da barba) do peito de Obatalá: três voltas longas de contas brancas leitosas pousadas sobre as dobras da bata branca #F8F6EF, uma ponta de braçadeira lisa de prata no canto esquerdo, brilho suave nas contas, luz dourada de recorte, sombras lilás-acinzentadas nas dobras. Fundo desfocado branco e dourado. Todo branco e prata, nenhuma outra cor. As contas ocupam o centro-esquerda (y 500 a 1200).  Composição vertical 9:16; o canto inferior direito é só dobra lisa de pano. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png` (contas, tecido, braceletes).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B4_opaxoro.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B4_opaxoro.png",
+  "prompt": "O opaxorô em plano vertical, subindo pelo quadro: embaixo, à esquerda, a mão direita de Obatalá (pele marrom-escura, braçadeira lisa de prata, manga branca) segurando a haste prateada; a haste sobe pelo centro-esquerda com três níveis de discos em forma de guarda-chuva, sininhos de prata pendurados, e no topo uma pomba branca de asas abertas contra um céu dourado do Orum com nuvens brancas (pomba em y 350 a 600). Metal branco brilhando, luz de recorte dourada. Nada colorido além do dourado da luz.  Composição vertical 9:16; o canto inferior direito é só céu e nuvem lisa. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: opaxorô e mão → `C_obatala.png` (cajado de metal prateado, 3 níveis, sininhos, pomba de asas abertas).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B5_caminhada.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B5_caminhada.png",
+  "prompt": "Obatalá de perfil, andando devagar para a direita ao longo de uma trilha de nuvens firmes e luz dourada na borda do Orum; corpo inteiro no centro-esquerda do quadro (x 130 a 560, pé em y ~1480), passo longo e calmo, manto e saia balançando um pouco, opaxorô na mão direita acompanhando o passo, cabeça erguida e serena, chorão fino balançando; rosto de perfil no terço de cima (y 450 a 700). Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita. Ao fundo o céu dourado e, bem longe e embaixo, as águas azuis.  Composição vertical 9:16; o canto inferior direito é só nuvem e céu. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png` (mesmos adê, cores, opaxorô na mão direita; só a pose muda).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B6_olhar_luz.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B6_olhar_luz.png",
+  "prompt": "Obatalá em três quartos de costas-lado, de pé no centro-esquerda (x 200 a 620), erguendo o rosto para o alto, o opaxorô na mão direita; o rosto parcialmente visível em perfil com o chorão (y 600 a 800). Do alto do quadro desce um feixe largo e suave de luz dourada, sem forma, sem rosto, sem mãos, apenas luz com raios finos e partículas douradas, cercada de nuvens brancas e rosadas (ponto de luz em y 250 a 550). Chão de nuvens douradas. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita.  Composição vertical 9:16; o canto inferior direito é só nuvem e luz suave. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png`; raios e nuvens → `episodios/ep01/anime80/arte/cenarios/B3_luz.png` (só como modelo de luz).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: portão de palácio no canto da Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B7_cabaca_vinho.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B7_cabaca_vinho.png",
+  "prompt": "Primeiro plano: uma cabaça entalhada e um copo de cabaça cheio de vinho de palma (líquido creme-claro leitoso) sobre um pano branco dobrado, em um chão de nuvem dourada, brilho suave na borda, nitidez total, no centro-esquerda do quadro (y 850 a 1300). Ao fundo desfocado, Obatalá em pé e pequeno, de frente, todo de branco, com adê e chorão fino e opaxorô, no terço de cima (y 400 a 800), olhando para a cabaça com serenidade. Céu dourado e rosado. Ninguém bebe e ninguém reza: é só o objeto de uma festa no Orum. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita.  Composição vertical 9:16; o canto inferior direito é só pano e chão liso. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá (desfocado) → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: copo invadia o canto da Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 3,
+  "nome": "B8_olhar_aguas.png",
+  "arquivo": "episodios/ep03/anime80/arte/cenarios/B8_olhar_aguas.png",
+  "prompt": "Obatalá de costas, quase três quartos, de pé na borda do Orum, no centro-esquerda (x 160 a 560, pé em y ~1450), olhando para baixo um mar azul-dourado e suave visto de cima, com nuvens baixas e raios de sol na água; o adê alto com chorão fino visto de trás, o manto e a saia brancos, o opaxorô na mão direita ao lado do corpo. Faixa de céu amplo e calmo no terço de cima (y 250 a 700, espaço para cartela). Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita.  Composição vertical 9:16; o canto inferior direito é só mar e nuvem. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png` (conferir o adê visto de trás).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B1_desperta.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B1_desperta.png",
+  "prompt": "Close do rosto de Obatalá deitado de leve de lado sobre um leito de nuvens brancas do Orum, os olhos se abrindo devagar, olhando para baixo em direção a uma terra pequena e escura vista ao longe, lá no pé do quadro, entre as nuvens; o rosto com o adê e o chorão fino (olhos legíveis através dele), rosto em y 450 a 750, pele marrom-escura, barba curta branca, manto branco e uma volta de contas brancas visíveis, bracelete de prata. O opaxorô encostado nas nuvens ao fundo. Luz dourada da manhã do Orum entrando por cima. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita.  Composição vertical 9:16; o canto inferior direito é só nuvem lisa. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png` (adê com chorão fino, barba, contas brancas, braceletes de prata).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "a terra vista de cima já mostra Ifé pequena (o pedido era só terra escura)"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B2_oduduwa_ife.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B2_oduduwa_ife.png",
+  "prompt": "Imagem vertical longa que desce do céu à terra: no alto a borda de nuvens brancas do Orum com luz dourada; no meio o céu azul claro e dourado; embaixo uma terra firme, larga e recém-criada (barro avermelhado, tufos de grama nova, rio fino, colinas verdes) sob o sol da manhã. Em pé sobre a terra, no centro-esquerda (x 240 a 520, y 1000 a 1450), um homem forte de costas, olhando o horizonte: Oduduwa visto por trás, coroa cônica de contas brancas com três pombinhas e chorão fino, ombros largos, pano branco cruzado e pano de cintura branco com nó, braceletes de prata, descalço, concha junto ao peito (quase não aparece de costas). Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só terra lisa. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png` (adê cônico com 3 pombinhas, branco e prata, linhas de Ifé só se o rosto aparecer).",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B3_obatala_fala.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B3_obatala_fala.png",
+  "prompt": "Plano médio de Obatalá na terra de Ifé, de frente, ligeiramente voltado para a direita (para quem o escuta), da cintura para cima, no centro-esquerda (x 150 a 640): a mão esquerda aberta apontando suave para o céu, dedos abertos (mão em y ~750 a 900, x ~480 a 640), o opaxorô vertical na mão direita; rosto sereno e firme com o chorão fino, y 420 a 700. No primeiro plano, à direita, o ombro desfocado de Oduduwa de costas, só um recorte do pano branco e da coroa (fora do canto inferior direito). Terra de barro avermelhado e céu de manhã dourada com nuvens claras. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita.  Composição vertical 9:16; o canto inferior direito é só terra e pano desfocado. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png`; recorte de Oduduwa → `C_oduduwa.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png",
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 3,
+  "creditos": 12,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a e 2a: ombro de Oduduwa no canto da Libras; 3a só a coroa no canto superior direito"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B4_oduduwa_fala.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B4_oduduwa_fala.png",
+  "prompt": "Contraplano: plano médio de Oduduwa na terra de Ifé, voltado para a esquerda (para Obatalá), da cintura para cima, no centro-direita deslocado para o centro (x 280 a 700): queixo erguido, olhar firme, a concha com a terra escura nas duas mãos à frente do peito, a terra caindo em um fio fino do bico da concha; rosto com o chorão fino e as linhas de Ifé, y 420 a 700. No primeiro plano à esquerda, o ombro desfocado de Obatalá de costas, só um recorte do manto branco e do adê. Terra avermelhada e céu de manhã dourada. Sem arma, sem gesto contra ninguém. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só terra e céu. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png` (concha nas duas mãos, branco e prata, adê com 3 pombinhas e chorão fino); recorte de Obatalá → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png",
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "revisar",
+  "tentativas": 3,
+  "creditos": 12,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "nas 3 tentativas as mãos/concha de Oduduwa caem no canto da Libras; a 1a/3a servem se a montagem deslocar o quadro ou mover a janela de Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B5_tensao.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B5_tensao.png",
+  "prompt": "Plano aberto da terra de Ifé, dois homens frente a frente a boa distância, de corpo inteiro, ambos no centro-esquerda do quadro: Obatalá à esquerda (x 120 a 340, pé em y ~1450), com o opaxorô apoiado no chão, e Oduduwa à direita dele (x 440 a 660, pé em y ~1450), com a concha junto ao peito; braços em repouso, nenhum gesto de ataque, olhando um para o outro. O vento joga os mantos e levanta faixas de poeira dourada do chão rumo à direita. Céu enorme de nuvens volumosas em rosa, dourado e lilás claro, com raios de luz entre elas (pesado, mas luminoso, nunca roxo escuro). Terra avermelhada com tufos de grama nova em primeiro plano. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; a poeira dourada passa pelo canto inferior direito, mas sem figura ou objeto ali. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png`; Oduduwa → `C_oduduwa.png`; composição e nuvens → `ep04/anime80/arte/cenarios/B5_tensao.png` (trocar o roxo escuro por rosa e lilás claros).",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png",
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "revisar",
+  "tentativas": 3,
+  "creditos": 12,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "nas 3 tentativas Oduduwa ficou de pé dentro do canto da Libras (o modelo ignora a posição pedida); a 3a é a melhor: dá para usar deslocando/recortando na montagem ou refazer com outra composição"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B6_luz.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B6_luz.png",
+  "prompt": "Os mesmos dois homens, menores no quadro e de corpo inteiro, no centro-esquerda (Obatalá à esquerda, x 140 a 340; Oduduwa à direita dele, x 430 a 630; pés em y ~1450), ambos de rosto erguido para o alto, parados, braços em repouso. Do céu desce um feixe largo e suave de luz dourada, sem forma, sem rosto, sem mãos, apenas luz, raios finos e partículas, entre nuvens rosa e douradas que se abrem; os fios de luz tocam levemente os dois. O ponto de luz em y 250 a 600. A terra em volta iluminada de dourado. Obatalá: ancião alto, magro, ereto e digno, pele marrom-escura quente com linhas finas de expressão e duas marcas verticais finas na lateral do rosto, barba curta branca só no queixo; adê alto de contas brancas leitosas com base prateada e uma pequena pomba branca no topo, e da borda do adê um chorão de fios de contas brancas e de cristal, finos, espaçados e translúcidos, até a altura do nariz, com olhos, expressão e boca legíveis através dele; bata ampla de manga curta, saia longa de pregas finas e manto preso nos ombros, tudo branco #F8F6EF, sem nenhuma outra cor; três voltas longas de contas brancas leitosas; braceletes largos e lisos de prata nos dois punhos; descalço; opaxorô (cajado alto de metal prateado, três níveis de discos em forma de guarda-chuva com sininhos pendurados e uma pomba branca de asas abertas no topo) na mão direita. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só terra e luz suave. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá → `C_obatala.png`; Oduduwa → `C_oduduwa.png`; raios e nuvens → `episodios/ep01/anime80/arte/cenarios/B3_luz.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png",
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B7_trono.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B7_trono.png",
+  "prompt": "Oduduwa em pé, de frente, corpo inteiro, no centro-esquerda (x 200 a 560, pé em y ~1500), sobre um pequeno montículo de barro claro, a concha com a terra nas duas mãos junto ao peito, queixo erguido, rosto sereno e satisfeito com o chorão fino (y 430 a 700). Atrás dele, um assento baixo de honra feito de barro claro e coberto de pano branco com contas, o futuro trono de Ifé. Ao longe, na planície dourada de fim de tarde, os primeiros telhados de barro de uma cidade que ainda vai nascer, pequenos e luminosos. Céu dourado e rosado. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só terra e céu. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png`.",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B8_maos_abertas.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B8_maos_abertas.png",
+  "prompt": "Close de duas mãos grandes, marrom-escuras e calejadas, de um homem idoso, abertas lado a lado com as palmas para cima, no centro do quadro (y 650 a 1150), dedos longos de oleiro, braceletes lisos de prata nos dois punhos, mangas curtas brancas entrando pelo alto; um brilho dourado suave pousa nas palmas. Ao fundo desfocado, o barro úmido e a luz dourada do fim de tarde; o cajado prateado apoiado, desfocado, no limite esquerdo. Tudo branco, prata e dourado.  Composição vertical 9:16; o canto inferior direito é só barro liso desfocado. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá (mãos, braceletes, mangas) → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: dedos encostavam no canto da Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 4,
+  "nome": "B9_barro_vazio.png",
+  "arquivo": "episodios/ep04/anime80/arte/cenarios/B9_barro_vazio.png",
+  "prompt": "As mesmas duas mãos grandes de oleiro, vazias, pairando abertas sobre uma esteira de barro marrom úmido e macio, no centro-esquerda (y 750 a 1250), braceletes de prata nos punhos; ao fundo, a margem de uma água parada de bruma lilás-clara e branca ao fim de tarde, céu dourado e rosado. O opaxorô de prata deitado no barro à esquerda. Luz quente.  Composição vertical 9:16; o canto inferior direito é só barro liso ou água. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Obatalá (mãos, braceletes) → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B2_oduduwa_rei.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B2_oduduwa_rei.png",
+  "prompt": "Oduduwa em pé, de frente em leve três quartos, corpo inteiro, no centro-esquerda do quadro (x 200 a 600, pé em y ~1500), sobre terra batida clara ao amanhecer; peso firme, pernas afastadas, tronco ereto, queixo erguido; rosto com chorão fino e linhas de Ifé em y 420 a 700. Atrás dele, desfocada e pequena, a planície com os primeiros telhados de barro de Ifé, e o sol nascendo dourado e rosado. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só terra e céu. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png` (adê cônico com 3 pombinhas, chorão fino, concha com terra nas duas mãos, branco e prata, linhas de Ifé).",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B3_ade.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B3_ade.png",
+  "prompt": "Close vertical do alto do corpo de Oduduwa: a coroa alta e cônica de contas brancas com desenhos em triângulo de cristal e as três pombinhas brancas (topo e laterais) ocupando a metade de cima (y 250 a 700), e o chorão de fios de contas brancas, finos, espaçados e translúcidos, caindo diante do rosto até o nariz, com os olhos firmes e as linhas brancas de Ifé na têmpora visíveis através dele (olhos em y ~720); ombros e três voltas de contas brancas e de cristal embaixo. Luz dourada de recorte, fundo desfocado de céu dourado. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só ombro liso desfocado ou fundo dourado. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png` (adé, pombinhas, chorão fino translúcido).",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "revisar",
+  "tentativas": 3,
+  "creditos": 12,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "nas 3 tentativas o braço/braçadeira de Oduduwa entra no canto da Libras (close de peito); a 3a é a melhor"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B4_ife_cidade.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B4_ife_cidade.png",
+  "prompt": "A cidade de Ifé nascendo, vista de um ponto um pouco elevado na entrada de uma praça, ao amanhecer dourado: Ifé desenhada sempre igual: praça de terra batida cercada de casas retangulares de barro ocre com beiral e cobertura de palha, muro baixo de barro, grande palácio central de barro com torre arredondada e um pátio, uma árvore grande e frondosa ao lado, caminhos de terra batida, mata verde e savana em volta. Casas e muros recém-feitos, ainda cor de barro claro, fumaça fina de cozinha subindo, pequenos grupos de moradores minúsculos e sem rosto (silhuetas quentes, figurantes) conversando e carregando potes pela praça, uma criança correndo ao longe, aves no céu. Ao fundo, o palácio de barro com a torre arredondada no centro do quadro (y 650 a 1100). Céu rosado e dourado, luz quente e acolhedora. Nenhum personagem em destaque, nenhum rito.  Composição vertical 9:16; o canto inferior direito é só chão de terra batida. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: desenho da cidade e cor do barro → `episodios/ep05/anime80/arte/cenarios/B5_luzes.png`; terra e luz → `episodios/ep02/anime80/arte/cenarios/B7_ife.png`.",
+  "referencias": [],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B5_ife_filhos.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B5_ife_filhos.png",
+  "prompt": "Vista aérea alta de uma região de savana e mata ao fim da tarde, estilo mapa vivo: no centro do quadro (y 750 a 1050) a cidade de Ifé, com o mesmo desenho do plano da praça (Ifé desenhada sempre igual: praça de terra batida cercada de casas retangulares de barro ocre com beiral e cobertura de palha, muro baixo de barro, grande palácio central de barro com torre arredondada e um pátio, uma árvore grande e frondosa ao lado, caminhos de terra batida, mata verde e savana em volta), brilhando; dela saem seis caminhos finos de luz dourada que serpenteiam pela paisagem (rios, colinas verdes, árvores de savana, mata de galeria, nenhuma paisagem de neve ou pinheiro) até seis cidades menores e distantes, cada uma marcada por um pequeno ponto luminoso com uma minúscula coroa de contas brancas pairando acima. Céu de pôr do sol rosa, dourado e lilás claro. Ninguém em destaque.  Composição vertical 9:16; o canto inferior direito é só mata e rio. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: `episodios/ep05/anime80/arte/cenarios/B5_luzes.png` (composição e caminhos de luz; trocar a paisagem por savana iorubá).",
+  "referencias": [],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: palácio com torre de pagode"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B6_dissolve.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B6_dissolve.png",
+  "prompt": "Oduduwa em pé, de frente, no centro-esquerda (x 200 a 600), com a parte de baixo do corpo e as bordas já se desfazendo em luz branca e dourada: do pano de cintura para baixo e dos braços saem partículas e fios de luz subindo, o contorno do corpo ficando translúcido; o adê cônico e o chorão fino ainda nítidos no terço de cima (y 420 a 700), o rosto calmo, sem mudar de traços. Em volta, céu dourado e branco com raios suaves e muitas partículas de luz subindo. É o mesmo personagem do plano anterior, só se transformando em luz; não surge nenhuma figura nova. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só luz e céu suave. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png`; raios → `episodios/ep01/anime80/arte/cenarios/B3_luz.png`.",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png"
+  ],
+  "status": "feito",
+  "tentativas": 2,
+  "creditos": 8,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem",
+  "obs_execucao": "1a: vila e rio no canto da Libras"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B7_rios_luz.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B7_rios_luz.png",
+  "prompt": "Vista aérea alta de rios largos de água clara e dourada que serpenteiam por uma savana verde e mata de galeria da África Ocidental (árvores de copa larga, baobás e palmeiras ao longe, colinas baixas, nenhuma montanha nevada, nenhum pinheiro, nenhuma cerejeira); os rios se abrem em braços e voltam a se juntar, com reflexos de luz dourada e brilhos na água, tudo convergindo no centro do quadro para uma luz de amanhecer dourada e rosada no horizonte; aves brancas voando. Nenhuma pessoa.  Composição vertical 9:16; o canto inferior direito é só água e mata. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: composição → `episodios/ep05/anime80/arte/cenarios/B7_rios.png` (trocar a paisagem japonesa por savana iorubá).",
+  "referencias": [],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ },
+ {
+  "tipo": "cena",
+  "ep": 5,
+  "nome": "B8_olhar.png",
+  "arquivo": "episodios/ep05/anime80/arte/cenarios/B8_olhar.png",
+  "prompt": "Oduduwa em três quartos de costas e perfil, em pé no centro-esquerda (x 160 a 540, pé em y ~1480), sobre uma colina baixa de terra clara ao fim da tarde, olhando para a direita e para longe, a concha junto ao peito, a coroa e o chorão fino visíveis de lado (rosto em perfil no terço de cima, y 450 a 700). Bem ao longe, no horizonte à direita (x 700 a 900, y 800 a 1000, acima da janela de Libras), uma figura minúscula e branca de Obatalá, de pé, com o adê e o opaxorô, luminosa. Entre os dois, a planície dourada com Ifé pequena ao centro do vale (Ifé desenhada sempre igual: praça de terra batida cercada de casas retangulares de barro ocre com beiral e cobertura de palha, muro baixo de barro, grande palácio central de barro com torre arredondada e um pátio, uma árvore grande e frondosa ao lado, caminhos de terra batida, mata verde e savana em volta). Céu rosa, dourado e lilás claro. Os dois se olham sem gesto de ataque. Oduduwa: homem adulto forte e atlético, ombros largos, porte de rei, sem armadura e sem arma, pele marrom-escura quente, linhas verticais finas e brancas de Ifé na bochecha e na têmpora, cabeça raspada, queixo erguido, olhar firme; coroa alta e cônica de contas brancas com desenhos em triângulo de contas de cristal, três pombinhas brancas pousadas (uma no topo, duas nas laterais) e chorão de fios de contas brancas, finos, espaçados e translúcidos, até a altura do nariz, com olhos e expressão legíveis; torso nu, pano branco cruzado do ombro até a cintura, pano de cintura longo branco #F8F6EF amarrado num nó, três voltas de contas brancas e de cristal no peito, braçadeiras e braceletes de prata, descalço; a concha espiral grande cor de creme com listras marrons, cheia de terra escura, nas duas mãos à frente do peito (esquerda por baixo, direita apoiando a lateral).  Composição vertical 9:16; o canto inferior direito é só planície e mata. o canto inferior direito (x 678 a 930, y 1164 a 1500 em 1080x1920) fica calmo, só chão, água, céu ou pano liso, sem rosto, mão ou objeto-chave. Estilo anime de TV dos anos 80, cel shading, traço limpo, fundos pintados à mão, cores quentes e luminosas, luz dourada suave. Referências ligadas: Oduduwa → `C_oduduwa.png`; Obatalá (minúsculo) → `C_obatala.png`.",
+  "referencias": [
+   "episodios/ep02/anime80/arte/cenarios/C_oduduwa.png",
+   "episodios/ep01/anime80/arte/cenarios/C_obatala.png"
+  ],
+  "status": "feito",
+  "tentativas": 1,
+  "creditos": 4,
+  "modelo": "GPT Image 2 (Tripo Canvas), 4 créditos/imagem"
+ }
+]

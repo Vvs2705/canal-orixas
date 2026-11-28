@@ -1,0 +1,11 @@
+# Vídeos prontos ficam só no PC até serem postados (não cabem no git)
+*.mp4
+*.mov
+*.parcial
+# caches e dependências refazíveis
+node_modules/
+__pycache__/
+.ruff_cache/
+_render_tmp/
+*.pyc
+*.log
