@@ -1,0 +1,36 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.2, "L04": 1.0, "L06": 1.0, "L07": 0.8, "L08": 0.5, "L09": 1.0, "L11": 1.3},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08"],
+  "P6": ["L09"],
+  "P7": ["L10", "L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "fogo_boca", "em": "L01", "desloca": 3.9, "lufs": -24},
+  {"nome": "sinos_opaxoro", "em": "L02", "desloca": 0.3, "lufs": -26},
+  {"nome": "jarro_barro", "em": "L03", "desloca": 3.0, "lufs": -25},
+  {"nome": "vento_alto", "em": "P3", "lufs": -27, "ate": "P4", "fade": 1.0},
+  {"nome": "jarro_barro", "em": "L07", "desloca": 3.8, "lufs": -24},
+  {"nome": "vento_espiral", "em": "P5", "lufs": -23, "ate": "P6", "fade": 0.8},
+  {"nome": "fogo_boca", "em": "L08", "desloca": 3.4, "lufs": -23},
+  {"nome": "raio_estalo", "em": "L09", "desloca": 0.2, "lufs": -22},
+  {"nome": "forja_faiscas", "em": "L12", "desloca": 3.0, "lufs": -24, "ate": "L12.fim", "fade": 1.0},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "fogo_boca": ["A magical burst of flames breathed out with a whooshing roar, crackling fire, fairy tale fantasy, no voice, no music", 4],
+  "vento_espiral": ["A swirling whirlwind spiraling faster and faster, strong gusting wind with a magical whistle, no voice, no music", 6],
+  "forja_faiscas": ["A blacksmith forge far away, rhythmic hammer strikes on an anvil with ringing metal and hissing blue sparks, no voice, no music", 6],
+  "jarro_barro": ["A clay jar lid being slowly lifted and set down, soft earthen scrape and a small hollow thud, quiet room, no voice, no music", 3]
+ },
+ "trilha": ["Instrumental fairy tale score, curious and mysterious at first, then swirling wind and rising excitement with fast dundun drums and shekere when fire bursts out, a powerful sparkling crescendo, then settling into a warm accepting mood and ending on a tense mysterious note. Marimba and kalimba melody, soft strings. No vocals, no choir.", 85]
+}

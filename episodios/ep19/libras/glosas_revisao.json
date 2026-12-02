@@ -1,0 +1,210 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "OYO",
+  "OBA"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3). Substitutos novos deste episódio: Obá = RAINHA GUERREIRO; conselho = AVISO FALSO.",
+ "falas": {
+  "L01": [
+   [
+    "RAINHA VALENTE LUTAR REI",
+    "sem HAVER, TÃO e LADO"
+   ],
+   [
+    "HAVER RAINHA TÃO VALENTE LUTAR LADO REI",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "RAINHA GUERREIRO PRIMEIRO ESPOSA REI TROVÃO",
+    "Obá = RAINHA GUERREIRO (substituto); Xangô = REI TROVÃO (substituto); sem VERSÃO, RAINHA e OYO"
+   ],
+   [
+    "VERSÃO RAINHA GUERREIRO PRIMEIRO ESPOSA REI TROVÃO RAINHA OYO",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "COMBATE CORAJOSO COZINHA DIFÍCIL",
+    "sem POUCO e JEITO"
+   ],
+   [
+    "COMBATE CORAJOSO COZINHA DIFÍCIL POUCO JEITO",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "RIO SENHORA OUTRO ESPOSA CIÚME",
+    "Oxum = RIO SENHORA (substituto); sem REI e PERCEBER"
+   ],
+   [
+    "RIO SENHORA OUTRO ESPOSA REI PERCEBER CIÚME",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "AVISO FALSO PRATO REI",
+    "conselho = AVISO FALSO (substituto); sem DAR, DIZER, SEGREDO e FAVORITO"
+   ],
+   [
+    "DAR AVISO FALSO DIZER SEGREDO PRATO FAVORITO REI",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "CONFIAR FAZER SERVIR REI",
+    "sem RAINHA, OUVIR, PRATO e TROVÃO"
+   ],
+   [
+    "RAINHA CONFIAR FAZER OUVIR SERVIR PRATO REI TROVÃO",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "REI VER PRATO RECUAR ENGANAR",
+    "sem QUANDO, RAINHA e ENTENDER"
+   ],
+   [
+    "QUANDO REI VER PRATO RECUAR RAINHA ENTENDER ENGANAR",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "ENVERGONHAR PANO CABEÇA COROA",
+    "sem COBRIR, LADO, ERGUER e COMO"
+   ],
+   [
+    "ENVERGONHAR COBRIR LADO CABEÇA PANO ERGUER COMO COROA",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "DEIXAR PALÁCIO&MANSÃO CORRER ÁGUA",
+    "sem CORRER, ATÉ, TERRA e ENCONTRAR"
+   ],
+   [
+    "DEIXAR PALÁCIO&MANSÃO CORRER CORRER ATÉ TERRA ÁGUA ENCONTRAR",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "RAINHA VIRAR RIO NOME",
+    "sem ALI, RIO e ELA"
+   ],
+   [
+    "ALI RAINHA VIRAR RIO RIO NOME ELA",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "RIO ENCONTRAR RIO SENHORA AGITAR",
+    "sem DIZER, ONDE, RIO e ÁGUA"
+   ],
+   [
+    "DIZER ONDE RIO ENCONTRAR RIO RIO SENHORA ÁGUA AGITAR",
+    ""
+   ]
+  ],
+  "L13": [
+   [
+    "PALÁCIO&MANSÃO OYO PODER SUSTO",
+    "sem MAS, REI, AINDA, CAUSAR e GRANDE"
+   ],
+   [
+    "MAS PALÁCIO&MANSÃO OYO PODER REI AINDA CAUSAR GRANDE SUSTO",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L08",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L04",
+   1
+  ],
+  [
+   "L03",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L13",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

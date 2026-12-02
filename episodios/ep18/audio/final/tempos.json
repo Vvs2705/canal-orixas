@@ -1,0 +1,83 @@
+{
+ "duracao_total": 89.62,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 8.24,
+   "texto": "Ferro contra raio: quem venceria essa disputa?"
+  },
+  {
+   "id": "L02",
+   "inicio": 8.74,
+   "fim": 15.38,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.88,
+   "fim": 21.64,
+   "texto": "Numa das versões, Oyá vivia com Ogum, o ferreiro, junto à forja."
+  },
+  {
+   "id": "L04",
+   "inicio": 22.44,
+   "fim": 26.44,
+   "texto": "Nas mãos dele, o ferro abria caminhos na mata fechada."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.24,
+   "fim": 31.64,
+   "texto": "Um dia chegou Xangô, o rei jovem, senhor do trovão."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.44,
+   "fim": 37.16,
+   "texto": "Oyá deixou a forja e foi viver no palácio dele, em Oyó."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.96,
+   "fim": 42.84,
+   "texto": "Ogum sentiu o orgulho ferido e seguiu o rastro de Oyá até lá."
+  },
+  {
+   "id": "L08",
+   "inicio": 43.64,
+   "fim": 52.44,
+   "texto": "Os dois se encontraram em campo aberto. Ogum ergueu o facão de ferro; Xangô, o machado de duas lâminas."
+  },
+  {
+   "id": "L09",
+   "inicio": 52.94,
+   "fim": 59.26,
+   "texto": "Faíscas do ferro, clarões do raio. O chão tremia, mas nenhum dos dois caía."
+  },
+  {
+   "id": "L10",
+   "inicio": 60.06,
+   "fim": 66.14,
+   "texto": "Então o vento de Oyá soprou entre eles, forte, e as armas desceram."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.64,
+   "fim": 72.24,
+   "texto": "Ogum entendeu que não venceria e recuou, em silêncio, para a mata."
+  },
+  {
+   "id": "L12",
+   "inicio": 73.04,
+   "fim": 78.08,
+   "texto": "Xangô ficou com o trono, com Oyá e com um poder que ainda crescia."
+  },
+  {
+   "id": "L13",
+   "inicio": 78.58,
+   "fim": 83.62,
+   "texto": "E foi esse poder que, logo depois, fez o céu cair sobre o palácio."
+  }
+ ]
+}

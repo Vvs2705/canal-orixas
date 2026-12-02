@@ -1,0 +1,36 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.5,
+ "pausa_depois": {"L03": 0.8, "L04": 0.8, "L05": 0.8, "L06": 0.8, "L07": 0.8, "L09": 0.8, "L11": 0.8},
+ "fim_extra": 6.0,
+ "planos": {
+  "P1": ["L01", "L02", "L03"],
+  "P2": ["L04"],
+  "P3": ["L05"],
+  "P4": ["L06"],
+  "P5": ["L07"],
+  "P6": ["L08", "L09"],
+  "P7": ["L10", "L11"],
+  "P8": ["L12", "L13"]
+ },
+ "sfx": [
+  {"nome": "forja_crepitando", "em": 0, "lufs": -24, "ate": "P3", "fade": 1.5},
+  {"nome": "martelo_bigorna", "em": "L04", "desloca": 0.2, "lufs": -24},
+  {"nome": "trovao_distante", "em": "P3", "lufs": -25, "ate": "P4", "fade": 1.0},
+  {"nome": "raio_estalo", "em": "L05", "desloca": 2.8, "lufs": -23},
+  {"nome": "passos_estrada", "em": "P4", "lufs": -25, "ate": "P5", "fade": 0.8},
+  {"nome": "passos_trilha", "em": "P5", "lufs": -24, "ate": "P6", "fade": 0.6},
+  {"nome": "mata_densa", "em": "P5", "lufs": -28, "ate": "P6", "fade": 0.6},
+  {"nome": "tensao_surda", "em": "P6", "lufs": -26, "ate": "P7", "fade": 1.0},
+  {"nome": "choque_ferro_machado", "em": "L09", "desloca": 0.1, "lufs": -21},
+  {"nome": "vento_grave", "em": "L10", "desloca": 0.2, "lufs": -22},
+  {"nome": "tensao_surda", "em": "P8", "lufs": -25},
+  {"nome": "trovao_distante", "em": "L13", "desloca": 1.5, "lufs": -23},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21}
+ ],
+ "sfx_novos": {
+  "raio_estalo": ["Sharp lightning crack followed by a rolling thunder boom, dramatic and clean, no voice, no music", 3],
+  "choque_ferro_machado": ["Iron machete clashing against a double-bladed axe with bright metallic rings and showers of sparks, mixed with crackling electric lightning flashes, epic duel, no voice, no music", 6]
+ },
+ "trilha": ["Instrumental fairy tale score, warm at first then tense and epic, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; a rhythmic forge-like pulse in the first part, building drama and rivalry in the middle with deeper drums and strings, a calming breath of wind when the weapons lower, ends on a dark suspended mysterious note. No vocals, no choir.", 85]
+}

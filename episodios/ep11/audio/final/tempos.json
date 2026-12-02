@@ -1,0 +1,77 @@
+{
+ "duracao_total": 85.42,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.88,
+   "texto": "Havia um ferreiro que ninguém igualava, e o fogo da sua forja nunca se apagava."
+  },
+  {
+   "id": "L02",
+   "inicio": 7.48,
+   "fim": 13.88,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.08,
+   "fim": 19.8,
+   "texto": "Numa das versões, esse ferreiro era Ogum, rei da cidade de Irê."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.4,
+   "fim": 29.28,
+   "texto": "Ele fazia facões, enxadas e lanças, e ensinava a todos o valor do ferro."
+  },
+  {
+   "id": "L05",
+   "inicio": 29.88,
+   "fim": 36.12,
+   "texto": "Os caçadores o procuravam, os lavradores também. Sem ferro, o trabalho não andava."
+  },
+  {
+   "id": "L06",
+   "inicio": 36.72,
+   "fim": 42.8,
+   "texto": "Ogum era guerreiro, e defendia o seu povo com coragem."
+  },
+  {
+   "id": "L07",
+   "inicio": 43.4,
+   "fim": 47.88,
+   "texto": "Por isso o chamam de senhor do ferro, da forja e dos caminhos."
+  },
+  {
+   "id": "L08",
+   "inicio": 48.48,
+   "fim": 54.56,
+   "texto": "Seu passo era firme, seu olhar era duro, e o azul-escuro era a sua cor."
+  },
+  {
+   "id": "L09",
+   "inicio": 55.16,
+   "fim": 59.24,
+   "texto": "Mas Ogum gostava mais do silêncio e do trabalho do que da coroa."
+  },
+  {
+   "id": "L10",
+   "inicio": 59.84,
+   "fim": 66.16,
+   "texto": "Dizem que, um dia, cansado, deixou o trono e se recolheu à mata."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.76,
+   "fim": 74.28,
+   "texto": "Ali, entre as árvores, o ferro continuou a abrir caminhos."
+  },
+  {
+   "id": "L12",
+   "inicio": 75.48,
+   "fim": 78.92,
+   "texto": "A saga da criação continua na Parte 7."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L06": 1.0, "L08": 1.0, "L09": 1.0, "L11": 1.0, "L12": 1.0},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07", "L08"],
+  "P5": ["L09"],
+  "P6": ["L10", "L11"],
+  "P7": ["L12"],
+  "P8": ["L13"]
+ },
+ "sfx": [
+  {"nome": "vento_alto", "em": 0, "lufs": -27, "ate": "P3", "fade": 1.5},
+  {"nome": "nuvens_girando", "em": "L01", "desloca": 0.2, "lufs": -25, "ate": "P2", "fade": 1.5},
+  {"nome": "tensao_surda", "em": "P3", "lufs": -26, "ate": "P4", "fade": 1.0},
+  {"nome": "nuvens_girando", "em": "L06", "lufs": -23, "ate": "P4", "fade": 0.8},
+  {"nome": "raio_clarao", "em": "L07", "desloca": 0.5, "lufs": -20},
+  {"nome": "fogo_palha", "em": "L09", "lufs": -22, "ate": "P6", "fade": 1.0},
+  {"nome": "cinzas_silencio", "em": "P6", "lufs": -24, "ate": "P8", "fade": 1.5},
+  {"nome": "trovao_distante", "em": "L12", "desloca": 2.0, "lufs": -25},
+  {"nome": "amanhecer_passaros", "em": "P8", "lufs": -27},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -22}
+ ],
+ "sfx_novos": {
+  "nuvens_girando": ["Low rumbling storm clouds swirling in the sky, deep wind and distant thunder building tension, no voice, no music", 8],
+  "raio_clarao": ["Huge lightning bolt striking with a blinding electric crack and a massive thunder boom, powerful and dramatic, no voice, no music", 4],
+  "fogo_palha": ["Roaring fire spreading over a thatched straw roof, crackling flames and rushing whoosh, no screams, no voice, no music", 10],
+  "cinzas_silencio": ["Quiet desolate ambience after a fire, faint crackle of dying embers, soft wind carrying ash, heavy silence, sorrowful, no voice, no music", 8]
+ },
+ "trilha": ["Instrumental fairy tale score, majestic and curious at first, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; building tension with deep drums as storm clouds gather, a dramatic climax at the lightning strike, then a sorrowful slow section with sparse kalimba and low strings for the mourning, ends on a suspended mysterious unresolved note. No vocals, no choir.", 85]
+}

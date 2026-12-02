@@ -1,0 +1,77 @@
+{
+ "duracao_total": 82.16,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.5,
+   "fim": 5.94,
+   "texto": "Um orixá jovem inventou algo que se usa até hoje: o pilão."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.44,
+   "fim": 12.92,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.82,
+   "fim": 21.58,
+   "texto": "Obatalá, também chamado de Oxalá, tem muitas faces. Uma é a do jovem guerreiro, Oxaguiã."
+  },
+  {
+   "id": "L04",
+   "inicio": 22.58,
+   "fim": 28.18,
+   "texto": "Numa das versões, ele era rei de Ejigbô e defendia o seu povo com coragem."
+  },
+  {
+   "id": "L05",
+   "inicio": 28.68,
+   "fim": 33.72,
+   "texto": "Mas havia um problema que a coragem não resolvia: o inhame."
+  },
+  {
+   "id": "L06",
+   "inicio": 34.42,
+   "fim": 39.94,
+   "texto": "Ele adorava inhame, mas cozido, o inhame ficava duro e difícil de comer."
+  },
+  {
+   "id": "L07",
+   "inicio": 40.54,
+   "fim": 46.78,
+   "texto": "Um dia, o jovem rei escavou um tronco até fazer uma cova funda e redonda."
+  },
+  {
+   "id": "L08",
+   "inicio": 47.28,
+   "fim": 52.08,
+   "texto": "Pegou um bastão pesado e começou a socar o inhame cozido lá dentro."
+  },
+  {
+   "id": "L09",
+   "inicio": 52.68,
+   "fim": 58.84,
+   "texto": "A massa ficou macia, quente e cheirosa, e deu para todos comerem."
+  },
+  {
+   "id": "L10",
+   "inicio": 59.44,
+   "fim": 64.72,
+   "texto": "Foi o primeiro pilão. O povo aprendeu, e a ideia passou de casa em casa."
+  },
+  {
+   "id": "L11",
+   "inicio": 65.22,
+   "fim": 70.58,
+   "texto": "Assim, o guerreiro que protegia o povo também aprendeu a alimentá-lo."
+  },
+  {
+   "id": "L12",
+   "inicio": 71.58,
+   "fim": 75.66,
+   "texto": "A saga da criação continua na Parte 8."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "duracao_total": 83.169,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.653,
+   "texto": "Houve um tempo em que o céu ficava ao alcance da mão."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.253,
+   "fim": 11.733,
+   "texto": "Embaixo ficava a terra, o Aiyê, e o Orum pairava tão perto que quase a tocava."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.333,
+   "fim": 18.813,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.113,
+   "fim": 24.907,
+   "texto": "Numa das versões, bastava esticar o braço para tocar o céu."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.507,
+   "fim": 30.387,
+   "texto": "Dizem que ele tinha gosto bom, e as pessoas tiravam pedaços para comer."
+  },
+  {
+   "id": "L06",
+   "inicio": 30.987,
+   "fim": 36.347,
+   "texto": "No começo, cada um pegava só o que precisava, e o céu continuava inteiro."
+  },
+  {
+   "id": "L07",
+   "inicio": 36.947,
+   "fim": 42.787,
+   "texto": "Até que uma mulher, com as mãos sujas de barro, limpou os dedos no céu."
+  },
+  {
+   "id": "L08",
+   "inicio": 43.787,
+   "fim": 49.627,
+   "texto": "Depois dela, outros pegaram mais do que podiam comer e desperdiçaram o resto."
+  },
+  {
+   "id": "L09",
+   "inicio": 50.227,
+   "fim": 55.386,
+   "texto": "Olodumarê, que é luz e não tem rosto, viu tudo."
+  },
+  {
+   "id": "L10",
+   "inicio": 56.386,
+   "fim": 61.586,
+   "texto": "Então ele ergueu o céu, bem alto, até onde nenhuma mão alcança."
+  },
+  {
+   "id": "L11",
+   "inicio": 62.186,
+   "fim": 68.729,
+   "texto": "Desde esse dia, o céu é distante, e a terra aprendeu a ter cuidado com o que recebe."
+  },
+  {
+   "id": "L12",
+   "inicio": 70.029,
+   "fim": 76.669,
+   "texto": "Com o céu longe, a terra precisaria de reis para governá-la. Um deles viria de Oyó."
+  }
+ ]
+}

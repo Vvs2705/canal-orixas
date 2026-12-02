@@ -1,0 +1,17 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L03": 1.3, "L07": 1.0, "L09": 1.0, "L11": 1.3},
+ "fim_extra": 6.5,
+ "planos": {"P1": ["L01","L02","L03"], "P2": ["L04"], "P3": ["L05","L06"], "P4": ["L07"], "P5": ["L08"], "P6": ["L09"], "P7": ["L10","L11"], "P8": ["L12"]},
+ "sfx": [
+  {"nome": "sinos_opaxoro", "em": "L02", "desloca": 0.3, "lufs": -26},
+  {"nome": "brilho_magico", "em": "P2", "desloca": 0.3, "lufs": -25},
+  {"nome": "pulso_luz", "em": "P6", "lufs": -23, "ate": "P7", "fade": 1.0},
+  {"nome": "vento_alto", "em": "L10", "lufs": -24, "ate": "P8", "fade": 1.5},
+  {"nome": "terra_crescendo", "em": "L11", "desloca": 1.0, "lufs": -25, "ate": "L12", "fade": 1.5},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21}
+ ],
+ "sfx_novos": {},
+ "trilha": ["Instrumental fairy tale score, warm and wondrous at first, then a soft sad tension when the sky is wasted, then a majestic rising swell as the sky lifts away, ending on a hopeful mysterious note. Light Yoruba percussion (dundun, shekere), marimba and kalimba melody, soft warm strings. No vocals, no choir.", 85]
+}

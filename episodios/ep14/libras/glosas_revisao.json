@@ -1,0 +1,197 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "IFE",
+  "OYO",
+  "OXE"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "TROVÃO OYO REI LEMBRAR",
+    "sem RONCAR e IORUBA"
+   ],
+   [
+    "TROVÃO RONCAR OYO IORUBA LEMBRAR REI",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "REI TROVÃO REI OYO CIDADE",
+    "Xangô = REI TROVÃO (substituto); sem VERSÃO e GRANDE"
+   ],
+   [
+    "VERSÃO REI TROVÃO REI OYO CIDADE GRANDE",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "REI PRIMEIRO FUNDADOR IFE SANGUE REI",
+    "sem ELE, LINHAGEM, HERDAR e PRIMEIRO"
+   ],
+   [
+    "ELE LINHAGEM REI PRIMEIRO FUNDADOR IFE HERDAR SANGUE PRIMEIRO REI",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "FORTE POVO LEMBRAR JUSTIÇA",
+    "sem MAS e MAIS"
+   ],
+   [
+    "FORTE MAS POVO MAIS LEMBRAR JUSTIÇA",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "DUAS PESSOA DISCUTIR OUVIR",
+    "sem ELE, FIM, ANTES e DECIDIR"
+   ],
+   [
+    "DUAS PESSOA DISCUTIR ELE OUVIR FIM ANTES DECIDIR",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "REI PALÁCIO&MANSÃO CIDADE CRESCER",
+    "sem SENTAR e REDOR"
+   ],
+   [
+    "REI SENTAR PALÁCIO&MANSÃO CIDADE CRESCER REDOR",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "SÍMBOLO MACHADO DUAS JUSTIÇA",
+    "sem OXE e LÂMINA"
+   ],
+   [
+    "SÍMBOLO OXE MACHADO DUAS LÂMINA JUSTIÇA",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "PODER TROVÃO RAIO",
+    "sem DIZER, ELE, SOM e LUZ"
+   ],
+   [
+    "DIZER ELE PODER SOM TROVÃO LUZ RAIO",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "REI ADMIRAR CURIOSIDADE CONVERSA",
+    "sem TANTO e MUITO"
+   ],
+   [
+    "REI ADMIRAR TANTO CURIOSIDADE MUITO CONVERSA",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "MULHER CORAJOSO VENTO",
+    "sem ENTRE, OBSERVAR e SENHORA"
+   ],
+   [
+    "ENTRE OBSERVAR MULHER CORAJOSO SENHORA VENTO",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "ELA QUERER SABER PODER",
+    "sem REI, VIR, PRÓXIMO e PARTE"
+   ],
+   [
+    "ELA QUERER SABER PODER REI VIR PRÓXIMO PARTE",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L04",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L03",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "duracao_total": 83.22,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.72,
+   "texto": "O rei quis testar o raio, e o raio testou o rei."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.32,
+   "fim": 11.88,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.88,
+   "fim": 18.56,
+   "texto": "Na versão de Johnson, Xangô era o rei de Oyó, senhor da justiça e do trovão."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.16,
+   "fim": 24.44,
+   "texto": "Ele tinha o poder de chamar o raio e queria saber até onde ia essa força."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.44,
+   "fim": 30.08,
+   "texto": "Numa tarde, afastou-se da cidade com seus homens, para experimentar."
+  },
+  {
+   "id": "L06",
+   "inicio": 30.68,
+   "fim": 34.92,
+   "texto": "Ao seu chamado, o céu escureceu e as nuvens giraram."
+  },
+  {
+   "id": "L07",
+   "inicio": 35.92,
+   "fim": 39.52,
+   "texto": "O raio desceu, mais forte do que ele imaginava."
+  },
+  {
+   "id": "L08",
+   "inicio": 40.12,
+   "fim": 44.44,
+   "texto": "Mas não caiu onde o rei queria. Caiu sobre o palácio."
+  },
+  {
+   "id": "L09",
+   "inicio": 45.44,
+   "fim": 50.0,
+   "texto": "O fogo subiu pelas paredes, e os telhados de palha viraram chama."
+  },
+  {
+   "id": "L10",
+   "inicio": 51.0,
+   "fim": 58.44,
+   "texto": "Quando Xangô chegou, havia só cinza, fumaça e silêncio."
+  },
+  {
+   "id": "L11",
+   "inicio": 59.04,
+   "fim": 63.36,
+   "texto": "Muitos dos que ele amava tinham se perdido ali."
+  },
+  {
+   "id": "L12",
+   "inicio": 64.36,
+   "fim": 69.24,
+   "texto": "O trovão, que tanto orgulho lhe dava, agora só trazia luto."
+  },
+  {
+   "id": "L13",
+   "inicio": 70.24,
+   "fim": 76.72,
+   "texto": "O rei precisava decidir o que fazer com a dor. E essa decisão virou um mistério."
+  }
+ ]
+}

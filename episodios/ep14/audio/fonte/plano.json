@@ -1,0 +1,32 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 0.9, "L05": 0.9, "L07": 0.9, "L08": 0.9, "L09": 1.0, "L11": 1.3},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06", "L07"],
+  "P5": ["L08"],
+  "P6": ["L09"],
+  "P7": ["L10", "L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "trovao_distante", "em": "L01", "desloca": 0.2, "lufs": -24},
+  {"nome": "sinos_opaxoro", "em": "L02", "desloca": 0.3, "lufs": -26},
+  {"nome": "cidade_ejigbo", "em": "P2", "lufs": -27, "ate": "P3", "fade": 1.5},
+  {"nome": "cidade_ejigbo", "em": "L07", "desloca": 0.5, "lufs": -26, "ate": "P5", "fade": 1.0},
+  {"nome": "oxe_brilho", "em": "L08", "desloca": 1.3, "lufs": -24},
+  {"nome": "raio_estalo", "em": "L09", "desloca": 2.4, "lufs": -23},
+  {"nome": "vento_alto", "em": "L11", "desloca": 3.8, "lufs": -25, "ate": "L12.fim", "fade": 1.5},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "raio_estalo": ["A sharp lightning bolt crack followed by a rolling thunder rumble, dramatic but not scary, no voice, no music", 4],
+  "oxe_brilho": ["A double-bladed copper axe gleaming, soft metallic shimmer and a gentle ring, close and magical, no voice, no music", 3]
+ },
+ "trilha": ["Instrumental fairy tale score, majestic and warm, a royal city under a stormy sky; light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; middle section dignified and just, then growing thunder-like drums and a mysterious curious ending with a hint of wind. No vocals, no choir.", 85]
+}

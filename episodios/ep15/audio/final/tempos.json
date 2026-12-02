@@ -1,0 +1,77 @@
+{
+ "duracao_total": 78.282,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.0,
+   "texto": "Antes de ser rei, o filho do trovão foi um menino."
+  },
+  {
+   "id": "L02",
+   "inicio": 4.6,
+   "fim": 11.222,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.422,
+   "fim": 18.208,
+   "texto": "Na versão de Johnson, ele nasceu filho de Oraniã, o príncipe que fundou Oyó."
+  },
+  {
+   "id": "L04",
+   "inicio": 18.808,
+   "fim": 24.888,
+   "texto": "Oraniã era filho de Oduduwa, o rei de Ifé, então o menino tinha sangue de reis."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.888,
+   "fim": 31.808,
+   "texto": "A mãe do menino vinha de Tapa, uma terra distante, e foi lá que ele cresceu."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.708,
+   "fim": 39.069,
+   "texto": "Dizem que, desde jovem, ele se destacava pela força e pelo temperamento ardente."
+  },
+  {
+   "id": "L07",
+   "inicio": 40.069,
+   "fim": 43.909,
+   "texto": "Quando chegou a hora, voltou para a terra do pai, Oyó."
+  },
+  {
+   "id": "L08",
+   "inicio": 44.509,
+   "fim": 48.362,
+   "texto": "Lá, tornou-se alafim, o rei da cidade."
+  },
+  {
+   "id": "L09",
+   "inicio": 49.362,
+   "fim": 51.762,
+   "texto": "Mas por que o chamam de filho do trovão?"
+  },
+  {
+   "id": "L10",
+   "inicio": 52.362,
+   "fim": 59.162,
+   "texto": "Nas histórias, o trovão acompanha cada passo de Xangô, como se o céu o reconhecesse."
+  },
+  {
+   "id": "L11",
+   "inicio": 60.162,
+   "fim": 66.802,
+   "texto": "Seu machado de duas lâminas, o oxê, ficou como sinal dessa força e dessa justiça."
+  },
+  {
+   "id": "L12",
+   "inicio": 68.102,
+   "fim": 71.782,
+   "texto": "A saga da criação continua na Parte 9."
+  }
+ ]
+}

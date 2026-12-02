@@ -1,0 +1,77 @@
+{
+ "duracao_total": 82.251,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.12,
+   "texto": "Quando o trovão ronca sobre Oyó, os iorubás lembram de um rei."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.72,
+   "fim": 12.28,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.28,
+   "fim": 19.04,
+   "texto": "Numa das versões, Xangô foi o alafim de Oyó, o rei da grande cidade."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.64,
+   "fim": 26.367,
+   "texto": "Ele era da linhagem de Oduduwa, o fundador de Ifé, e herdou o sangue dos primeiros reis."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.267,
+   "fim": 31.903,
+   "texto": "Era forte, mas o que o povo mais lembrava era a sua justiça."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.803,
+   "fim": 38.616,
+   "texto": "Quando duas pessoas discutiam, ele ouvia as duas até o fim, antes de decidir."
+  },
+  {
+   "id": "L07",
+   "inicio": 39.216,
+   "fim": 43.296,
+   "texto": "O rei sentava no palácio, e a cidade crescia ao seu redor."
+  },
+  {
+   "id": "L08",
+   "inicio": 44.196,
+   "fim": 50.347,
+   "texto": "Seu símbolo era o oxê, um machado de duas lâminas, sinal de justiça."
+  },
+  {
+   "id": "L09",
+   "inicio": 51.247,
+   "fim": 55.807,
+   "texto": "Dizem que, nele, o poder tinha o som do trovão e a luz do raio."
+  },
+  {
+   "id": "L10",
+   "inicio": 56.807,
+   "fim": 62.407,
+   "texto": "Um rei assim, tão admirado, despertava curiosidade e muita conversa."
+  },
+  {
+   "id": "L11",
+   "inicio": 63.007,
+   "fim": 68.611,
+   "texto": "Entre os que o observavam, havia uma mulher corajosa, senhora do vento."
+  },
+  {
+   "id": "L12",
+   "inicio": 69.911,
+   "fim": 75.751,
+   "texto": "Ela queria saber de onde vinha o poder do rei. Isso fica para a próxima parte."
+  }
+ ]
+}

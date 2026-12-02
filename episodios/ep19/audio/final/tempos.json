@@ -1,0 +1,83 @@
+{
+ "duracao_total": 88.34,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.72,
+   "texto": "Havia uma rainha tão valente que lutava ao lado do rei."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.22,
+   "fim": 12.5,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.3,
+   "fim": 19.22,
+   "texto": "Numa das versões, Obá era a primeira esposa de Xangô, a rainha de Oyó."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.72,
+   "fim": 26.04,
+   "texto": "Corajosa em combate, ela tinha pouco jeito para a cozinha."
+  },
+  {
+   "id": "L05",
+   "inicio": 26.84,
+   "fim": 31.56,
+   "texto": "Oxum, outra esposa do rei, percebeu isso e sentiu ciúme."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.06,
+   "fim": 37.82,
+   "texto": "Então deu a Obá um conselho falso, dizendo ser o segredo do prato favorito do rei."
+  },
+  {
+   "id": "L07",
+   "inicio": 38.62,
+   "fim": 43.98,
+   "texto": "Obá confiou, fez como ouviu e serviu o prato a Xangô."
+  },
+  {
+   "id": "L08",
+   "inicio": 44.78,
+   "fim": 53.98,
+   "texto": "Quando o rei viu o prato, recuou. E Obá entendeu que tinha sido enganada."
+  },
+  {
+   "id": "L09",
+   "inicio": 54.78,
+   "fim": 60.46,
+   "texto": "Envergonhada, passou a cobrir um lado da cabeça com um pano, erguido como uma coroa."
+  },
+  {
+   "id": "L10",
+   "inicio": 60.96,
+   "fim": 66.0,
+   "texto": "Deixou o palácio e correu, correu, até onde a terra encontra a água."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.8,
+   "fim": 71.04,
+   "texto": "Ali Obá se tornou um rio, e o rio leva o nome dela."
+  },
+  {
+   "id": "L12",
+   "inicio": 71.54,
+   "fim": 76.1,
+   "texto": "Dizem que, onde ele encontra o rio de Oxum, as águas se agitam."
+  },
+  {
+   "id": "L13",
+   "inicio": 76.9,
+   "fim": 82.34,
+   "texto": "Mas no palácio de Oyó, o poder do rei ainda causaria um grande susto."
+  }
+ ]
+}

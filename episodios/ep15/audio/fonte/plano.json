@@ -1,0 +1,34 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.2, "L04": 1.0, "L05": 0.9, "L06": 1.0, "L08": 1.0, "L10": 1.0, "L11": 1.3},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06"],
+  "P5": ["L07", "L08"],
+  "P6": ["L09", "L10"],
+  "P7": ["L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "tempestade_longe", "em": 0, "lufs": -24, "ate": "P2", "fade": 1.5},
+  {"nome": "sinos_opaxoro", "em": "L02", "desloca": 0.3, "lufs": -26},
+  {"nome": "passos_estrada", "em": "L05", "lufs": -26, "ate": "P4", "fade": 1.0},
+  {"nome": "dissolve_tempo", "em": "L06", "desloca": 0.2, "lufs": -24},
+  {"nome": "cidade_ejigbo", "em": "L07", "desloca": 1.4, "lufs": -26, "ate": "P6", "fade": 1.0},
+  {"nome": "trovao_distante", "em": "L09", "desloca": 1.4, "lufs": -23},
+  {"nome": "trovao_distante", "em": "L10", "desloca": 1.5, "lufs": -24},
+  {"nome": "oxe_brilho", "em": "L11", "desloca": 2.3, "lufs": -24},
+  {"nome": "vento_alto", "em": "P8", "lufs": -27, "ate": "L12.fim", "fade": 1.0},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "tempestade_longe": ["A distant storm over open land, low rolling thunder and soft wind with faint rain, ominous but gentle, no voice, no music", 8],
+  "dissolve_tempo": ["A soft magical time-passing shimmer, gentle rising glass chimes and airy swoosh, dreamy, no voice, no music", 4]
+ },
+ "trilha": ["Instrumental fairy tale score, gentle and curious at first like a child's story, then travelling rhythm along a long road, growing warm and heroic with distant thunder-like drums, ending on a proud mysterious note. Light Yoruba percussion (dundun, shekere), marimba and kalimba melody, soft warm strings. No vocals, no choir.", 85]
+}

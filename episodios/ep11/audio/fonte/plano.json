@@ -1,0 +1,117 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.2,
+  "L11": 1.2
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03"
+  ],
+  "P3": [
+   "L04",
+   "L05"
+  ],
+  "P4": [
+   "L06"
+  ],
+  "P5": [
+   "L07",
+   "L08"
+  ],
+  "P6": [
+   "L09"
+  ],
+  "P7": [
+   "L10",
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "forja_crepitando",
+   "em": 0,
+   "lufs": -24,
+   "ate": "P3",
+   "fade": 1.5
+  },
+  {
+   "nome": "cidade_ejigbo",
+   "em": "P2",
+   "lufs": -26,
+   "ate": "P3",
+   "fade": 1.0
+  },
+  {
+   "nome": "martelo_bigorna",
+   "em": "P3",
+   "lufs": -23,
+   "ate": "P4",
+   "fade": 1.0
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L07",
+   "lufs": -25,
+   "desloca": 1.0
+  },
+  {
+   "nome": "passos_solitarios",
+   "em": "L10",
+   "lufs": -23,
+   "desloca": 1.5,
+   "ate": "P8",
+   "fade": 1.0
+  },
+  {
+   "nome": "mata_serena",
+   "em": "L11",
+   "lufs": -25,
+   "ate": "L12.fim",
+   "fade": 1.5
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12.fim",
+   "lufs": -25,
+   "desloca": 1.0
+  }
+ ],
+ "sfx_novos": {
+  "forja_crepitando": [
+   "A blacksmith forge with glowing coals crackling softly, warm fire, occasional bellows puff and sparks, close, no voice, no music",
+   8
+  ],
+  "martelo_bigorna": [
+   "Rhythmic hammer blows on an anvil shaping hot iron, bright metallic ringing strikes with a steady beat, warm workshop, no voice, no music",
+   7
+  ],
+  "passos_solitarios": [
+   "A single person walking slowly alone on leaves and soft earth toward a forest, calm and a little sad, distant birds, no voice, no music",
+   7
+  ],
+  "mata_serena": [
+   "Peaceful forest at dusk, soft breeze in the leaves, crickets and a distant night bird, calm and spacious, no voice, no music",
+   8
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, warm and strong, about a king who is a blacksmith warrior, rhythmic metallic anvil-like percussion with light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; proud in the middle, then quiet and contemplative as he walks alone into the forest, ends on a gentle suspended note. No vocals, no choir.",
+  82
+ ]
+}

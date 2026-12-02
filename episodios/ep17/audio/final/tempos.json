@@ -1,0 +1,77 @@
+{
+ "duracao_total": 84.767,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.829,
+   "texto": "Na beira da mata, um búfalo tirou a pele e virou mulher."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.329,
+   "fim": 13.003,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.803,
+   "fim": 19.803,
+   "texto": "Numa das versões, um caçador chamado Ogum viu tudo, escondido no capim alto."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.303,
+   "fim": 26.623,
+   "texto": "Ela guardou a pele num canto da mata e seguiu, de cabeça erguida, rumo ao mercado."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.423,
+   "fim": 32.383,
+   "texto": "O caçador, encantado, pegou a pele e escondeu em casa."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.883,
+   "fim": 40.289,
+   "texto": "Sem a pele, a mulher não podia voltar para a mata. Ficou, e seu nome era Oyá."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.089,
+   "fim": 47.815,
+   "texto": "Os dois tiveram nove filhos. Por isso ela também é chamada de Iansã, a mãe de nove."
+  },
+  {
+   "id": "L08",
+   "inicio": 48.315,
+   "fim": 52.315,
+   "texto": "O caçador pediu às crianças que guardassem o segredo da pele."
+  },
+  {
+   "id": "L09",
+   "inicio": 53.115,
+   "fim": 58.075,
+   "texto": "Mas um dia, brincando, os filhos deixaram o segredo escapar."
+  },
+  {
+   "id": "L10",
+   "inicio": 58.875,
+   "fim": 66.715,
+   "texto": "Oyá achou a pele, vestiu-a e correu para o capim. Mas já não era só búfalo: era vento."
+  },
+  {
+   "id": "L11",
+   "inicio": 67.515,
+   "fim": 73.327,
+   "texto": "Ela virou a senhora dos ventos e das tempestades, e o rio Níger leva o seu nome."
+  },
+  {
+   "id": "L12",
+   "inicio": 74.127,
+   "fim": 78.767,
+   "texto": "E o vento dessa mulher ainda mudaria a vida de dois guerreiros."
+  }
+ ]
+}

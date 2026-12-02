@@ -1,0 +1,196 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "OXAGUIA",
+  "EJIGBO"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "ORIXÁ JOVEM INVENTAR PILÃO",
+    "sem USAR ATÉ HOJE"
+   ],
+   [
+    "ORIXÁ JOVEM INVENTAR USAR ATÉ HOJE PILÃO",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "ORIXÁ BRANCO FACE JOVEM GUERREIRO",
+    "Obatalá/Oxalá = ORIXÁ BRANCO; sem MUITO e OXAGUIA"
+   ],
+   [
+    "ORIXÁ BRANCO FACE MUITO JOVEM GUERREIRO OXAGUIA",
+    "OXAGUIA soletrado uma vez; depois JOVEM BRANCO"
+   ]
+  ],
+  "L04": [
+   [
+    "JOVEM BRANCO REI CIDADE DEFENDER POVO",
+    "Ejigbô = CIDADE; sem CORAGEM e EJIGBO"
+   ],
+   [
+    "JOVEM BRANCO REI CIDADE EJIGBO DEFENDER POVO CORAGEM",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "PROBLEMA INHAME",
+    "sem CORAGEM RESOLVER NÃO"
+   ],
+   [
+    "CORAGEM RESOLVER NÃO PROBLEMA INHAME",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "INHAME GOSTAR COZINHAR DURO",
+    "sem DIFÍCIL e COMER"
+   ],
+   [
+    "ELE INHAME ADORAR COZINHAR DURO DIFÍCIL COMER",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "JOVEM REI ESCAVAR TRONCO COVA",
+    "sem FUNDO e REDONDO"
+   ],
+   [
+    "UM DIA JOVEM REI ESCAVAR TRONCO COVA FUNDO&PROFUNDO REDONDO",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "BASTÃO PESADO SOCAR INHAME",
+    "sem PEGAR, COMEÇAR, DENTRO"
+   ],
+   [
+    "PEGAR BASTÃO PESADO COMEÇAR SOCAR INHAME COZINHAR DENTRO",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "MASSA MACIO QUENTE TODO COMER",
+    "sem CHEIROSO"
+   ],
+   [
+    "MASSA MACIO QUENTE CHEIROSO TODO COMER",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "PRIMEIRO PILÃO POVO APRENDER",
+    "sem IDEIA e CASA CASA"
+   ],
+   [
+    "PRIMEIRO PILÃO POVO APRENDER IDEIA CASA CASA",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "GUERREIRO PROTEGER POVO ALIMENTAR",
+    "sem ASSIM, TAMBÉM, APRENDER"
+   ],
+   [
+    "ASSIM GUERREIRO PROTEGER POVO TAMBÉM APRENDER ALIMENTAR",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "SAGA CONTINUAR PARTE 8",
+    "sem CRIAÇÃO"
+   ],
+   [
+    "SAGA CRIAÇÃO CONTINUAR PARTE 8",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L03",
+   1
+  ],
+  [
+   "L04",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

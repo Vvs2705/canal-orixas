@@ -1,0 +1,77 @@
+{
+ "duracao_total": 83.86,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.56,
+   "texto": "Um dia, uma mulher provou o segredo do rei, e saiu fogo da sua boca."
+  },
+  {
+   "id": "L02",
+   "inicio": 7.16,
+   "fim": 14.44,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.64,
+   "fim": 21.64,
+   "texto": "Numa das versões, Xangô guardava um preparo secreto, que lhe dava o fogo e o raio."
+  },
+  {
+   "id": "L04",
+   "inicio": 22.24,
+   "fim": 26.32,
+   "texto": "Só ele conhecia o segredo, e o escondia com cuidado."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.32,
+   "fim": 32.12,
+   "texto": "Oyá, a senhora do vento, era curiosa e muito corajosa."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.72,
+   "fim": 36.48,
+   "texto": "Ela via o poder do rei e queria entender de onde vinha."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.48,
+   "fim": 42.92,
+   "texto": "Um dia, quando Xangô se afastou, ela provou o que ele guardava."
+  },
+  {
+   "id": "L08",
+   "inicio": 43.72,
+   "fim": 49.4,
+   "texto": "Na mesma hora, o vento girou ao seu redor, e chamas saíram de sua boca."
+  },
+  {
+   "id": "L09",
+   "inicio": 49.9,
+   "fim": 55.18,
+   "texto": "Raios riscaram o céu de Oyó. O fogo agora também era dela."
+  },
+  {
+   "id": "L10",
+   "inicio": 56.18,
+   "fim": 61.7,
+   "texto": "Quando Xangô voltou e viu, ficou espantado, e depois entendeu."
+  },
+  {
+   "id": "L11",
+   "inicio": 62.3,
+   "fim": 68.38,
+   "texto": "O poder era grande demais para um só, e Oyá passou a dominar o raio ao lado dele."
+  },
+  {
+   "id": "L12",
+   "inicio": 69.68,
+   "fim": 77.36,
+   "texto": "Mas havia alguém que não gostou: o ferreiro Ogum. Isso fica para a próxima parte."
+  }
+ ]
+}

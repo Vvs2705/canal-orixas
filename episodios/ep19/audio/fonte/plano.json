@@ -1,0 +1,36 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.5,
+ "pausa_depois": {"L02": 0.8, "L04": 0.8, "L06": 0.8, "L07": 0.8, "L08": 0.8, "L10": 0.8, "L12": 0.8},
+ "fim_extra": 6.0,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08"],
+  "P6": ["L09", "L10"],
+  "P7": ["L11", "L12"],
+  "P8": ["L13"]
+ },
+ "sfx": [
+  {"nome": "pulso_luz", "em": "L01", "desloca": 0.3, "lufs": -26},
+  {"nome": "sinos_opaxoro", "em": "L03", "desloca": 3.0, "lufs": -27},
+  {"nome": "sussurro_ouvido", "em": "L06", "desloca": 0.2, "lufs": -24},
+  {"nome": "vapor_panela", "em": "P4", "lufs": -25, "ate": "P5", "fade": 1.0},
+  {"nome": "prato_afastado", "em": "L08", "desloca": 1.4, "lufs": -22},
+  {"nome": "pano_branco", "em": "L09", "desloca": 2.8, "lufs": -24},
+  {"nome": "passos_correndo", "em": "L10", "desloca": 0.5, "lufs": -24, "ate": "L10.fim", "fade": 0.5},
+  {"nome": "rio_dourado", "em": "L11", "desloca": 0.2, "lufs": -25, "ate": "P8", "fade": 1.5},
+  {"nome": "agua_encontro", "em": "L12", "lufs": -23, "ate": "P8", "fade": 1.5},
+  {"nome": "tensao_surda", "em": "P8", "lufs": -26},
+  {"nome": "trovao_distante", "em": "L13", "desloca": 2.8, "lufs": -24},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21}
+ ],
+ "sfx_novos": {
+  "prato_afastado": ["A clay plate pushed away across a wooden table with a soft scrape and a dull clink, quiet room tone, no voice, no music", 3],
+  "sussurro_ouvido": ["Soft airy breathy rustle like a secret being whispered close to the ear, without any words, subtle and sly, no music", 4],
+  "agua_encontro": ["Two rivers meeting and churning together, agitated swirling water, rushing currents and whirlpool bubbling, magical and wide, no voice, no music", 10]
+ },
+ "trilha": ["Instrumental fairy tale score, regal and warm at first, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; a gentle courtly opening, a sly mysterious middle, a sad tender moment with sparse kalimba, then a flowing water-like swell of strings and harp-like arpeggios as the river is born, ends on a suspended ominous note. No vocals, no choir.", 85]
+}
