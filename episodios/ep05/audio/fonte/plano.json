@@ -1,0 +1,124 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.2,
+  "L11": 1.2
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03",
+   "L04"
+  ],
+  "P3": [
+   "L05",
+   "L06"
+  ],
+  "P4": [
+   "L07"
+  ],
+  "P5": [
+   "L08",
+   "L09"
+  ],
+  "P6": [
+   "L10"
+  ],
+  "P7": [
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "vento_alto",
+   "em": 0,
+   "lufs": -26,
+   "ate": "P2",
+   "fade": 1.5
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L03",
+   "lufs": -25,
+   "desloca": 1.0
+  },
+  {
+   "nome": "passaros_coroa",
+   "em": "L05",
+   "lufs": -25,
+   "desloca": 2.0
+  },
+  {
+   "nome": "contas_balanco",
+   "em": "L06",
+   "lufs": -24
+  },
+  {
+   "nome": "cidade_ejigbo",
+   "em": "P4",
+   "lufs": -25,
+   "ate": "P5",
+   "fade": 1.0
+  },
+  {
+   "nome": "caravana_partindo",
+   "em": "L08",
+   "lufs": -24,
+   "desloca": 0.5
+  },
+  {
+   "nome": "rio_suave",
+   "em": "L11",
+   "lufs": -25,
+   "ate": "P8",
+   "fade": 1.0
+  },
+  {
+   "nome": "disputa_grave",
+   "em": "L12",
+   "lufs": -23
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12.fim",
+   "lufs": -25,
+   "desloca": 1.0
+  }
+ ],
+ "sfx_novos": {
+  "passaros_coroa": [
+   "Small bright birds chirping and fluttering their wings softly, gentle morning mood, warm and close, no voice, no music",
+   4
+  ],
+  "caravana_partindo": [
+   "Many footsteps of a travelling group walking on dry dirt road and fading into the distance, soft cloth rustling, gentle, no voice, no music",
+   5
+  ],
+  "rio_suave": [
+   "Calm river flowing gently over stones, soft water murmur, peaceful, no voice, no music",
+   6
+  ],
+  "disputa_grave": [
+   "Low mysterious rumbling drone with a distant deep drum hit, suspenseful but gentle, fairy tale, no voice",
+   4
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, warm and noble, about the founding of a great ancient city and its first king, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; calm and proud in the middle, then gently mysterious, ends on a suspended unresolved note hinting at a rivalry. No vocals, no choir.",
+  82
+ ]
+}

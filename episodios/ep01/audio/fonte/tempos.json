@@ -1,0 +1,71 @@
+{
+ "duracao_total": 69.64,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 3.2,
+   "texto": "No começo, não existia terra."
+  },
+  {
+   "id": "L02",
+   "inicio": 3.8,
+   "fim": 10.36,
+   "texto": "Só o céu, o Orum, e lá embaixo um mar sem fim, escuro e parado."
+  },
+  {
+   "id": "L03",
+   "inicio": 10.96,
+   "fim": 14.56,
+   "texto": "Não havia montanha, nem árvore, nem gente."
+  },
+  {
+   "id": "L04",
+   "inicio": 15.56,
+   "fim": 24.68,
+   "texto": "Na tradição de Ifé, acima de tudo estava Olodumarê, o Ser Supremo. Ele não tem corpo, nem rosto. Ele é luz."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.28,
+   "fim": 29.36,
+   "texto": "Olodumarê olhou para as águas e decidiu que ali nasceria o mundo."
+  },
+  {
+   "id": "L06",
+   "inicio": 30.36,
+   "fim": 35.0,
+   "texto": "Para essa missão, chamou Obatalá, o mais antigo dos orixás."
+  },
+  {
+   "id": "L07",
+   "inicio": 35.6,
+   "fim": 43.2,
+   "texto": "E entregou a ele uma concha cheia de terra, uma galinha de cinco dedos e uma corrente para descer do céu."
+  },
+  {
+   "id": "L08",
+   "inicio": 43.8,
+   "fim": 50.12,
+   "texto": "Obatalá firmou o opaxorô, seu cajado de metal branco, e foi até a beira do Orum."
+  },
+  {
+   "id": "L09",
+   "inicio": 51.22,
+   "fim": 53.94,
+   "texto": "Lá embaixo, as águas esperavam."
+  },
+  {
+   "id": "L10",
+   "inicio": 54.84,
+   "fim": 60.68,
+   "texto": "Mas no caminho havia uma festa. E na festa, vinho de palma."
+  },
+  {
+   "id": "L11",
+   "inicio": 61.28,
+   "fim": 67.84,
+   "texto": "O que aconteceu ali mudou quem criaria a terra. Isso fica para o próximo episódio."
+  }
+ ]
+}

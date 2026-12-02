@@ -1,0 +1,211 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "OLODUMARE"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "ANTES ALGUÉM ESPERAR CAMINHO PRIMEIRO",
+    "sem QUASE TODO e JÁ"
+   ],
+   [
+    "ANTES QUASE TODO ALGUÉM JÁ ESPERAR PRIMEIRO CAMINHO",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "SUPREMO CRIAR PRIMEIRO EXU",
+    "Olodumarê = SUPREMO (sem corpo); sem VERSÃO"
+   ],
+   [
+    "VERSÃO SUPREMO CRIAR PRIMEIRO EXU",
+    ""
+   ],
+   [
+    "VERSÃO OLODUMARE CRIAR PRIMEIRO EXU",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "EXU NASCER ESTRADA NÃO_TER",
+    "sem QUANDO, TRILHA, ATALHO"
+   ],
+   [
+    "QUANDO EXU NASCER ESTRADA TRILHA ATALHO NÃO_TER",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "EXU PASSO CAMINHO EXISTIR",
+    "sem PRIMEIRO e ANDAR"
+   ],
+   [
+    "EXU PRIMEIRO PASSO ANDAR CAMINHO EXISTIR",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "SUPREMO TAREFA GUARDAR CAMINHO MENSAGEM",
+    "sem VER e LEVAR"
+   ],
+   [
+    "SUPREMO VER TAREFA GUARDAR CAMINHO LEVAR MENSAGEM",
+    ""
+   ],
+   [
+    "OLODUMARE VER TAREFA GUARDAR CAMINHO LEVAR MENSAGEM",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "EXU APARECER ORIXÁ TODO",
+    "sem LADO"
+   ],
+   [
+    "HISTÓRIA EXU APARECER LADO QUASE TODO ORIXÁ",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "EXU JOVEM ÁGIL TRANÇA",
+    "sem CABELO, ALEGRE, PONTA, LONGO"
+   ],
+   [
+    "ELE JOVEM ÁGIL ALEGRE CABELO TRANÇA PONTA LONGO",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "VERMELHO PRETO COR MOVIMENTO",
+    "sem NUNCA PARAR"
+   ],
+   [
+    "VERMELHO PRETO COR LEMBRAR MOVIMENTO NUNCA PARAR",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "EXU VILÃO NÃO MENSAGEIRO GUARDIÃO",
+    "sem ABRIR PORTA FECHAR"
+   ],
+   [
+    "EXU VILÃO NÃO MENSAGEIRO GUARDIÃO ABRIR PORTA FECHAR",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "CONTO EXU BRINCAR APRENDER RÁPIDO",
+    "sem QUEM e SUBESTIMAR"
+   ],
+   [
+    "CONTO EXU BRINCAR QUEM DESPREZAR APRENDER RÁPIDO",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "CONTINUAR PARTE 6",
+    "sem SAGA e CRIAÇÃO"
+   ],
+   [
+    "SAGA CRIAÇÃO CONTINUAR PARTE 6",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L03",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L04",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L03",
+   2
+  ],
+  [
+   "L06",
+   2
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

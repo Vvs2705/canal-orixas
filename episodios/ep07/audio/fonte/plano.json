@@ -1,0 +1,37 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L05": 0.9, "L11": 1.2},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06", "L07"],
+  "P5": ["L08"],
+  "P6": ["L09"],
+  "P7": ["L10", "L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "agua_parada", "em": 0, "lufs": -24, "ate": "P3", "fade": 1.5},
+  {"nome": "lama_bolhas", "em": "P3", "lufs": -24, "ate": "P4", "fade": 1.0},
+  {"nome": "passos_curtos", "em": "L07", "desloca": 0.3, "lufs": -25},
+  {"nome": "contas_balanco", "em": "L08", "desloca": 1.6, "lufs": -24},
+  {"nome": "bruma_nascer", "em": "P6", "lufs": -24, "ate": "P7", "fade": 1.2},
+  {"nome": "sinos_opaxoro", "em": "L10", "desloca": 3.0, "lufs": -26},
+  {"nome": "terra_crescendo", "em": "L11", "lufs": -24, "ate": "P8", "fade": 1.5},
+  {"nome": "brilho_magico", "em": "L11", "desloca": 4.0, "lufs": -25},
+  {"nome": "pulso_luz", "em": "P8", "desloca": 0.5, "lufs": -26},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "agua_parada": ["Still dark lake water at dawn, extremely faint lapping, quiet misty ambience with a soft low airy tone, calm and mysterious, no voice, no music", 22],
+  "lama_bolhas": ["Thick soft mud bubbling slowly underwater, deep muffled blub sounds rising, dark and calm, no voice, no music", 10],
+  "passos_curtos": ["Slow short soft footsteps of a very old woman walking on damp mud and wet grass, gentle and unhurried, no voice, no music", 7],
+  "contas_balanco": ["Soft delicate rattle of small glass and wooden beads on a curved palm-fiber staff being slowly turned in the hands, gentle, close, no voice, no music", 5],
+  "bruma_nascer": ["Gentle airy shimmer of morning mist rising with a soft warm sunrise swell, ethereal glowing texture, no voice, no music", 10]
+ },
+ "trilha": ["Instrumental fairy tale score, slow and serene, misty and ancient lake at dawn with lilac mist, soft marimba and kalimba melody over warm sustained strings, light Yoruba percussion (gentle dundun talking drum, shekere) entering softly, a tender swell in the middle when the old grandmother of the waters appears, ends on a calm mysterious suspended note. No vocals, no choir.", 94]
+}

@@ -1,0 +1,195 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "OGO"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3). Substitutos novos deste episódio: Exu = ORIXÁ MENSAGEIRO; ogó = BASTÃO CURVO.",
+ "falas": {
+  "L01": [
+   [
+    "CÉU TERRA CAMINHO LONGE QUEM",
+    "sem ATÉ, LEVAR e MENSAGEM"
+   ],
+   [
+    "CÉU ATÉ TERRA CAMINHO LONGE QUEM LEVAR MENSAGEM",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "CÉU TERRA FALAR PRECISAR",
+    "sem VERSÃO, MUNDO e GENTE"
+   ],
+   [
+    "VERSÃO MUNDO GENTE CÉU TERRA PRECISAR FALAR",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "ORIXÁ MENSAGEIRO JOVEM RÁPIDO",
+    "Exu = ORIXÁ MENSAGEIRO (substituto); sem ENTÃO, SURGIR e MAGRO"
+   ],
+   [
+    "ENTÃO SURGIR ORIXÁ MENSAGEIRO JOVEM MAGRO RÁPIDO",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "SORRIR SABER TUDO OLHO",
+    "sem ELE, PARAR e NÃO"
+   ],
+   [
+    "ELE SORRIR SABER TUDO OLHO PARAR NÃO",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "CÉU TERRA CORRER MENSAGEM",
+    "sem ORIXÁ, MENSAGEIRO e LEVAR"
+   ],
+   [
+    "ORIXÁ MENSAGEIRO CORRER CÉU TERRA LEVAR MENSAGEM",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "CAMINHO CRUZAR GUARDA DONO",
+    "sem ONDE, ELE, CRUZAR e CAMINHO"
+   ],
+   [
+    "ONDE CAMINHO CRUZAR ELE GUARDA DONO CRUZAR CAMINHO",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "NENHUM MENSAGEM CÉU PASSAR ELE",
+    "sem CHEGAR e SEM"
+   ],
+   [
+    "NENHUM MENSAGEM CHEGAR CÉU SEM PASSAR ELE",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "MÃO BASTÃO CURVO",
+    "ogó = BASTÃO CURVO (substituto); sem LEVAR, OGO e CABAÇA"
+   ],
+   [
+    "MÃO LEVAR OGO BASTÃO CURVO CABAÇA",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "VERMELHO PRETO COR",
+    "sem ORIXÁ, RESPEITAR e ESPERTO"
+   ],
+   [
+    "VERMELHO PRETO COR ORIXÁ RESPEITAR ESPERTO",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "EMBAIXO MATA CRESCER FECHAR CAMINHO",
+    "sem MAS, CRESCER e TODO"
+   ],
+   [
+    "MAS EMBAIXO MATA CRESCER CRESCER FECHAR TODO CAMINHO",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "QUEM ABRIR PASSAGEM PARTE 6",
+    "sem ISSO e FICAR"
+   ],
+   [
+    "QUEM ABRIR PASSAGEM ISSO FICAR PARTE 6",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L11",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L04",
+   1
+  ],
+  [
+   "L03",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

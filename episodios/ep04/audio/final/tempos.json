@@ -1,0 +1,83 @@
+{
+ "duracao_total": 88.94,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 7.04,
+   "texto": "Na tradição iorubá, Obatalá acordou devagar, e o sono tinha ido embora."
+  },
+  {
+   "id": "L02",
+   "inicio": 7.54,
+   "fim": 15.14,
+   "texto": "Olhou para baixo e viu uma coisa que não existia antes: terra."
+  },
+  {
+   "id": "L03",
+   "inicio": 16.14,
+   "fim": 20.3,
+   "texto": "Terra firme, larga, e um homem de pé sobre ela."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.8,
+   "fim": 27.36,
+   "texto": "Era Oduduwa, que dizia, em voz firme, que o chão agora era dele."
+  },
+  {
+   "id": "L05",
+   "inicio": 28.36,
+   "fim": 33.16,
+   "texto": "Na tradição de Ifé, os dois discutiram sobre quem mandava ali."
+  },
+  {
+   "id": "L06",
+   "inicio": 33.66,
+   "fim": 40.3,
+   "texto": "Obatalá lembrava que a missão tinha sido dele, dada por Olodumarê."
+  },
+  {
+   "id": "L07",
+   "inicio": 40.8,
+   "fim": 45.04,
+   "texto": "Oduduwa respondia que foi ele quem desceu, quem espalhou a terra."
+  },
+  {
+   "id": "L08",
+   "inicio": 46.04,
+   "fim": 52.28,
+   "texto": "A disputa cresceu, e o chão de Ifé ficou pesado, como antes de uma tempestade."
+  },
+  {
+   "id": "L09",
+   "inicio": 53.28,
+   "fim": 60.08,
+   "texto": "Então do alto veio uma luz dourada: Olodumarê, que não tem corpo nem rosto."
+  },
+  {
+   "id": "L10",
+   "inicio": 60.58,
+   "fim": 65.14,
+   "texto": "Ele escutou os dois com calma, e não precisou de palavras duras."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.14,
+   "fim": 70.46,
+   "texto": "Oduduwa ficou com o comando da terra e com o trono de Ifé."
+  },
+  {
+   "id": "L12",
+   "inicio": 71.46,
+   "fim": 78.1,
+   "texto": "A Obatalá coube uma tarefa só dele, que mais ninguém faria: moldar os corpos."
+  },
+  {
+   "id": "L13",
+   "inicio": 79.4,
+   "fim": 82.44,
+   "texto": "E com quê, afinal, se molda um corpo?"
+  }
+ ]
+}

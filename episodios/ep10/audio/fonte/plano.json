@@ -1,0 +1,125 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.2,
+  "L11": 1.2
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03"
+  ],
+  "P3": [
+   "L04",
+   "L05"
+  ],
+  "P4": [
+   "L06"
+  ],
+  "P5": [
+   "L07",
+   "L08"
+  ],
+  "P6": [
+   "L09"
+  ],
+  "P7": [
+   "L10",
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "mata_densa",
+   "em": 0,
+   "lufs": -25,
+   "ate": "P3",
+   "fade": 1.5
+  },
+  {
+   "nome": "vento_grave",
+   "em": "P3",
+   "lufs": -27,
+   "ate": "P4",
+   "fade": 1.0
+  },
+  {
+   "nome": "ferramentas_falhando",
+   "em": "L05",
+   "lufs": -24,
+   "desloca": 2.8
+  },
+  {
+   "nome": "ferro_tilintar",
+   "em": "L07",
+   "lufs": -24,
+   "desloca": 2.0
+  },
+  {
+   "nome": "facao_cortando",
+   "em": "L08",
+   "lufs": -22,
+   "desloca": 0.5,
+   "ate": "L09",
+   "fade": 0.8
+  },
+  {
+   "nome": "passos_trilha",
+   "em": "P7",
+   "lufs": -24,
+   "ate": "P8",
+   "fade": 1.0
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L10",
+   "lufs": -25
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12.fim",
+   "lufs": -25,
+   "desloca": 1.0
+  }
+ ],
+ "sfx_novos": {
+  "mata_densa": [
+   "Thick shadowy jungle ambience, low insects, creaking branches and rustling leaves, closed and mysterious, no voice, no music",
+   8
+  ],
+  "ferramentas_falhando": [
+   "Several different tools bouncing and thudding against thick tangled wood and vines, dull ineffective chops, fairy tale cartoon-like, no voice, no music",
+   4
+  ],
+  "facao_cortando": [
+   "A sharp iron machete slicing through tough vines in quick clean strokes, whooshes and snapping fibers, powerful but not violent, no voice, no music",
+   5
+  ],
+  "ferro_tilintar": [
+   "A bright ringing iron blade note, clear metallic shimmer with short reverb, heroic, no voice, no music",
+   3
+  ],
+  "passos_trilha": [
+   "A group of people walking in single file on a freshly cut forest trail, steps on leaves and soft earth, cheerful, birds in the distance, no voice, no music",
+   6
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, tense and mysterious at first in a thick dark forest, then heroic and triumphant when the blacksmith hero opens the path with iron, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings with a rhythmic metallic accent; ends on a suspended mysterious note. No vocals, no choir.",
+  84
+ ]
+}

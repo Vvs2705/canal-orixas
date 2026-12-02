@@ -1,0 +1,77 @@
+{
+ "duracao_total": 88.491,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.28,
+   "texto": "Antes de as águas correrem, existia uma água que não se movia."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.88,
+   "fim": 12.52,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.52,
+   "fim": 19.68,
+   "texto": "Numa das versões, ali vivia Nanã, a mais velha de todas as senhoras das águas."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.28,
+   "fim": 27.633,
+   "texto": "Ela não mora no mar, nem no rio que corre. Mora no fundo do lago, onde a água dorme."
+  },
+  {
+   "id": "L05",
+   "inicio": 28.633,
+   "fim": 34.289,
+   "texto": "Lá embaixo, a lama é macia, escura e muito antiga."
+  },
+  {
+   "id": "L06",
+   "inicio": 35.189,
+   "fim": 42.149,
+   "texto": "Nanã é lembrada como a avó dos orixás. Quando ela chegou, quase tudo ainda era novo."
+  },
+  {
+   "id": "L07",
+   "inicio": 42.749,
+   "fim": 50.109,
+   "texto": "Ela anda devagar, de passos curtos e olhar calmo. Quem a vê aprende a esperar."
+  },
+  {
+   "id": "L08",
+   "inicio": 50.709,
+   "fim": 58.309,
+   "texto": "Nas mãos, leva o ibiri, um feixe curvo de nervuras de palmeira, enfeitado de contas lilases."
+  },
+  {
+   "id": "L09",
+   "inicio": 58.909,
+   "fim": 64.956,
+   "texto": "Lilás e branco são as suas cores, como a bruma que sobe do lago ao amanhecer."
+  },
+  {
+   "id": "L10",
+   "inicio": 65.556,
+   "fim": 70.794,
+   "texto": "Por ser a mais antiga, é respeitada até pelos orixás que chegaram depois dela."
+  },
+  {
+   "id": "L11",
+   "inicio": 71.394,
+   "fim": 76.631,
+   "texto": "Daquela lama, contam, foram moldados os primeiros humanos."
+  },
+  {
+   "id": "L12",
+   "inicio": 77.831,
+   "fim": 81.991,
+   "texto": "A saga da criação continua na Parte 5."
+  }
+ ]
+}

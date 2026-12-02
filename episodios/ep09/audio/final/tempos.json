@@ -1,0 +1,77 @@
+{
+ "duracao_total": 87.2,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.5,
+   "fim": 8.34,
+   "texto": "Antes de quase todos, alguém já estava de pé, esperando o primeiro caminho."
+  },
+  {
+   "id": "L02",
+   "inicio": 8.79,
+   "fim": 15.51,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 16.41,
+   "fim": 22.41,
+   "texto": "Numa das versões, o primeiro ser criado por Olodumarê foi Exu."
+  },
+  {
+   "id": "L04",
+   "inicio": 22.86,
+   "fim": 30.38,
+   "texto": "Quando ele nasceu, ainda não havia nenhuma estrada, nem trilha, nem atalho."
+  },
+  {
+   "id": "L05",
+   "inicio": 31.08,
+   "fim": 37.32,
+   "texto": "Então Exu deu o primeiro passo, e por onde ele passou o caminho passou a existir."
+  },
+  {
+   "id": "L06",
+   "inicio": 37.92,
+   "fim": 45.12,
+   "texto": "Olodumarê viu aquilo e lhe deu uma tarefa: guardar os caminhos e levar as mensagens."
+  },
+  {
+   "id": "L07",
+   "inicio": 45.57,
+   "fim": 50.45,
+   "texto": "Por isso, nas histórias, Exu aparece ao lado de quase todos os orixás."
+  },
+  {
+   "id": "L08",
+   "inicio": 50.95,
+   "fim": 56.15,
+   "texto": "Ele é jovem, ágil e bem-humorado, com o cabelo trançado numa ponta longa."
+  },
+  {
+   "id": "L09",
+   "inicio": 56.65,
+   "fim": 61.61,
+   "texto": "Vermelho e preto, as suas cores, lembram o movimento que nunca para."
+  },
+  {
+   "id": "L10",
+   "inicio": 62.21,
+   "fim": 69.09,
+   "texto": "Exu não é vilão. É mensageiro e guardião, aquele que abre e fecha as portas."
+  },
+  {
+   "id": "L11",
+   "inicio": 69.54,
+   "fim": 76.26,
+   "texto": "Nos contos ele brinca, e quem o subestima aprende rápido."
+  },
+  {
+   "id": "L12",
+   "inicio": 77.26,
+   "fim": 80.7,
+   "texto": "A saga da criação continua na Parte 6."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "duracao_total": 88.7,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.44,
+   "texto": "Obatalá tinha uma tarefa só dele: moldar os corpos."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.04,
+   "fim": 13.0,
+   "texto": "Na tradição iorubá, foi ele quem fez os primeiros seres humanos."
+  },
+  {
+   "id": "L03",
+   "inicio": 14.2,
+   "fim": 19.56,
+   "texto": "Mas tentou barro daqui e dali, e nada servia, nada ficava de pé."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.16,
+   "fim": 26.48,
+   "texto": "Então ouviu falar de uma senhora muito antiga, que vivia perto de um lago."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.08,
+   "fim": 35.32,
+   "texto": "Na versão brasileira, ela se chama Nanã, e guarda a lama do fundo das águas."
+  },
+  {
+   "id": "L06",
+   "inicio": 35.92,
+   "fim": 40.96,
+   "texto": "Nanã olhou para ele, com calma, e cedeu a lama do fundo do lago."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.56,
+   "fim": 46.92,
+   "texto": "Obatalá ajoelhou e começou a moldar, com suas mãos grandes de oleiro."
+  },
+  {
+   "id": "L08",
+   "inicio": 47.52,
+   "fim": 55.12,
+   "texto": "Uma cabeça, dois braços, duas pernas. Um corpo, e depois outro, e outro mais."
+  },
+  {
+   "id": "L09",
+   "inicio": 55.72,
+   "fim": 62.04,
+   "texto": "Estavam prontos, mas parados, como estátuas de barro, esperando o último gesto."
+  },
+  {
+   "id": "L10",
+   "inicio": 62.64,
+   "fim": 68.72,
+   "texto": "Do alto, Olodumarê, a luz sem rosto, soprou sobre eles."
+  },
+  {
+   "id": "L11",
+   "inicio": 69.32,
+   "fim": 75.16,
+   "texto": "E o barro ganhou calor, os olhos se abriram, e o primeiro humano respirou!"
+  },
+  {
+   "id": "L12",
+   "inicio": 76.36,
+   "fim": 82.2,
+   "texto": "Dizem que, quando a vida termina, o corpo volta à terra, em paz, de onde veio."
+  }
+ ]
+}

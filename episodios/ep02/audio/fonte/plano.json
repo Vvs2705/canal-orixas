@@ -1,0 +1,42 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L04": 1.2, "L07": 1.0, "L08": 1.0, "L10": 0.8, "L12": 1.3},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08"],
+  "P6": ["L09", "L10"],
+  "P7": ["L11", "L12"],
+  "P8": ["L13"]
+ },
+ "sfx": [
+  {"nome": "festa_longe", "em": 0, "lufs": -23, "ate": "P2", "fade": 2.0},
+  {"nome": "vinho_servindo", "em": "L02", "desloca": 2.2, "lufs": -24},
+  {"nome": "sinos_opaxoro", "em": "L02", "desloca": 0.3, "lufs": -26},
+  {"nome": "sono_suave", "em": "P2", "lufs": -26, "ate": "P3", "fade": 1.5},
+  {"nome": "pulso_luz", "em": "L05", "desloca": 2.0, "lufs": -23},
+  {"nome": "corrente_ouro", "em": "L06", "desloca": 2.5, "lufs": -24},
+  {"nome": "corrente_ouro", "em": "L07", "lufs": -23},
+  {"nome": "vento_alto", "em": "P4", "lufs": -26, "ate": "P5", "fade": 1.0},
+  {"nome": "ondas_escuras", "em": "P5", "lufs": -23, "ate": "P7", "fade": 1.5},
+  {"nome": "terra_caindo", "em": "L09", "desloca": 1.0, "lufs": -22},
+  {"nome": "galinha_ciscando", "em": "L10", "desloca": 1.2, "lufs": -23, "ate": "L11.fim", "fade": 1.0},
+  {"nome": "terra_crescendo", "em": "P7", "lufs": -23, "ate": "P8", "fade": 1.5},
+  {"nome": "brilho_magico", "em": "L12", "desloca": 4.0, "lufs": -25},
+  {"nome": "pulso_luz", "em": "P8", "desloca": 0.5, "lufs": -26},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L13.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "vinho_servindo": ["Palm wine poured from a gourd into a calabash cup, gentle liquid glugging, warm and close, no voice, no music", 3],
+  "sono_suave": ["Very soft calm deep breathing of a sleeping old man, peaceful night ambience with faint crickets, gentle, no music", 10],
+  "terra_caindo": ["Handful of soil and sand pouring from a shell and splashing softly onto dark water, magical sparkle, no voice", 4],
+  "galinha_ciscando": ["A hen clucking softly and scratching earth with its feet, playful, gentle crunch of soil, fairy tale mood, no music", 8],
+  "terra_crescendo": ["Deep warm rumble of land rising and spreading over the sea, soft earth cracking and growing, magical swell, no voice, no music", 12]
+ },
+ "trilha": ["Instrumental fairy tale score, warm and festive at first then sleepy and mysterious, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; middle section calm lullaby, final part builds to a magical sparkling crescendo when land is born, ends on a suspended mysterious note. No vocals, no choir.", 85]
+}

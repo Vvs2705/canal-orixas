@@ -1,0 +1,120 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.2,
+  "L11": 1.2
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03"
+  ],
+  "P3": [
+   "L04",
+   "L05"
+  ],
+  "P4": [
+   "L06"
+  ],
+  "P5": [
+   "L07",
+   "L08"
+  ],
+  "P6": [
+   "L09",
+   "L10"
+  ],
+  "P7": [
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "vento_alto",
+   "em": 0,
+   "lufs": -26,
+   "ate": "P2",
+   "fade": 1.5
+  },
+  {
+   "nome": "mensagem_ecoando",
+   "em": "L01",
+   "lufs": -25,
+   "desloca": 3.0
+  },
+  {
+   "nome": "pulso_luz",
+   "em": "L04",
+   "lufs": -24
+  },
+  {
+   "nome": "passos_correndo",
+   "em": "L06",
+   "lufs": -23,
+   "ate": "L06.fim",
+   "fade": 0.5
+  },
+  {
+   "nome": "vento_alto",
+   "em": "L07",
+   "lufs": -26,
+   "ate": "P6",
+   "fade": 1.0
+  },
+  {
+   "nome": "ogo_cabacinhas",
+   "em": "L09",
+   "lufs": -24,
+   "desloca": 0.2
+  },
+  {
+   "nome": "mata_crescendo",
+   "em": "L11",
+   "lufs": -22,
+   "ate": "P8",
+   "fade": 1.0
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12.fim",
+   "lufs": -25,
+   "desloca": 1.0
+  }
+ ],
+ "sfx_novos": {
+  "passos_correndo": [
+   "Quick light footsteps of a young person running fast on dirt road, playful, bare feet, no voice, no music",
+   5
+  ],
+  "mensagem_ecoando": [
+   "Airy magical whispers and soft echoing chimes traveling across the sky like messages passing, mysterious and playful, no intelligible words, no music",
+   4
+  ],
+  "ogo_cabacinhas": [
+   "Small dry gourds and seed rattles shaking lightly on a curved wooden staff, playful rattle, close, no voice, no music",
+   3
+  ],
+  "mata_crescendo": [
+   "Dense jungle foliage rapidly growing and closing in, creaking vines, rustling leaves swelling, mysterious, no voice, no music",
+   7
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, playful and quick-witted, about a swift young messenger running between sky and earth, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, pizzicato strings; lively and bouncy at first, then slower and mysterious as the forest closes the roads, ends on a suspended curious note. No vocals, no choir.",
+  84
+ ]
+}

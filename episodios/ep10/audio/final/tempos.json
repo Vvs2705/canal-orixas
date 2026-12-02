@@ -1,0 +1,77 @@
+{
+ "duracao_total": 85.9,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 8.24,
+   "texto": "A terra estava pronta, mas a mata crescera tão fechada que ninguém passava."
+  },
+  {
+   "id": "L02",
+   "inicio": 8.84,
+   "fim": 15.48,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 16.68,
+   "fim": 22.44,
+   "texto": "Numa das versões, os orixás desceram do Orum e pararam diante de um muro de folhas."
+  },
+  {
+   "id": "L04",
+   "inicio": 23.04,
+   "fim": 30.4,
+   "texto": "Cipós grossos, galhos entrelaçados e sombra por todo lado. Não havia por onde seguir."
+  },
+  {
+   "id": "L05",
+   "inicio": 31.0,
+   "fim": 37.8,
+   "texto": "Cada orixá tentou abrir caminho com as ferramentas que tinha. Nenhuma deu conta."
+  },
+  {
+   "id": "L06",
+   "inicio": 38.4,
+   "fim": 43.52,
+   "texto": "Foi então que Ogum se adiantou, o ferreiro de ombros largos e braços fortes."
+  },
+  {
+   "id": "L07",
+   "inicio": 44.12,
+   "fim": 49.32,
+   "texto": "Na mão, trazia um facão de ferro, forjado por ele mesmo."
+  },
+  {
+   "id": "L08",
+   "inicio": 49.92,
+   "fim": 55.6,
+   "texto": "O ferro cortou os cipós como se fossem fios, e a mata abriu uma trilha."
+  },
+  {
+   "id": "L09",
+   "inicio": 56.2,
+   "fim": 61.8,
+   "texto": "Ogum seguiu na frente, golpe após golpe, e os outros orixás vieram atrás."
+  },
+  {
+   "id": "L10",
+   "inicio": 62.4,
+   "fim": 65.52,
+   "texto": "Foi assim que o ferro ganhou fama de abrir caminhos."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.12,
+   "fim": 71.24,
+   "texto": "Por isso Ogum é lembrado como o senhor do ferro, vestido de azul-escuro."
+  },
+  {
+   "id": "L12",
+   "inicio": 72.44,
+   "fim": 79.4,
+   "texto": "Mas céu e terra ainda estavam perto demais. Na Parte 7, algo vai afastá-los."
+  }
+ ]
+}

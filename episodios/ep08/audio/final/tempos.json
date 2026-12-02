@@ -1,0 +1,77 @@
+{
+ "duracao_total": 82.199,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.612,
+   "texto": "Do céu até a terra, o caminho era longo. Quem faria os recados correrem?"
+  },
+  {
+   "id": "L02",
+   "inicio": 7.212,
+   "fim": 13.913,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.113,
+   "fim": 20.393,
+   "texto": "Numa das versões, o mundo já tinha gente, e o céu e a terra precisavam se falar."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.993,
+   "fim": 26.753,
+   "texto": "Foi então que surgiu Exu, um orixá jovem, magro e muito ligeiro."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.353,
+   "fim": 32.233,
+   "texto": "Ele tem sorriso de quem sabe de tudo e olhos que não ficam parados."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.833,
+   "fim": 37.713,
+   "texto": "Exu corria entre o Orum e o Aiyê, levando recados de lá para cá."
+  },
+  {
+   "id": "L07",
+   "inicio": 38.313,
+   "fim": 44.125,
+   "texto": "Onde os caminhos se cruzam, ele fica de guarda. É o dono das encruzilhadas."
+  },
+  {
+   "id": "L08",
+   "inicio": 44.725,
+   "fim": 48.405,
+   "texto": "Nenhuma mensagem chegava ao céu sem passar por ele."
+  },
+  {
+   "id": "L09",
+   "inicio": 49.005,
+   "fim": 53.885,
+   "texto": "Na mão, leva o ogó, um bastão curvo com cabacinhas penduradas."
+  },
+  {
+   "id": "L10",
+   "inicio": 54.485,
+   "fim": 61.499,
+   "texto": "Vermelho e preto são as suas cores, e os outros orixás aprenderam a respeitar sua esperteza."
+  },
+  {
+   "id": "L11",
+   "inicio": 62.099,
+   "fim": 69.459,
+   "texto": "Mas lá embaixo, a mata foi crescendo, crescendo, e fechou todos os caminhos."
+  },
+  {
+   "id": "L12",
+   "inicio": 70.659,
+   "fim": 75.699,
+   "texto": "Quem abriria passagem? Isso fica para a Parte 6."
+  }
+ ]
+}

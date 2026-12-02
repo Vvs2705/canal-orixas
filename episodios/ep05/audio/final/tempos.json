@@ -1,0 +1,77 @@
+{
+ "duracao_total": 87.18,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.0,
+   "texto": "Toda cidade grande começa de um primeiro chão, e de alguém que o escolhe."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.6,
+   "fim": 15.08,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 16.28,
+   "fim": 22.36,
+   "texto": "O primeiro rei de Ifé foi Oduduwa, segundo uma das versões."
+  },
+  {
+   "id": "L04",
+   "inicio": 22.96,
+   "fim": 28.16,
+   "texto": "Nela, ele é um homem forte, de olhar firme e porte de rei."
+  },
+  {
+   "id": "L05",
+   "inicio": 28.76,
+   "fim": 35.0,
+   "texto": "Na cabeça levava o adé, uma coroa alta de contas, com pássaros no topo."
+  },
+  {
+   "id": "L06",
+   "inicio": 35.6,
+   "fim": 39.52,
+   "texto": "As contas caíam como um véu diante do rosto do rei."
+  },
+  {
+   "id": "L07",
+   "inicio": 40.12,
+   "fim": 47.4,
+   "texto": "Foi ele quem fez do primeiro chão uma cidade, onde o povo aprendeu a viver junto e a se organizar."
+  },
+  {
+   "id": "L08",
+   "inicio": 48.0,
+   "fim": 56.4,
+   "texto": "Dizem que seus descendentes partiram para fundar outras cidades iorubás, cada um com sua coroa."
+  },
+  {
+   "id": "L09",
+   "inicio": 57.0,
+   "fim": 61.8,
+   "texto": "Por isso muitos reis iorubás contam que descendem de Oduduwa."
+  },
+  {
+   "id": "L10",
+   "inicio": 62.4,
+   "fim": 68.24,
+   "texto": "Mas existe outra versão: nela, Oduduwa é uma divindade feminina."
+  },
+  {
+   "id": "L11",
+   "inicio": 68.84,
+   "fim": 74.12,
+   "texto": "As tradições variam, como rios que seguem o mesmo caminho."
+  },
+  {
+   "id": "L12",
+   "inicio": 75.32,
+   "fim": 80.68,
+   "texto": "E a disputa pelo comando de Ifé, com Obatalá, também faz parte dessa história."
+  }
+ ]
+}

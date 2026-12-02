@@ -1,0 +1,123 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.2,
+  "L11": 1.2
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03",
+   "L04"
+  ],
+  "P3": [
+   "L05",
+   "L06"
+  ],
+  "P4": [
+   "L07",
+   "L08"
+  ],
+  "P5": [
+   "L09"
+  ],
+  "P6": [
+   "L10"
+  ],
+  "P7": [
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "agua_parada",
+   "em": "L04",
+   "lufs": -26,
+   "ate": "P4",
+   "fade": 1.5
+  },
+  {
+   "nome": "lama_bolhas",
+   "em": "L06",
+   "lufs": -24,
+   "desloca": 1.5
+  },
+  {
+   "nome": "barro_moldando",
+   "em": "P4",
+   "lufs": -23,
+   "ate": "P5",
+   "fade": 1.0
+  },
+  {
+   "nome": "bruma_nascer",
+   "em": "P5",
+   "lufs": -26,
+   "ate": "P6",
+   "fade": 1.0
+  },
+  {
+   "nome": "sopro_luz",
+   "em": "L10",
+   "lufs": -23,
+   "desloca": 1.5
+  },
+  {
+   "nome": "coracao_batendo",
+   "em": "L11",
+   "lufs": -22,
+   "desloca": 1.0
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L11",
+   "lufs": -25,
+   "desloca": 3.0
+  },
+  {
+   "nome": "terra_crescendo",
+   "em": "P8",
+   "lufs": -26,
+   "ate": "L12.fim",
+   "fade": 1.5
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12.fim",
+   "lufs": -25,
+   "desloca": 1.0
+  }
+ ],
+ "sfx_novos": {
+  "barro_moldando": [
+   "Wet clay being shaped and squeezed by big hands, soft squelching and smoothing sounds, warm and close, no voice, no music",
+   6
+  ],
+  "sopro_luz": [
+   "A great gentle magical breath of wind blowing down from the sky with soft sparkling chimes, awe and wonder, no voice",
+   4
+  ],
+  "coracao_batendo": [
+   "A soft warm heartbeat starting slowly and getting stronger, followed by a first deep breath, gentle, no voice, no music",
+   5
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, tender and wondrous, about a god shaping the first humans from clay by a lake, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; calm and patient in the middle, a soft hush before the moment of life, then a warm glowing crescendo when the first human breathes, ends peaceful. No vocals, no choir.",
+  82
+ ]
+}

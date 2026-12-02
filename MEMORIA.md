@@ -148,6 +148,7 @@ Toda thread, ao terminar por completo, atualiza a memória do projeto e este MEM
 - **Nome: "Contos Ancestrais"** (escolha do Vinicius, 27/11). Amplo de propósito: o canal vai ter conteúdo de **candomblé e umbanda**, então o nome não cita "orixás" ("Saga dos Orixás" foi descartado). Slogan: "Histórias do candomblé e da umbanda". @ sugerido: `@contosancestrais` (conferir ao criar).
 - **Logo 800x800**, **capa do YouTube 2560x1440** e **textos de bio** (YouTube, TikTok, Instagram) prontos em `MARCA DO CANAL\` (ver MARCA.md). Feitos com a arte aprovada e Pillow, sem créditos; `gen_marca.py` refaz os dois.
 - Falta: criar/renomear o canal e o @ nas redes, subir logo, capa e bio. Quando houver arte de guias da umbanda, dá para pô-los no banner.
+- Onde parou (02/12): marca entregue e thread encerrada; legenda e hashtags da 1ª postagem no TikTok (Ep. 1) passadas ao Vinicius em 27/11. Resumo também no repositório `vstack-agentes`, `_memoria/canal-orixas.md` (PR #35).
 
 ## Fila de publicação (27/11)
 

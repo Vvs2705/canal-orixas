@@ -1,0 +1,196 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "NANA",
+  "IBIRI"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "ANTES ÁGUA CORRER ÁGUA PARAR",
+    "sem EXISTIR"
+   ],
+   [
+    "ANTES ÁGUA CORRER EXISTIR ÁGUA PARAR",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "MULHER VELHO ÁGUA VIVER",
+    "Nanã = MULHER VELHA ÁGUA (substituto); sem NANA e MAIS"
+   ],
+   [
+    "VERSÃO NANA VIVER MULHER MAIS VELHO ÁGUA",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "NÃO_MORAR MAR RIO MORAR LAGO",
+    "sem CORRER, FUNDO, ÁGUA, DORMIR"
+   ],
+   [
+    "ELA NÃO_MORAR MAR RIO CORRER MORAR LAGO FUNDO&PROFUNDO ÁGUA DORMIR",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "EMBAIXO LAMA MACIO ESCURO",
+    "sem LÁ e ANTIGO"
+   ],
+   [
+    "LÁ EMBAIXO LAMA MACIO ESCURO ANTIGO",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "AVÓ ORIXÁ ELA CHEGAR NOVO",
+    "AVÓ ORIXÁ já nomeia a Nanã; sem LEMBRAR, QUANDO, QUASE, TUDO"
+   ],
+   [
+    "NANA LEMBRAR AVÓ ORIXÁ QUANDO ELA CHEGAR QUASE TUDO NOVO",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "ANDAR DEVAGAR OLHAR CALMA APRENDER ESPERAR",
+    "sem PASSO CURTO, VER"
+   ],
+   [
+    "ELA ANDAR DEVAGAR PASSO CURTO OLHAR CALMA VER APRENDER ESPERAR",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "MÃO CAJADO CURVO LILÁS",
+    "IBIRI = CAJADO CURVO; sem PALMEIRA e CONTA"
+   ],
+   [
+    "MÃO LEVAR CAJADO CURVO IBIRI PALMEIRA CONTA LILÁS",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "LILÁS BRANCO COR NÉVOA LAGO SUBIR",
+    "sem AMANHECER"
+   ],
+   [
+    "LILÁS BRANCO COR NÉVOA SUBIR LAGO AMANHECER",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "ANTIGO RESPEITAR ORIXÁ",
+    "sem MAIS, ATÉ, CHEGAR e DEPOIS"
+   ],
+   [
+    "ELA MAIS ANTIGO RESPEITAR ATÉ ORIXÁ CHEGAR DEPOIS",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "LAMA PRIMEIRO HUMANO MOLDAR",
+    "sem CONTAR"
+   ],
+   [
+    "LAMA CONTAR MOLDAR PRIMEIRO HUMANO",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "SAGA CONTINUAR PARTE 5",
+    "sem CRIAÇÃO"
+   ],
+   [
+    "SAGA CRIAÇÃO CONTINUAR PARTE 5",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L03",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L04",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

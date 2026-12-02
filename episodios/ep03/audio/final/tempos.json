@@ -1,0 +1,77 @@
+{
+ "duracao_total": 86.0,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.64,
+   "texto": "Antes de quase todos, já existia Obatalá."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.14,
+   "fim": 11.38,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.38,
+   "fim": 20.94,
+   "texto": "Numa das versões, ele é o mais antigo dos orixás, o grande orixá, o primeiro a ser enviado."
+  },
+  {
+   "id": "L04",
+   "inicio": 21.44,
+   "fim": 27.12,
+   "texto": "Seu nome costuma ser entendido como rei do pano branco."
+  },
+  {
+   "id": "L05",
+   "inicio": 28.12,
+   "fim": 34.28,
+   "texto": "Por isso tudo nele é branco: o pano que o veste, as contas no peito, o metal do cajado."
+  },
+  {
+   "id": "L06",
+   "inicio": 34.78,
+   "fim": 42.7,
+   "texto": "Para o povo iorubá, o branco lembra paz, calma e começo."
+  },
+  {
+   "id": "L07",
+   "inicio": 43.7,
+   "fim": 48.5,
+   "texto": "O cajado se chama opaxorô, e é feito de metal branco."
+  },
+  {
+   "id": "L08",
+   "inicio": 49.3,
+   "fim": 54.82,
+   "texto": "Obatalá anda devagar, com passos firmes, porque não tem pressa."
+  },
+  {
+   "id": "L09",
+   "inicio": 55.32,
+   "fim": 61.64,
+   "texto": "Dizem que ele escuta com calma antes de decidir qualquer coisa, e que nunca levanta a voz."
+  },
+  {
+   "id": "L10",
+   "inicio": 62.64,
+   "fim": 66.08,
+   "texto": "Foi a ele que Olodumarê entregou a missão de criar a terra."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.88,
+   "fim": 71.92,
+   "texto": "Mas um copo de vinho de palma mudou o rumo dessa missão."
+  },
+  {
+   "id": "L12",
+   "inicio": 73.02,
+   "fim": 79.5,
+   "texto": "E o que veio depois, a saga da criação ainda vai contar, passo a passo."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "duracao_total": 89.84,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.48,
+   "texto": "Na tradição iorubá, Obatalá chegou à festa, e a festa era boa demais."
+  },
+  {
+   "id": "L02",
+   "inicio": 7.08,
+   "fim": 11.08,
+   "texto": "Pôs o opaxorô de lado e aceitou um copo de vinho de palma."
+  },
+  {
+   "id": "L03",
+   "inicio": 11.68,
+   "fim": 18.64,
+   "texto": "Bebeu um copo, depois outro. E o sono veio, pesado e manso."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.24,
+   "fim": 27.0,
+   "texto": "Obatalá adormeceu, e a concha cheia de terra ficou esquecida ao lado dele."
+  },
+  {
+   "id": "L05",
+   "inicio": 28.2,
+   "fim": 34.52,
+   "texto": "Numa das versões, quem viu a concha foi Oduduwa, um homem forte, de porte de rei."
+  },
+  {
+   "id": "L06",
+   "inicio": 35.12,
+   "fim": 39.28,
+   "texto": "Ele pegou a concha, a galinha de cinco dedos e a corrente dourada."
+  },
+  {
+   "id": "L07",
+   "inicio": 39.88,
+   "fim": 45.96,
+   "texto": "Desceu pela corrente, elo por elo, até onde ela chegava."
+  },
+  {
+   "id": "L08",
+   "inicio": 46.96,
+   "fim": 54.72,
+   "texto": "Lá embaixo, as águas se mexiam, escuras, sem fim."
+  },
+  {
+   "id": "L09",
+   "inicio": 55.72,
+   "fim": 58.6,
+   "texto": "Ele despejou a terra da concha sobre o mar."
+  },
+  {
+   "id": "L10",
+   "inicio": 59.2,
+   "fim": 62.56,
+   "texto": "Soltou a galinha, e ela começou a ciscar!"
+  },
+  {
+   "id": "L11",
+   "inicio": 63.36,
+   "fim": 69.84,
+   "texto": "Onde ela ciscava, a terra se espalhava, cada vez mais larga, até virar chão firme."
+  },
+  {
+   "id": "L12",
+   "inicio": 70.44,
+   "fim": 76.84,
+   "texto": "Assim nasceu o primeiro pedaço do mundo, o lugar que o povo iorubá chama de Ifé."
+  },
+  {
+   "id": "L13",
+   "inicio": 78.14,
+   "fim": 83.34,
+   "texto": "Mas Obatalá ainda dormia. E um dia ele ia acordar."
+  }
+ ]
+}

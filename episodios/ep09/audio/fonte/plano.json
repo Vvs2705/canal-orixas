@@ -1,0 +1,36 @@
+{
+ "inicio": 0.5,
+ "pausa": 0.45,
+ "pausa_depois": {"L02": 0.9, "L04": 0.7, "L05": 0.6, "L07": 0.5, "L08": 0.5, "L09": 0.6, "L11": 1.0},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06", "L07"],
+  "P5": ["L08"],
+  "P6": ["L09"],
+  "P7": ["L10", "L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "vazio_dourado", "em": 0, "lufs": -25, "ate": "P2", "fade": 1.5},
+  {"nome": "esfera_pulsando", "em": "P2", "lufs": -24, "ate": "P3", "fade": 1.0},
+  {"nome": "brilho_magico", "em": "L04.fim", "desloca": 0.1, "lufs": -22},
+  {"nome": "primeiro_passo", "em": "L05", "desloca": 1.6, "lufs": -22},
+  {"nome": "caminho_nascendo", "em": "P4", "lufs": -24, "ate": "P5", "fade": 1.0},
+  {"nome": "sinos_opaxoro", "em": "P5", "desloca": 0.5, "lufs": -26},
+  {"nome": "vento_alto", "em": "L09", "lufs": -26, "ate": "P7", "fade": 1.0},
+  {"nome": "portas_luz", "em": "L10", "desloca": 3.8, "lufs": -24},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "vazio_dourado": ["Vast hollow empty space ambience with a faint distant golden shimmer and a low airy hum, hushed and mysterious, no voice, no music", 18],
+  "esfera_pulsando": ["Warm pulsing magical energy sphere humming with a slow heartbeat throb and soft sparkles, glowing and sacred, no voice, no music", 14],
+  "primeiro_passo": ["A single soft footstep on dry earth followed by a gentle magical shimmer as a path of light appears on the ground, no voice, no music", 4],
+  "caminho_nascendo": ["Glowing trail of golden light spreading across the ground, rising soft sparkling whoosh with warm gentle crackling and light footsteps, magical, no voice, no music", 9],
+  "portas_luz": ["Four soft magical doors of light opening and closing one after another with gentle chimes and airy swooshes, no voice, no music", 6]
+ },
+ "trilha": ["Instrumental fairy tale score, begins in a hushed golden void with a single shimmering kalimba note, then a playful lively rhythm grows as the first path appears: bright marimba, light Yoruba percussion (dundun talking drum, shekere), warm soft strings, joyful and mischievous, ends on an open suspended magical chord. No vocals, no choir.", 88]
+}

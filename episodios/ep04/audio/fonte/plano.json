@@ -1,0 +1,266 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.5,
+ "pausa_depois": {
+  "L02": 1.0,
+  "L04": 1.0,
+  "L07": 1.0,
+  "L08": 1.0,
+  "L10": 1.0,
+  "L11": 1.0,
+  "L12": 1.3
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P01": [
+   "L01"
+  ],
+  "P02": [
+   "L02"
+  ],
+  "P03": [
+   "L03"
+  ],
+  "P04": [
+   "L04"
+  ],
+  "P05": [
+   "L05"
+  ],
+  "P06": [
+   "L06"
+  ],
+  "P07": [
+   "L07"
+  ],
+  "P08": [
+   "L08"
+  ],
+  "P09": [
+   "L09"
+  ],
+  "P10": [
+   "L10"
+  ],
+  "P11": [
+   "L11"
+  ],
+  "P12": [
+   "L12"
+  ],
+  "P13": [
+   "L13"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "vento_alto",
+   "em": 0,
+   "lufs": -28,
+   "ate": "P03",
+   "fade": 1.5
+  },
+  {
+   "nome": "pano_seda",
+   "em": 2.5,
+   "lufs": -30
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": 3.6,
+   "lufs": -28,
+   "ate": 5.6,
+   "fade": 1.0
+  },
+  {
+   "nome": "pano_seda",
+   "em": "P02",
+   "lufs": -30
+  },
+  {
+   "nome": "passos_sinos",
+   "em": 10.0,
+   "lufs": -27,
+   "ate": "P03",
+   "fade": 0.5
+  },
+  {
+   "nome": "terra_crescendo",
+   "em": "L02",
+   "lufs": -24,
+   "desloca": 1.5
+  },
+  {
+   "nome": "galinha_ciscando",
+   "em": "P03",
+   "lufs": -30,
+   "ate": "P05",
+   "fade": 1.0
+  },
+  {
+   "nome": "ondas_calmas",
+   "em": "P03",
+   "lufs": -32,
+   "ate": "P08",
+   "fade": 1.5
+  },
+  {
+   "nome": "corrente_ouro",
+   "em": "P04",
+   "lufs": -31,
+   "ate": 26.8,
+   "fade": 1.0
+  },
+  {
+   "nome": "pano_seda",
+   "em": "P04",
+   "lufs": -32
+  },
+  {
+   "nome": "contas_balanco",
+   "em": 25.3,
+   "lufs": -29
+  },
+  {
+   "nome": "cajado_batida",
+   "em": 26.8,
+   "lufs": -31
+  },
+  {
+   "nome": "passos_sinos",
+   "em": "P05",
+   "lufs": -25,
+   "ate": 31.2,
+   "fade": 0.4
+  },
+  {
+   "nome": "contas_balanco",
+   "em": 29.7,
+   "lufs": -28
+  },
+  {
+   "nome": "cajado_batida",
+   "em": 31.8,
+   "lufs": -25
+  },
+  {
+   "nome": "tensao_surda",
+   "em": 32.0,
+   "lufs": -26,
+   "ate": "P08",
+   "fade": 1.0
+  },
+  {
+   "nome": "pano_seda",
+   "em": 35.45,
+   "lufs": -30
+  },
+  {
+   "nome": "braceletes_bronze",
+   "em": 41.1,
+   "lufs": -27
+  },
+  {
+   "nome": "braceletes_bronze",
+   "em": 43.6,
+   "lufs": -29
+  },
+  {
+   "nome": "vento_rugindo",
+   "em": "P08",
+   "lufs": -24,
+   "ate": 54.4,
+   "fade": 0.25
+  },
+  {
+   "nome": "galinha_assustada",
+   "em": 47.2,
+   "lufs": -25
+  },
+  {
+   "nome": "trovao_distante",
+   "em": 51.75,
+   "lufs": -24
+  },
+  {
+   "nome": "coral_dourado",
+   "em": 55.25,
+   "lufs": -25,
+   "ate": "P11",
+   "fade": 2.0
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L09",
+   "lufs": -24,
+   "desloca": 1.5
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": 57.3,
+   "lufs": -28,
+   "ate": 60.0,
+   "fade": 1.0
+  },
+  {
+   "nome": "amanhecer_passaros",
+   "em": 64.0,
+   "lufs": -30,
+   "ate": "P11",
+   "fade": 1.0
+  },
+  {
+   "nome": "coroa_ouro",
+   "em": "L11",
+   "lufs": -23,
+   "desloca": 2.0
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": 75.1,
+   "lufs": -27
+  },
+  {
+   "nome": "barro_gota",
+   "em": 80.6,
+   "lufs": -25
+  },
+  {
+   "nome": "agua_parada",
+   "em": "P13",
+   "lufs": -32,
+   "ate": "fim",
+   "fade": 1.0
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L13.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  }
+ ],
+ "trilha": [
+  "Instrumental fairy tale score, starts calm and wondering, then tense and heavy during an argument (low dundun drum pulses, tremolo strings, shekere), a luminous golden resolution when divine light descends (warm strings, marimba, kalimba), ends on a curious suspended note. Light Yoruba percussion. No vocals, no choir.",
+  85
+ ],
+ "trilha_volume": [
+  [
+   28.9,
+   32.0,
+   0.08
+  ],
+  [
+   52.2,
+   55.25,
+   0.08
+  ]
+ ],
+ "sfx_novos_ep04_decupagem": {
+  "passos_sinos": "Slow barefoot footsteps on soft loose earth ... bell jingle (5 s)",
+  "galinha_assustada": "startled hen + wings (3 s)",
+  "vento_rugindo": "wind rising to roaring dust storm (8 s)",
+  "coral_dourado": "sustained golden tone, wordless hum + bells (12 s)",
+  "braceletes_bronze": "bronze bracelets + beads (3 s)",
+  "barro_gota": "hands out of wet mud + one drop (6 s)"
+ }
+}
