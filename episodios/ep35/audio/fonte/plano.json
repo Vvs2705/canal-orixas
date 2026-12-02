@@ -1,0 +1,152 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.4,
+  "L03": 0.9,
+  "L04": 0.9,
+  "L06": 0.9,
+  "L07": 0.9,
+  "L09": 0.9,
+  "L10": 0.9,
+  "L11": 1.4
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03"
+  ],
+  "P3": [
+   "L04"
+  ],
+  "P4": [
+   "L05",
+   "L06"
+  ],
+  "P5": [
+   "L07"
+  ],
+  "P6": [
+   "L08",
+   "L09"
+  ],
+  "P7": [
+   "L10"
+  ],
+  "P8": [
+   "L11",
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "folha_tremendo",
+   "em": "L01",
+   "desloca": 0.3,
+   "lufs": -25
+  },
+  {
+   "nome": "mata_serena",
+   "em": 0,
+   "ate": "P3",
+   "fade": 1.5,
+   "lufs": -27
+  },
+  {
+   "nome": "passaros_coroa",
+   "em": "P2",
+   "ate": "P3",
+   "fade": 1.0,
+   "lufs": -28
+  },
+  {
+   "nome": "passos_folhas",
+   "em": "P3",
+   "ate": "P4",
+   "fade": 0.8,
+   "lufs": -26
+  },
+  {
+   "nome": "sussurro_ouvido",
+   "em": "L04",
+   "desloca": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L05",
+   "desloca": 2.5,
+   "lufs": -27
+  },
+  {
+   "nome": "mata_parada",
+   "em": "P4",
+   "ate": "P5",
+   "fade": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "passaros_ombro",
+   "em": "P5",
+   "desloca": 0.2,
+   "lufs": -24
+  },
+  {
+   "nome": "vento_grave",
+   "em": "P6",
+   "ate": "P7",
+   "fade": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "pulso_luz",
+   "em": "L09",
+   "desloca": 1.5,
+   "lufs": -26
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L10",
+   "desloca": 0.8,
+   "lufs": -26
+  },
+  {
+   "nome": "amanhecer_passaros",
+   "em": "P8",
+   "ate": "L12.fim",
+   "fade": 1.5,
+   "lufs": -27
+  },
+  {
+   "nome": "mata_densa",
+   "em": "P8",
+   "ate": "L12.fim",
+   "fade": 1.5,
+   "lufs": -28
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "desloca": 0.3,
+   "lufs": -22
+  }
+ ],
+ "sfx_novos": {
+  "folha_tremendo": [
+   "A single leaf trembling on a branch with no wind, very delicate soft rustle with a faint magical shimmer, quiet forest room tone, no voice, no music",
+   4
+  ],
+  "passaros_ombro": [
+   "Several small forest birds landing with soft wing flutters and singing gentle chirps close by, peaceful, trusting, no voice, no music",
+   6
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score for a gentle guardian of the forest: soft whispering start with kalimba and a breathy flute-like marimba tone, light Yoruba percussion (dundun, shekere), warm calm strings, a tender peaceful middle as small birds gather, a dignified grounded section, a short echo of tension, ending on a warm mysterious suspended note. No vocals, no choir.",
+  85
+ ]
+}

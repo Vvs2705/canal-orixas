@@ -1,0 +1,77 @@
+{
+ "duracao_total": 81.165,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.48,
+   "texto": "De repente, a mata inteira começou a balançar."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.08,
+   "fim": 11.88,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.88,
+   "fim": 18.56,
+   "texto": "Numa das versões, os orixás não aceitaram que as folhas ficassem trancadas na cabaça."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.16,
+   "fim": 23.24,
+   "texto": "Então Oyá, a senhora dos ventos, caminhou até a mata."
+  },
+  {
+   "id": "L05",
+   "inicio": 24.24,
+   "fim": 30.64,
+   "texto": "Ela respirou fundo e soprou, primeiro de leve, depois com força."
+  },
+  {
+   "id": "L06",
+   "inicio": 31.24,
+   "fim": 36.634,
+   "texto": "A cabaça balançou, rodou no alto da árvore e se abriu no ar."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.234,
+   "fim": 43.203,
+   "texto": "As folhas saíram aos montes, giraram no céu e se espalharam por toda parte."
+  },
+  {
+   "id": "L08",
+   "inicio": 44.203,
+   "fim": 48.123,
+   "texto": "Os orixás correram de braços abertos para pegar as que passavam."
+  },
+  {
+   "id": "L09",
+   "inicio": 48.723,
+   "fim": 54.405,
+   "texto": "Cada um apanhou algumas, e cada um ficou com as folhas que combinavam com ele."
+  },
+  {
+   "id": "L10",
+   "inicio": 55.005,
+   "fim": 62.525,
+   "texto": "Ossaim viu tudo de longe e, em vez de se zangar, sorriu: o saber das folhas continuava com ele."
+  },
+  {
+   "id": "L11",
+   "inicio": 63.125,
+   "fim": 68.245,
+   "texto": "A partir daquele dia, as folhas passaram a viver entre todos os orixás."
+  },
+  {
+   "id": "L12",
+   "inicio": 69.145,
+   "fim": 74.665,
+   "texto": "Mas um orixá ainda se escondia, coberto de palha, longe das festas."
+  }
+ ]
+}

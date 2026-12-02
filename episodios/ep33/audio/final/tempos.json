@@ -1,0 +1,77 @@
+{
+ "duracao_total": 84.753,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.56,
+   "texto": "Ele só tinha uma flecha, e nunca precisava de outra."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.16,
+   "fim": 11.24,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.64,
+   "fim": 18.64,
+   "texto": "Numa das versões, Oxóssi nasceu numa família de caçadores e cresceu perto da mata."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.54,
+   "fim": 26.084,
+   "texto": "Seu irmão mais velho, Ogum, já abria trilhas com o ferro, e o menino queria aprender também."
+  },
+  {
+   "id": "L05",
+   "inicio": 26.984,
+   "fim": 32.718,
+   "texto": "Aprendeu a ler pegadas, a ouvir os pássaros e a andar sem fazer barulho."
+  },
+  {
+   "id": "L06",
+   "inicio": 33.618,
+   "fim": 40.553,
+   "texto": "Dizem que o segredo dele era a paciência: esperava dias por uma só flecha."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.153,
+   "fim": 46.833,
+   "texto": "Com o tempo, a fama cresceu, e a mata passou a respeitar aquele caçador."
+  },
+  {
+   "id": "L08",
+   "inicio": 47.733,
+   "fim": 54.853,
+   "texto": "Certo dia, uma única flecha dele salvou uma festa inteira, como se vê na Parte 17."
+  },
+  {
+   "id": "L09",
+   "inicio": 55.753,
+   "fim": 60.553,
+   "texto": "O rei, que governava Ketu, quis agradecer e o convidou a ficar."
+  },
+  {
+   "id": "L10",
+   "inicio": 61.153,
+   "fim": 66.993,
+   "texto": "O caçador aceitou e virou rei, protegendo o povo e a fartura da mata."
+  },
+  {
+   "id": "L11",
+   "inicio": 67.893,
+   "fim": 72.773,
+   "texto": "Por isso é lembrado como o rei de Ketu e o senhor das matas."
+  },
+  {
+   "id": "L12",
+   "inicio": 74.173,
+   "fim": 78.253,
+   "texto": "A saga da criação continua na Parte 18."
+  }
+ ]
+}

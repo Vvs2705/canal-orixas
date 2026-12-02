@@ -1,0 +1,83 @@
+{
+ "duracao_total": 86.3,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.24,
+   "texto": "Como é que uma serpente foi parar no céu?"
+  },
+  {
+   "id": "L02",
+   "inicio": 6.84,
+   "fim": 13.72,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.02,
+   "fim": 19.58,
+   "texto": "Numa das versões, vive no mundo um orixá chamado Oxumaré."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.18,
+   "fim": 24.82,
+   "texto": "Ele é filho de Nanã, a senhora das águas paradas e da lama."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.72,
+   "fim": 31.08,
+   "texto": "Ele era muito belo, e a luz de Olodumarê lhe deu uma tarefa."
+  },
+  {
+   "id": "L06",
+   "inicio": 31.68,
+   "fim": 36.0,
+   "texto": "Era levar a água da terra até o céu, para que a chuva voltasse."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.3,
+   "fim": 41.06,
+   "texto": "Para ir tão longe, ele tomou a forma de uma serpente."
+  },
+  {
+   "id": "L08",
+   "inicio": 41.66,
+   "fim": 46.06,
+   "texto": "Uma serpente de pele verde e dourada, que sobe sem pressa."
+  },
+  {
+   "id": "L09",
+   "inicio": 46.96,
+   "fim": 54.4,
+   "texto": "Quando a chuva termina e ele passa, o céu se enche de cores."
+  },
+  {
+   "id": "L10",
+   "inicio": 55.0,
+   "fim": 58.68,
+   "texto": "É assim, dizem, que a serpente se torna arco-íris."
+  },
+  {
+   "id": "L11",
+   "inicio": 59.98,
+   "fim": 64.38,
+   "texto": "Por isso, na tradição, ele é ao mesmo tempo da terra e do céu."
+  },
+  {
+   "id": "L12",
+   "inicio": 64.98,
+   "fim": 72.98,
+   "texto": "E assim o filho de Nanã liga o fundo da lama ao alto das nuvens."
+  },
+  {
+   "id": "L13",
+   "inicio": 74.28,
+   "fim": 79.8,
+   "texto": "Na saga, um pássaro gigante estava prestes a cobrir o céu de um reino."
+  }
+ ]
+}

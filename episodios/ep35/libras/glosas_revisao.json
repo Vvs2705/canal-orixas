@@ -1,0 +1,203 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "OSSAIM"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "ORIXÁ OUVIR FOLHA DIZER",
+    "sem TER e O_QUE"
+   ],
+   [
+    "TER ORIXÁ OUVIR O_QUE FOLHA DIZER",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "FOLHA ORIXÁ VIVER MATA LONGE CIDADE",
+    "sem VERSÃO, MEIO e OSSAIM soletrado"
+   ],
+   [
+    "VERSÃO FOLHA ORIXÁ VIVER MEIO MATA LONGE CIDADE",
+    "sem OSSAIM soletrado"
+   ],
+   [
+    "VERSÃO FOLHA ORIXÁ OSSAIM VIVER MEIO MATA LONGE CIDADE",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "APRENDER PLANTA CURAR FORÇA SONO",
+    "sem ELE, CONHECER, CADA, UM, OUTRO e DAR"
+   ],
+   [
+    "ELE APRENDER CONHECER CADA PLANTA UM CURAR OUTRO DAR FORÇA OUTRO DAR SONO",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "REGRA NÃO ARRANCAR FOLHA SEM SABER VALOR",
+    "sem ELE, TER, NUNCA, QUEBRAR e ELA"
+   ],
+   [
+    "ELE TER REGRA NUNCA QUEBRAR NÃO ARRANCAR FOLHA SEM SABER VALOR ELA",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "FOLHA VIDA PEQUENO SAIR RAMO&GALHO PRECISAR",
+    "sem ELE, CADA, SÓ e QUANDO"
+   ],
+   [
+    "ELE CADA FOLHA VIDA PEQUENO SÓ SAIR RAMO&GALHO QUANDO PRECISAR",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "BICHO MATA CONFIAR PÁSSARO POUSAR OMBRO",
+    "sem POR_ISSO e ELE"
+   ],
+   [
+    "POR_ISSO BICHO MATA CONFIAR ELE PÁSSARO POUSAR OMBRO",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "ELE PERNA UM FIRME ÁRVORE",
+    "sem MUITO, TRADIÇÃO, LEMBRAR, SÓ e COMO"
+   ],
+   [
+    "MUITO TRADIÇÃO ELE LEMBRAR PERNA SÓ FIRME COMO ÁRVORE",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "NÃO ERRO JEITO DIZER ELE MATA",
+    "sem PERTENCER"
+   ],
+   [
+    "NÃO ERRO JEITO DIZER ELE PERTENCER MATA",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "ORIXÁ PRECISAR FOLHA OLHAR ELE PARTE 1 8",
+    "sem QUANDO e COMO"
+   ],
+   [
+    "QUANDO ORIXÁ PRECISAR FOLHA OLHAR ELE COMO PARTE 1 8",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "GUARDIÃO MATA DONO SEGREDO FOLHA",
+    "sem ASSIM, FICAR e CONHECIDO"
+   ],
+   [
+    "ASSIM FICAR CONHECIDO GUARDIÃO MATA DONO SEGREDO FOLHA",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "CONTINUAR PARTE 1 9",
+    "sem SAGA e CRIAÇÃO; 19 = 1 9"
+   ],
+   [
+    "SAGA CRIAÇÃO CONTINUAR PARTE 1 9",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L04",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L03",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L03",
+   2
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

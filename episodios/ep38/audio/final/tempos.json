@@ -1,0 +1,77 @@
+{
+ "duracao_total": 79.86,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.84,
+   "texto": "Depois que o vento espalhou as folhas, os orixás fizeram uma festa."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.44,
+   "fim": 12.6,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.6,
+   "fim": 18.08,
+   "texto": "Numa das versões, todos chegaram com seus colares e suas cores."
+  },
+  {
+   "id": "L04",
+   "inicio": 18.68,
+   "fim": 23.8,
+   "texto": "Menos Omolu, que parou sozinho diante da grande porta e ali ficou."
+  },
+  {
+   "id": "L05",
+   "inicio": 24.8,
+   "fim": 29.52,
+   "texto": "Ele tinha o corpo cheio de marcas e sentia vergonha de ser visto."
+  },
+  {
+   "id": "L06",
+   "inicio": 30.12,
+   "fim": 34.92,
+   "texto": "Lá dentro havia música e riso, mas ele não conseguia dar um passo."
+  },
+  {
+   "id": "L07",
+   "inicio": 35.92,
+   "fim": 42.08,
+   "texto": "Ogum, o ferreiro, viu o amigo sozinho lá fora e se aproximou sem pressa."
+  },
+  {
+   "id": "L08",
+   "inicio": 42.68,
+   "fim": 47.96,
+   "texto": "Foi até a palmeira e juntou folhas finas e desfiadas, cor de palha."
+  },
+  {
+   "id": "L09",
+   "inicio": 48.96,
+   "fim": 54.56,
+   "texto": "Com cuidado, vestiu Omolu da cabeça aos pés, até as marcas sumirem."
+  },
+  {
+   "id": "L10",
+   "inicio": 55.16,
+   "fim": 60.04,
+   "texto": "A palha cobria o rosto e o corpo, e caía em franjas até o chão."
+  },
+  {
+   "id": "L11",
+   "inicio": 61.04,
+   "fim": 66.08,
+   "texto": "Só então Omolu entrou, e a festa inteira o recebeu com alegria."
+  },
+  {
+   "id": "L12",
+   "inicio": 66.88,
+   "fim": 73.36,
+   "texto": "Mas a palha escondia algo grandioso, e ainda faltava um vento passar por ali."
+  }
+ ]
+}

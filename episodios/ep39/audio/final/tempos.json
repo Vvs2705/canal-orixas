@@ -1,0 +1,77 @@
+{
+ "duracao_total": 78.492,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.44,
+   "texto": "Um bebê foi deixado sozinho na beira do mar, numa manhã de vento calmo."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.04,
+   "fim": 13.64,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 14.64,
+   "fim": 20.56,
+   "texto": "Numa das versões, ele é Omolu, filho de Nanã, a mais antiga das águas paradas."
+  },
+  {
+   "id": "L04",
+   "inicio": 21.16,
+   "fim": 26.84,
+   "texto": "Omolu nasceu frágil, com o corpo todo marcado, e precisava de muito cuidado."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.84,
+   "fim": 32.424,
+   "texto": "Nanã, sem saber como cuidar dele, deixou o filho na areia."
+  },
+  {
+   "id": "L06",
+   "inicio": 33.024,
+   "fim": 37.904,
+   "texto": "A maré subia e descia, e o sol cruzava o céu sobre o pequeno."
+  },
+  {
+   "id": "L07",
+   "inicio": 38.904,
+   "fim": 42.984,
+   "texto": "Até que Iemanjá, a mãe das águas, passou por ali."
+  },
+  {
+   "id": "L08",
+   "inicio": 43.584,
+   "fim": 46.624,
+   "texto": "Ela o pegou no colo e o levou para casa."
+  },
+  {
+   "id": "L09",
+   "inicio": 47.624,
+   "fim": 53.624,
+   "texto": "Iemanjá cuidou dele com paciência, dia após dia, e o criou como filho."
+  },
+  {
+   "id": "L10",
+   "inicio": 54.224,
+   "fim": 59.504,
+   "texto": "Omolu cresceu forte e aprendeu com ela o valor de cuidar dos outros."
+  },
+  {
+   "id": "L11",
+   "inicio": 60.104,
+   "fim": 65.384,
+   "texto": "Por isso dizem que ele tem duas mães: a que o gerou e a que o criou."
+  },
+  {
+   "id": "L12",
+   "inicio": 66.284,
+   "fim": 71.992,
+   "texto": "Um dia, esse menino cobriria o corpo de palha. A saga conta por quê."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L06": 1.0, "L08": 1.0, "L10": 1.0, "L11": 0.8},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06"],
+  "P5": ["L07"],
+  "P6": ["L08"],
+  "P7": ["L09", "L10"],
+  "P8": ["L11", "L12"]
+ },
+ "sfx": [
+  {"nome": "festa_longe", "em": 0, "lufs": -23, "ate": "P2", "fade": 1.5},
+  {"nome": "contas_balanco", "em": "L03", "desloca": 2.0, "lufs": -25},
+  {"nome": "festa_longe", "em": "L06", "lufs": -25, "ate": "L06", "fade": 1.0},
+  {"nome": "passos_curtos", "em": "L07", "desloca": 3.5, "lufs": -24},
+  {"nome": "capim_vento", "em": "L08", "lufs": -26, "ate": "L08", "fade": 1.0},
+  {"nome": "palha_juntando", "em": "L08", "desloca": 2.2, "lufs": -22},
+  {"nome": "palha_vestindo", "em": "L09", "desloca": 1.5, "lufs": -23},
+  {"nome": "festa_aplausos", "em": "L11", "desloca": 2.2, "lufs": -22},
+  {"nome": "tambor_alegre", "em": "L11", "lufs": -26, "ate": "L11.fim", "fade": 1.0},
+  {"nome": "vento_grave", "em": "L12", "desloca": 1.0, "lufs": -25, "ate": "L12.fim", "fade": 1.5},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 0.8, "lufs": -26},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -24}
+ ],
+ "sfx_novos": {
+  "palha_juntando": ["Hands gathering and rustling thin dry palm fibers and straw, dry crisp rustle, close and gentle, no voice, no music", 5],
+  "palha_vestindo": ["Straw fringe being draped and swishing softly over a body, dry fibers sliding down, gentle and careful, no voice, no music", 4],
+  "festa_aplausos": ["Joyful crowd cheering and clapping warmly in a hall with festive drums in the background, welcoming, no words, no music melody", 6]
+ },
+ "trilha": ["Instrumental fairy tale score, festive music heard from far away then tender and gentle: a shy lonely start, a kind friendship moment, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings, ends warm and joyful then a mysterious suspended note. No vocals, no choir.", 85]
+}

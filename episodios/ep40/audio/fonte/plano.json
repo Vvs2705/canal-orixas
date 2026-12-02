@@ -1,0 +1,136 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 0.9,
+  "L04": 0.9,
+  "L09": 0.9,
+  "L11": 0.8
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03",
+   "L04"
+  ],
+  "P3": [
+   "L05"
+  ],
+  "P4": [
+   "L06"
+  ],
+  "P5": [
+   "L07"
+  ],
+  "P6": [
+   "L08",
+   "L09"
+  ],
+  "P7": [
+   "L10",
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "festa_longe",
+   "em": 0,
+   "lufs": -25,
+   "ate": "L01.fim",
+   "fade": 1.5
+  },
+  {
+   "nome": "salao_silencio",
+   "em": "L03",
+   "lufs": -26,
+   "ate": "P2",
+   "fade": 1.0
+  },
+  {
+   "nome": "vento_grave",
+   "em": "L05",
+   "desloca": 2.5,
+   "lufs": -25
+  },
+  {
+   "nome": "redemoinho_vento",
+   "em": "L06",
+   "desloca": 1.5,
+   "lufs": -23,
+   "ate": "L06.fim",
+   "fade": 1.0
+  },
+  {
+   "nome": "palha_tremendo",
+   "em": "L07",
+   "lufs": -22
+  },
+  {
+   "nome": "revelacao_luz",
+   "em": "L08",
+   "desloca": 2.5,
+   "lufs": -22
+  },
+  {
+   "nome": "luz_quente",
+   "em": "L09",
+   "lufs": -24,
+   "ate": "P7",
+   "fade": 1.5
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L11",
+   "desloca": 4.0,
+   "lufs": -25
+  },
+  {
+   "nome": "frio_visitante",
+   "em": "L12",
+   "desloca": 0.2,
+   "lufs": -24
+  },
+  {
+   "nome": "tensao_surda",
+   "em": "L12",
+   "lufs": -27,
+   "ate": "L12.fim",
+   "fade": 1.0
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12.fim",
+   "desloca": 0.8,
+   "lufs": -27
+  }
+ ],
+ "sfx_novos": {
+  "palha_tremendo": [
+   "Dry straw fibers trembling and lifting in a rising breeze, soft crisp rustling building up gradually, no voice, no music",
+   6
+  ],
+  "luz_quente": [
+   "Warm radiant shimmering glow swelling, soft chime pad and gentle sparkle, healing golden light, magical, no voice",
+   8
+  ],
+  "salao_silencio": [
+   "Large quiet hall room tone with faint distant echo, hushed anticipation, subtle low air, no voice, no music",
+   6
+  ],
+  "frio_visitante": [
+   "Cold eerie whisper of wind with a faint icy chime, ominous but soft, something approaching in the distance, no voice, no music",
+   4
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, quiet and mysterious at first, then a wind rising and a warm radiant revelation swelling into a glowing magical crescendo, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings, ends on a cold mysterious suspended note. No vocals, no choir.",
+  85
+ ]
+}

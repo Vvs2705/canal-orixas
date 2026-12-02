@@ -1,0 +1,34 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L06": 1.0, "L08": 1.0, "L11": 0.9},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06"],
+  "P5": ["L07"],
+  "P6": ["L08"],
+  "P7": ["L09", "L10"],
+  "P8": ["L11", "L12"]
+ },
+ "sfx": [
+  {"nome": "ondas_calmas", "em": 0, "lufs": -24, "ate": "P2", "fade": 1.5},
+  {"nome": "bebe_longe", "em": "L01", "desloca": 3.0, "lufs": -26},
+  {"nome": "agua_parada", "em": "L03", "desloca": 3.0, "lufs": -26},
+  {"nome": "mare_subindo", "em": "P4", "lufs": -23, "ate": "P4", "fade": 1.5},
+  {"nome": "passos_areia", "em": "L07", "desloca": 2.0, "lufs": -23},
+  {"nome": "sinos_opaxoro", "em": "L07", "desloca": 0.5, "lufs": -26},
+  {"nome": "brilho_magico", "em": "L08", "desloca": 1.5, "lufs": -25},
+  {"nome": "risada_criancas", "em": "L10", "desloca": 2.0, "lufs": -25},
+  {"nome": "ondas_escuras", "em": "L12", "lufs": -26, "ate": "L12.fim", "fade": 1.5},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 0.8, "lufs": -26}
+ ],
+ "sfx_novos": {
+  "bebe_longe": ["Very soft distant newborn baby whimper on a quiet beach with gentle waves, tender, not distressing, no voice words, no music", 5],
+  "mare_subindo": ["Slow ocean tide rising and falling on sand, gentle waves rolling in and receding, a few distant seagulls, calm morning, no voice, no music", 10],
+  "passos_areia": ["Soft footsteps of one person walking on wet beach sand, calm and unhurried, gentle waves behind, no voice, no music", 5]
+ },
+ "trilha": ["Instrumental fairy tale score, tender and sea-like: lonely gentle opening, then warm lullaby as a mother figure arrives, light Yoruba percussion (soft dundun, shekere), marimba and kalimba melody, soft warm strings, flowing harp-like arpeggios, ends on a suspended mysterious note. No vocals, no choir.", 85]
+}

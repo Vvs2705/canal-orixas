@@ -1,0 +1,77 @@
+{
+ "duracao_total": 83.224,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 8.075,
+   "texto": "Na festa dos orixás, Omolu ficou num canto, coberto de palha, quieto e de cabeça baixa."
+  },
+  {
+   "id": "L02",
+   "inicio": 8.675,
+   "fim": 14.995,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.895,
+   "fim": 19.735,
+   "texto": "Numa das versões, ninguém tinha visto o rosto dele."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.335,
+   "fim": 24.735,
+   "texto": "Os orixás olhavam e se perguntavam o que havia por baixo."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.635,
+   "fim": 29.955,
+   "texto": "Então Oyá, a senhora dos ventos, caminhou até o salão."
+  },
+  {
+   "id": "L06",
+   "inicio": 30.555,
+   "fim": 39.435,
+   "texto": "Ela respirou fundo e soprou, devagar no início e depois mais forte, até a brisa virar vento."
+  },
+  {
+   "id": "L07",
+   "inicio": 40.035,
+   "fim": 44.595,
+   "texto": "A palha começou a tremer e a se levantar, fio a fio."
+  },
+  {
+   "id": "L08",
+   "inicio": 45.195,
+   "fim": 50.315,
+   "texto": "Por baixo dela, onde todos esperavam sombra, apareceu um brilho."
+  },
+  {
+   "id": "L09",
+   "inicio": 50.915,
+   "fim": 55.97,
+   "texto": "Era uma luz quente, como o sol da manhã, e encheu o salão inteiro."
+  },
+  {
+   "id": "L10",
+   "inicio": 56.87,
+   "fim": 62.31,
+   "texto": "Ninguém falou. Nenhuma marca se via, nenhum rosto, só claridade."
+  },
+  {
+   "id": "L11",
+   "inicio": 62.91,
+   "fim": 69.924,
+   "texto": "Naquele instante, todos entenderam: Omolu era luz, e a luz cura."
+  },
+  {
+   "id": "L12",
+   "inicio": 70.724,
+   "fim": 76.724,
+   "texto": "Mas uma visitante fria já rondava o mundo, e logo ia bater à porta de alguém."
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L03": 1.4,
+  "L05": 0.9,
+  "L06": 0.9,
+  "L07": 0.9,
+  "L08": 0.9,
+  "L09": 0.9,
+  "L11": 1.4
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02",
+   "L03"
+  ],
+  "P2": [
+   "L04",
+   "L05"
+  ],
+  "P3": [
+   "L06"
+  ],
+  "P4": [
+   "L07"
+  ],
+  "P5": [
+   "L08"
+  ],
+  "P6": [
+   "L09"
+  ],
+  "P7": [
+   "L10",
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "mata_densa",
+   "em": 0,
+   "ate": "P2",
+   "fade": 1.5,
+   "lufs": -26
+  },
+  {
+   "nome": "folhas_sussurrando",
+   "em": "L01",
+   "desloca": 1.5,
+   "lufs": -25
+  },
+  {
+   "nome": "pulso_luz",
+   "em": "L03",
+   "desloca": 1.0,
+   "lufs": -26
+  },
+  {
+   "nome": "passos_folhas",
+   "em": "P2",
+   "ate": "P3",
+   "fade": 1.0,
+   "lufs": -26
+  },
+  {
+   "nome": "sussurro_ouvido",
+   "em": "L05",
+   "desloca": 1.5,
+   "lufs": -27
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L06",
+   "desloca": 0.8,
+   "lufs": -25
+  },
+  {
+   "nome": "vento_alto",
+   "em": "P4",
+   "ate": "P5",
+   "fade": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "cabaca_balancando",
+   "em": "L07",
+   "desloca": 1.0,
+   "lufs": -25
+  },
+  {
+   "nome": "passos_folhas",
+   "em": "P5",
+   "ate": "P6",
+   "fade": 0.8,
+   "lufs": -25
+  },
+  {
+   "nome": "tensao_surda",
+   "em": "P6",
+   "ate": "P8",
+   "fade": 1.2,
+   "lufs": -27
+  },
+  {
+   "nome": "cabaca_balancando",
+   "em": "L11",
+   "desloca": 0.5,
+   "lufs": -24
+  },
+  {
+   "nome": "vento_espiral",
+   "em": "P8",
+   "ate": "L12.fim",
+   "fade": 1.5,
+   "lufs": -24
+  },
+  {
+   "nome": "mata_crescendo",
+   "em": "L12",
+   "desloca": 2.0,
+   "ate": "L12.fim",
+   "fade": 1.0,
+   "lufs": -26
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "desloca": 0.3,
+   "lufs": -22
+  }
+ ],
+ "sfx_novos": {
+  "folhas_sussurrando": [
+   "Many leaves in a dark green forest rustling softly one after another with tiny glowing chimes, magical whispering foliage, gentle, no voice, no music",
+   6
+  ],
+  "cabaca_balancando": [
+   "A large dried gourd hanging from a tree branch swaying slightly, soft wooden creak of the rope and faint rattle of seeds or dry leaves inside, tense and mysterious, no voice, no music",
+   5
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score for a green forest of secret leaves: gentle mysterious start with kalimba and shimmering harp, light Yoruba percussion (dundun, shekere) and marimba, a warm friendly section, a tense curious middle with low strings as the gourd hangs out of reach, a restless worried moment, ending on a soft suspended note with a breeze-like shimmer. No vocals, no choir.",
+  85
+ ]
+}

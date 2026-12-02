@@ -1,0 +1,77 @@
+{
+ "duracao_total": 89.832,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.377,
+   "texto": "Um pássaro tão grande que escureceu o céu de uma cidade inteira."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.977,
+   "fim": 13.777,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 15.177,
+   "fim": 19.897,
+   "texto": "Numa das versões, um rei preparava uma grande festa em sua cidade."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.497,
+   "fim": 26.577,
+   "texto": "Havia música, comida farta e gente de todos os cantos, rindo na praça."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.577,
+   "fim": 35.017,
+   "texto": "De repente, uma sombra cobriu o palácio. Um pássaro gigante pousou no telhado, e a festa calou."
+  },
+  {
+   "id": "L06",
+   "inicio": 35.617,
+   "fim": 40.724,
+   "texto": "Suas asas tapavam o sol, e ninguém tinha coragem de chegar perto."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.724,
+   "fim": 48.712,
+   "texto": "O rei chamou os caçadores mais famosos do reino, todos carregando aljavas cheias de flechas."
+  },
+  {
+   "id": "L08",
+   "inicio": 49.612,
+   "fim": 55.852,
+   "texto": "Eles atiraram dez, vinte, cem vezes, mas nenhuma flecha acertou o pássaro."
+  },
+  {
+   "id": "L09",
+   "inicio": 56.752,
+   "fim": 61.952,
+   "texto": "Então chegou Oxóssi, um caçador calado, que trazia uma única flecha."
+  },
+  {
+   "id": "L10",
+   "inicio": 62.852,
+   "fim": 68.212,
+   "texto": "Ele esperou, respirou fundo e puxou a corda do arco com calma."
+  },
+  {
+   "id": "L11",
+   "inicio": 68.812,
+   "fim": 74.252,
+   "texto": "A flecha voou reta, tocou o pássaro, e ele deixou a cidade de vez."
+  },
+  {
+   "id": "L12",
+   "inicio": 75.652,
+   "fim": 83.332,
+   "texto": "A festa recomeçou, e Oxóssi ficou famoso. Mas na mata, alguém guardava um segredo só seu."
+  }
+ ]
+}

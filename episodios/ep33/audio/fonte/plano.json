@@ -1,0 +1,148 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.4,
+  "L03": 0.9,
+  "L04": 0.9,
+  "L05": 0.9,
+  "L07": 0.9,
+  "L08": 0.9,
+  "L10": 0.9,
+  "L11": 1.4
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03"
+  ],
+  "P3": [
+   "L04"
+  ],
+  "P4": [
+   "L05"
+  ],
+  "P5": [
+   "L06",
+   "L07"
+  ],
+  "P6": [
+   "L08"
+  ],
+  "P7": [
+   "L09",
+   "L10"
+  ],
+  "P8": [
+   "L11",
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "mata_densa",
+   "em": 0,
+   "ate": "P4",
+   "fade": 1.5,
+   "lufs": -26
+  },
+  {
+   "nome": "passaros_coroa",
+   "em": "P2",
+   "ate": "P3",
+   "fade": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "passos_folhas",
+   "em": "P2",
+   "ate": "P3",
+   "fade": 1.0,
+   "lufs": -25
+  },
+  {
+   "nome": "forja_crepitando",
+   "em": "L04",
+   "desloca": 0.2,
+   "ate": "P4",
+   "fade": 1.0,
+   "lufs": -25
+  },
+  {
+   "nome": "passos_folhas",
+   "em": "P4",
+   "ate": "P5",
+   "fade": 0.8,
+   "lufs": -26
+  },
+  {
+   "nome": "amanhecer_passaros",
+   "em": "P4",
+   "desloca": 0.5,
+   "ate": "P5",
+   "fade": 0.8,
+   "lufs": -27
+  },
+  {
+   "nome": "tempo_passando",
+   "em": "L06",
+   "desloca": 0.8,
+   "ate": "P6",
+   "fade": 1.0,
+   "lufs": -25
+  },
+  {
+   "nome": "festa_longe",
+   "em": "P6",
+   "ate": "P7",
+   "fade": 0.6,
+   "lufs": -24
+  },
+  {
+   "nome": "cidade_ejigbo",
+   "em": "P7",
+   "ate": "P8",
+   "fade": 1.2,
+   "lufs": -25
+  },
+  {
+   "nome": "coroa_ouro",
+   "em": "L10",
+   "desloca": 0.8,
+   "lufs": -24
+  },
+  {
+   "nome": "mata_serena",
+   "em": "P8",
+   "ate": "L12.fim",
+   "fade": 1.5,
+   "lufs": -27
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L11",
+   "desloca": 0.8,
+   "lufs": -26
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "desloca": 0.3,
+   "lufs": -22
+  }
+ ],
+ "sfx_novos": {
+  "tempo_passando": [
+   "Forest ambience where time passes, morning birdsong slowly shifting to the warm hum of midday insects and then early evening crickets, calm and patient, gentle, no voice, no music",
+   10
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score about a patient young hunter in the forest who becomes a king: quiet and mysterious start with soft kalimba, gentle light Yoruba percussion (dundun, shekere) and marimba walking through the woods, a small playful moment, a patient calm middle, a dignified warm rise with soft strings for the crowning, ends on a warm suspended note. No vocals, no choir.",
+  85
+ ]
+}

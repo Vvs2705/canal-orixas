@@ -1,0 +1,229 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "OXOSSI",
+  "OGUM",
+  "KETU"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "FLECHA UM NUNCA OUTRO",
+    "sem ELE, SÓ e PRECISAR"
+   ],
+   [
+    "ELE SÓ FLECHA UM NUNCA PRECISAR OUTRO",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "CAÇADOR ORIXÁ NASCER FAMÍLIA CAÇADOR MATA",
+    "sem VERSÃO, CRESCER, PERTO e OXOSSI soletrado"
+   ],
+   [
+    "VERSÃO CAÇADOR ORIXÁ NASCER FAMÍLIA CAÇADOR CRESCER PERTO MATA",
+    "sem OXOSSI soletrado"
+   ],
+   [
+    "VERSÃO CAÇADOR ORIXÁ OXOSSI NASCER FAMÍLIA CAÇADOR CRESCER PERTO MATA",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "IRMÃO FERRO ORIXÁ ABRIR CAMINHO MENINO APRENDER",
+    "sem MAIS, VELHO, JÁ, FERRO, QUERER, TAMBÉM e OGUM soletrado"
+   ],
+   [
+    "IRMÃO MAIS VELHO FERRO ORIXÁ JÁ ABRIR CAMINHO FERRO MENINO QUERER APRENDER TAMBÉM",
+    "sem OGUM soletrado"
+   ],
+   [
+    "IRMÃO MAIS VELHO FERRO ORIXÁ OGUM JÁ ABRIR CAMINHO FERRO MENINO QUERER APRENDER TAMBÉM",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "APRENDER LER PÉ MARCA OUVIR PÁSSARO ANDAR",
+    "sem SEM e BARULHO"
+   ],
+   [
+    "APRENDER LER PÉ MARCA OUVIR PÁSSARO ANDAR SEM BARULHO",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "SEGREDO PACIÊNCIA ESPERAR DIA FLECHA",
+    "sem DIZER, ELE e UM"
+   ],
+   [
+    "DIZER SEGREDO ELE PACIÊNCIA ESPERAR DIA FLECHA UM",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "FAMA CRESCER MATA RESPEITAR CAÇADOR",
+    "sem TEMPO, PASSAR e AQUELE"
+   ],
+   [
+    "TEMPO FAMA CRESCER MATA PASSAR RESPEITAR AQUELE CAÇADOR",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "FLECHA SALVAR FESTA PARTE 1 7",
+    "sem DIA, UM, ELE, INTEIRO e VER"
+   ],
+   [
+    "DIA FLECHA UM ELE SALVAR FESTA INTEIRO VER PARTE 1 7",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "REI CIDADE AGRADECER CONVIDAR",
+    "Ketu = CIDADE (substituto); sem GOVERNAR, QUERER, FICAR e KETU soletrado"
+   ],
+   [
+    "REI GOVERNAR CIDADE QUERER AGRADECER CONVIDAR FICAR",
+    "sem KETU soletrado"
+   ],
+   [
+    "REI GOVERNAR CIDADE KETU QUERER AGRADECER CONVIDAR FICAR",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "CAÇADOR ACEITAR REI PROTEGER POVO",
+    "sem VIRAR, FARTURA e MATA"
+   ],
+   [
+    "CAÇADOR ACEITAR VIRAR REI PROTEGER POVO FARTURA MATA",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "REI CIDADE SENHOR MATA",
+    "sem POR_ISSO, LEMBRAR e KETU soletrado"
+   ],
+   [
+    "POR_ISSO LEMBRAR REI CIDADE SENHOR MATA",
+    "sem KETU soletrado"
+   ],
+   [
+    "POR_ISSO LEMBRAR REI CIDADE KETU SENHOR MATA",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "CONTINUAR PARTE 1 8",
+    "sem SAGA e CRIAÇÃO; 18 = 1 8"
+   ],
+   [
+    "SAGA CRIAÇÃO CONTINUAR PARTE 1 8",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L04",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L01",
+   1
+  ],
+  [
+   "L03",
+   1
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L03",
+   2
+  ],
+  [
+   "L04",
+   2
+  ],
+  [
+   "L09",
+   2
+  ],
+  [
+   "L11",
+   2
+  ],
+  [
+   "L02",
+   3
+  ]
+ ]
+}

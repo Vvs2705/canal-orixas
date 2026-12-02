@@ -1,0 +1,34 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L08": 1.0, "L11": 0.9},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05"],
+  "P4": ["L06"],
+  "P5": ["L07", "L08"],
+  "P6": ["L09"],
+  "P7": ["L10", "L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "neblina_horizonte", "em": 0, "lufs": -25, "ate": "P1", "fade": 1.5},
+  {"nome": "bruma_nascer", "em": "L03", "desloca": 2.5, "lufs": -25},
+  {"nome": "sinos_opaxoro", "em": "L03", "desloca": 4.5, "lufs": -26},
+  {"nome": "bruma_sumindo", "em": "L06", "desloca": 2.0, "lufs": -23},
+  {"nome": "vapor_rio", "em": "L07", "desloca": 4.8, "lufs": -24},
+  {"nome": "nuvens_girando", "em": "P6", "lufs": -27, "ate": "P6", "fade": 1.5},
+  {"nome": "dissolve_tempo", "em": "L10", "desloca": 1.0, "lufs": -24},
+  {"nome": "brilho_magico", "em": "L11", "desloca": 2.5, "lufs": -25},
+  {"nome": "vento_alto", "em": "L12", "lufs": -26, "ate": "L12.fim", "fade": 1.5},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 0.8, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "neblina_horizonte": ["Soft airy atmospheric pad of evening mist spreading over an open horizon, faint distant birds, calm and mysterious, no voice, no music", 10],
+  "bruma_sumindo": ["Soft shimmering whoosh of mist dissolving and reappearing farther away, airy glittering shimmer, magical, no voice", 3],
+  "vapor_rio": ["Gentle steam hissing softly as it rises over a calm river, quiet water lapping, early morning, no voice, no music", 6]
+ },
+ "trilha": ["Instrumental fairy tale score, dreamy and misty, shifting like fog at dusk: light Yoruba percussion (soft dundun, shekere), marimba and kalimba melody, soft warm strings and airy pads, gentle shimmering transformations, ends on a calm hopeful note as the mist rises again. No vocals, no choir.", 85]
+}

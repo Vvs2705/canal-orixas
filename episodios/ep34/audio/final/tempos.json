@@ -1,0 +1,77 @@
+{
+ "duracao_total": 82.44,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.24,
+   "texto": "Cada folha da mata tinha um poder, e só um orixá conhecia todos."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.84,
+   "fim": 13.08,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.68,
+   "fim": 19.92,
+   "texto": "Numa das versões, cada folha guardava uma força: uma curava, outra dava coragem."
+  },
+  {
+   "id": "L04",
+   "inicio": 21.32,
+   "fim": 26.28,
+   "texto": "Quem conhecia todas elas era Ossaim, o guardião da mata."
+  },
+  {
+   "id": "L05",
+   "inicio": 26.88,
+   "fim": 31.92,
+   "texto": "Ele passava os dias entre as árvores, ouvindo cada folha como quem ouve um amigo."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.82,
+   "fim": 37.94,
+   "texto": "Ossaim reunia as folhas numa cabaça e a pendurava no alto de uma árvore."
+  },
+  {
+   "id": "L07",
+   "inicio": 38.84,
+   "fim": 43.16,
+   "texto": "Ali ninguém alcançava, e ele não dava uma folha a ninguém."
+  },
+  {
+   "id": "L08",
+   "inicio": 44.06,
+   "fim": 48.14,
+   "texto": "Os orixás precisavam delas e foram até a mata pedir."
+  },
+  {
+   "id": "L09",
+   "inicio": 49.04,
+   "fim": 54.56,
+   "texto": "Ossaim respondeu que cada folha tinha o seu tempo certo, e não abriu a cabaça."
+  },
+  {
+   "id": "L10",
+   "inicio": 55.46,
+   "fim": 62.26,
+   "texto": "Os orixás ficaram inquietos, pois sem as folhas muita coisa no mundo ficava sem remédio."
+  },
+  {
+   "id": "L11",
+   "inicio": 62.86,
+   "fim": 67.74,
+   "texto": "Alguém precisava convencer Ossaim, ou fazer a cabaça se abrir sozinha."
+  },
+  {
+   "id": "L12",
+   "inicio": 69.14,
+   "fim": 75.94,
+   "texto": "O que eles não sabiam era que um vento já estava a caminho."
+  }
+ ]
+}

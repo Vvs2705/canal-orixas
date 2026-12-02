@@ -1,0 +1,77 @@
+{
+ "duracao_total": 81.8,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.56,
+   "texto": "No fim do dia, o horizonte some numa névoa, e tudo parece mudar de forma."
+  },
+  {
+   "id": "L02",
+   "inicio": 7.16,
+   "fim": 13.64,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 14.64,
+   "fim": 20.32,
+   "texto": "Numa das versões, essa névoa tem dona. O nome dela é Euá."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.92,
+   "fim": 26.68,
+   "texto": "Ela é a senhora do horizonte, o lugar onde uma coisa termina e outra começa."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.68,
+   "fim": 31.2,
+   "texto": "Ela vivia longe, e quase ninguém a via com clareza."
+  },
+  {
+   "id": "L06",
+   "inicio": 31.8,
+   "fim": 36.84,
+   "texto": "Quando alguém se aproximava, ela virava bruma e aparecia mais adiante."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.44,
+   "fim": 45.12,
+   "texto": "Era neblina da manhã, nuvem rosada do entardecer, vapor sobre o rio."
+  },
+  {
+   "id": "L08",
+   "inicio": 45.72,
+   "fim": 50.12,
+   "texto": "Por isso a tradição a chama de orixá das transformações."
+  },
+  {
+   "id": "L09",
+   "inicio": 51.12,
+   "fim": 56.64,
+   "texto": "Ela guarda o que ainda não se mostrou: o que vai nascer, o que vai mudar."
+  },
+  {
+   "id": "L10",
+   "inicio": 57.24,
+   "fim": 62.52,
+   "texto": "Quem espera encontrá-la parada, no mesmo lugar de ontem, nunca a encontra."
+  },
+  {
+   "id": "L11",
+   "inicio": 63.12,
+   "fim": 67.92,
+   "texto": "Euá não tem um só jeito de ser, e a tradição vê nisso a sua força."
+  },
+  {
+   "id": "L12",
+   "inicio": 68.82,
+   "fim": 75.3,
+   "texto": "A névoa sobe de novo, o horizonte se abre outra vez, e a história segue."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.3,
+  "L04": 0.9,
+  "L06": 1.3,
+  "L08": 0.9,
+  "L10": 1.3,
+  "L12": 1.3
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03",
+   "L04"
+  ],
+  "P3": [
+   "L05",
+   "L06"
+  ],
+  "P4": [
+   "L07",
+   "L08"
+  ],
+  "P5": [
+   "L09",
+   "L10"
+  ],
+  "P6": [
+   "L11",
+   "L12"
+  ],
+  "P7": [
+   "L13"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "vento_alto",
+   "em": 0,
+   "ate": "P2",
+   "fade": 1.5,
+   "lufs": -27
+  },
+  {
+   "nome": "lama_bolhas",
+   "em": "P2",
+   "ate": "P3",
+   "fade": 1.2,
+   "lufs": -26
+  },
+  {
+   "nome": "ondas_calmas",
+   "em": "P2",
+   "ate": "P3",
+   "fade": 1.2,
+   "lufs": -27
+  },
+  {
+   "nome": "pulso_luz",
+   "em": "L05",
+   "desloca": 1.5,
+   "lufs": -24
+  },
+  {
+   "nome": "fio_agua_subindo",
+   "em": "L06",
+   "desloca": 1.0,
+   "lufs": -24
+  },
+  {
+   "nome": "serpente_emergindo",
+   "em": "L07",
+   "desloca": 0.4,
+   "lufs": -22
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L08",
+   "desloca": 1.0,
+   "lufs": -26
+  },
+  {
+   "nome": "chuva_mansa",
+   "em": "L08",
+   "desloca": 2.0,
+   "ate": "P5",
+   "fade": 1.5,
+   "lufs": -26
+  },
+  {
+   "nome": "arco_iris_brilho",
+   "em": "L09",
+   "desloca": 2.0,
+   "lufs": -23
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12",
+   "desloca": 1.5,
+   "lufs": -26
+  },
+  {
+   "nome": "vento_grave",
+   "em": "P7",
+   "ate": "L13.fim",
+   "fade": 1.0,
+   "lufs": -25
+  },
+  {
+   "nome": "passaro_gigante",
+   "em": "L13",
+   "desloca": 2.2,
+   "lufs": -22
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L13.fim",
+   "desloca": 0.3,
+   "lufs": -21
+  }
+ ],
+ "sfx_novos": {
+  "fio_agua_subindo": [
+   "A thin thread of water lifting up out of a muddy lake into the air, soft liquid trickle rising with a gentle airy shimmer, magical, calm, no voice, no music",
+   4
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score about a serpent rising to the sky and becoming a rainbow: starts soft and mysterious over calm water, then a gently ascending marimba and kalimba melody with shimmering harp as the serpent climbs, a bright sparkling swell for the rainbow, light Yoruba percussion (dundun, shekere), soft warm strings; ends on a suspended, mysterious low note with a hint of dark drum. No vocals, no choir.",
+  85
+ ]
+}

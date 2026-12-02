@@ -1,0 +1,150 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.4,
+  "L04": 1.0,
+  "L06": 1.0,
+  "L07": 0.9,
+  "L08": 0.9,
+  "L09": 0.9,
+  "L11": 1.4
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03",
+   "L04"
+  ],
+  "P3": [
+   "L05",
+   "L06"
+  ],
+  "P4": [
+   "L07"
+  ],
+  "P5": [
+   "L08"
+  ],
+  "P6": [
+   "L09"
+  ],
+  "P7": [
+   "L10",
+   "L11"
+  ],
+  "P8": [
+   "L12"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "festa_longe",
+   "em": "P2",
+   "ate": "L05",
+   "fade": 0.8,
+   "lufs": -24
+  },
+  {
+   "nome": "tambor_alegre",
+   "em": "L04",
+   "desloca": 0.2,
+   "ate": "L05",
+   "fade": 0.8,
+   "lufs": -26
+  },
+  {
+   "nome": "multidao_calando",
+   "em": "L05",
+   "desloca": 2.0,
+   "lufs": -24
+  },
+  {
+   "nome": "passaro_gigante",
+   "em": "L05",
+   "desloca": 0.2,
+   "lufs": -22
+  },
+  {
+   "nome": "sombra_fria",
+   "em": "P3",
+   "ate": "P4",
+   "fade": 1.0,
+   "lufs": -26
+  },
+  {
+   "nome": "tensao_surda",
+   "em": "P4",
+   "ate": "P5",
+   "fade": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "flechas_chuva",
+   "em": "L08",
+   "desloca": 1.0,
+   "lufs": -22
+  },
+  {
+   "nome": "corda_arco_flecha",
+   "em": "L10",
+   "desloca": 0.4,
+   "lufs": -23
+  },
+  {
+   "nome": "passaro_gigante",
+   "em": "L11",
+   "desloca": 1.8,
+   "lufs": -23
+  },
+  {
+   "nome": "festa_longe",
+   "em": "P8",
+   "ate": "L12.fim",
+   "fade": 1.5,
+   "lufs": -25
+  },
+  {
+   "nome": "mata_serena",
+   "em": "L12",
+   "desloca": 3.0,
+   "ate": "L12.fim",
+   "fade": 1.0,
+   "lufs": -27
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L12",
+   "desloca": 0.3,
+   "lufs": -26
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L12.fim",
+   "desloca": 0.3,
+   "lufs": -22
+  }
+ ],
+ "sfx_novos": {
+  "multidao_calando": [
+   "A cheerful festival crowd chatting and laughing in a plaza that suddenly falls into a tense hush, murmurs fading to silence, no music, no clear words",
+   5
+  ],
+  "flechas_chuva": [
+   "A volley of many arrows whistling through the air and thudding into the ground, repeated bowstring twangs, hundreds of arrows missing their target, no voice, no music",
+   6
+  ],
+  "corda_arco_flecha": [
+   "A single wooden bow being drawn slowly with a soft creak, a pause, then one clean bowstring release and an arrow whooshing far away, calm and precise, no voice, no music",
+   5
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score: festive and bright at first with light Yoruba percussion (dundun, shekere) and marimba, then a dark tense drop with low drums and mysterious strings when a giant bird shadows the city, a patient quiet suspenseful moment with soft kalimba, a heroic clean swell when a single arrow flies, ending on a warm hopeful note with a hint of mystery toward the forest. No vocals, no choir.",
+  85
+ ]
+}

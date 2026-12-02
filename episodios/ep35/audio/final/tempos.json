@@ -1,0 +1,77 @@
+{
+ "duracao_total": 89.3,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.16,
+   "texto": "Havia um orixá que ouvia o que as folhas diziam."
+  },
+  {
+   "id": "L02",
+   "inicio": 4.76,
+   "fim": 11.96,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.36,
+   "fim": 18.96,
+   "texto": "Numa das versões, Ossaim vivia no meio da mata, longe das cidades."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.86,
+   "fim": 25.7,
+   "texto": "Ele aprendeu a conhecer cada planta: a que cura, a que dá força e a que dá sono."
+  },
+  {
+   "id": "L05",
+   "inicio": 26.6,
+   "fim": 33.48,
+   "texto": "E havia uma regra que ele nunca quebrava: não arrancar uma folha sem saber o valor dela."
+  },
+  {
+   "id": "L06",
+   "inicio": 34.08,
+   "fim": 40.56,
+   "texto": "Para ele, cada folha era uma vida pequena, e só devia sair do galho quando fosse preciso."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.46,
+   "fim": 47.86,
+   "texto": "Por isso os bichos da mata confiavam nele, e os pássaros pousavam em seus ombros."
+  },
+  {
+   "id": "L08",
+   "inicio": 48.76,
+   "fim": 57.72,
+   "texto": "Em muitas tradições, ele é lembrado com uma perna só, firme como uma árvore."
+  },
+  {
+   "id": "L09",
+   "inicio": 58.32,
+   "fim": 64.64,
+   "texto": "Não é uma falta: é um jeito de dizer que ele pertence à mata."
+  },
+  {
+   "id": "L10",
+   "inicio": 65.54,
+   "fim": 71.38,
+   "texto": "Quando os orixás precisaram das folhas, foi a ele que olharam, como na Parte 18."
+  },
+  {
+   "id": "L11",
+   "inicio": 72.28,
+   "fim": 77.88,
+   "texto": "Assim ficou conhecido como o guardião da mata e o dono do segredo das folhas."
+  },
+  {
+   "id": "L12",
+   "inicio": 79.28,
+   "fim": 82.8,
+   "texto": "A saga da criação continua na Parte 19."
+  }
+ ]
+}
