@@ -2,7 +2,7 @@
 
 Atualizada em 27/11/2026, 09:50 (Brasília). Fonte dos títulos: pauta em `docs/CANAL.md` (grafia corrigida: Oduduwa).
 
-**Postados nas redes:** YouTube Shorts (canal Contos Ancestrais): Ep. 1 a 10 agendados de 28/11 a 01/12 (27/11). Agenda completa e links em `agenda_youtube.json`. TikTok e Reels o Vinicius posta à mão.
+**Postados nas redes:** YouTube Shorts (canal Contos Ancestrais): Ep. 1 a 20 agendados de 28/11 a 04/12 (atualizado 01/12). Agenda completa e links em `agenda_youtube.json`. TikTok e Reels o Vinicius posta à mão.
 
 **Vídeos finais prontos no PC:** 55 de 55, todos no estilo anime anos 80 (Ep. 6 a 55 montados em 26/11; Ep. 1 a 5 refeitos em 26–27/11 com as imagens novas do Obatalá e do Oduduwa).
 
