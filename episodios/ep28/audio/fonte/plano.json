@@ -1,0 +1,141 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {
+  "L02": 1.1,
+  "L04": 1.1,
+  "L06": 1.1,
+  "L08": 1.1,
+  "L10": 1.1,
+  "L12": 1.2
+ },
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": [
+   "L01",
+   "L02"
+  ],
+  "P2": [
+   "L03",
+   "L04"
+  ],
+  "P3": [
+   "L05",
+   "L06"
+  ],
+  "P4": [
+   "L07",
+   "L08"
+  ],
+  "P5": [
+   "L09",
+   "L10"
+  ],
+  "P6": [
+   "L11",
+   "L12"
+  ],
+  "P7": [
+   "L13"
+  ]
+ },
+ "sfx": [
+  {
+   "nome": "mata_serena",
+   "em": 0,
+   "lufs": -26,
+   "ate": "P2",
+   "fade": 1.5
+  },
+  {
+   "nome": "brilho_magico",
+   "em": "L04",
+   "lufs": -25,
+   "desloca": 1.5
+  },
+  {
+   "nome": "passos_estrada",
+   "em": "P2",
+   "lufs": -25,
+   "ate": "P3",
+   "fade": 1.0
+  },
+  {
+   "nome": "disputa_grave",
+   "em": "L05",
+   "lufs": -24,
+   "desloca": 0.5,
+   "ate": "L06",
+   "fade": 0.8
+  },
+  {
+   "nome": "rio_suave",
+   "em": "L06",
+   "lufs": -24,
+   "desloca": 1.8
+  },
+  {
+   "nome": "campo_murcho",
+   "em": "P4",
+   "lufs": -24,
+   "ate": "P5",
+   "fade": 1.0
+  },
+  {
+   "nome": "vento_alto",
+   "em": "L09",
+   "lufs": -25,
+   "desloca": 0.3,
+   "ate": "P6",
+   "fade": 1.0
+  },
+  {
+   "nome": "revelacao_luz",
+   "em": "L10",
+   "lufs": -23,
+   "desloca": 0.5
+  },
+  {
+   "nome": "sinos_opaxoro",
+   "em": "L11",
+   "lufs": -26,
+   "desloca": 2.5
+  },
+  {
+   "nome": "chuva_mansa",
+   "em": "L12",
+   "lufs": -24,
+   "desloca": 0.8,
+   "ate": "L13.fim",
+   "fade": 2.0
+  },
+  {
+   "nome": "sementes_brotando",
+   "em": "L12",
+   "lufs": -24,
+   "desloca": 2.8
+  },
+  {
+   "nome": "pulso_luz",
+   "em": "P7",
+   "lufs": -26,
+   "desloca": 0.3
+  },
+  {
+   "nome": "impacto_final",
+   "em": "L13.fim",
+   "lufs": -21,
+   "desloca": 0.3
+  }
+ ],
+ "sfx_novos": {
+  "sementes_brotando": [
+   "Tiny seeds sprouting from soil, soft crackling and popping of earth, delicate green growth and leaves unfurling, magical and gentle, no voice, no music",
+   5
+  ]
+ },
+ "trilha": [
+  "Instrumental fairy tale score, starts warm and gentle, then turns quietly tense and a little sad as a goddess is left out and the land dries, then returns to relief and joy when she comes back and the rain falls. Light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings. Ends on a suspended mysterious note. No vocals, no choir.",
+  85
+ ]
+}

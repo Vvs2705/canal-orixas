@@ -1,0 +1,83 @@
+{
+ "duracao_total": 86.58,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 3.12,
+   "texto": "De onde vieram os rios do mundo?"
+  },
+  {
+   "id": "L02",
+   "inicio": 3.72,
+   "fim": 10.68,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 11.68,
+   "fim": 17.68,
+   "texto": "Numa das versões, o mar tinha uma senhora, Iemanjá, a mãe das águas."
+  },
+  {
+   "id": "L04",
+   "inicio": 18.28,
+   "fim": 23.8,
+   "texto": "Ela era azul-clara como o amanhecer e cuidava de todos os peixes do mar."
+  },
+  {
+   "id": "L05",
+   "inicio": 24.8,
+   "fim": 32.0,
+   "texto": "A terra já existia, mas estava seca, quieta e sem um único riacho."
+  },
+  {
+   "id": "L06",
+   "inicio": 32.6,
+   "fim": 36.76,
+   "texto": "Faltava a água que corre e dá vida a todos os seres."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.76,
+   "fim": 41.68,
+   "texto": "Iemanjá olhou para aquela terra e sentiu compaixão."
+  },
+  {
+   "id": "L08",
+   "inicio": 42.58,
+   "fim": 46.42,
+   "texto": "Então, da sua própria água, nasceram os rios."
+  },
+  {
+   "id": "L09",
+   "inicio": 47.02,
+   "fim": 52.46,
+   "texto": "Eles brotaram e correram em todas as direções, brilhando como fitas de prata."
+  },
+  {
+   "id": "L10",
+   "inicio": 53.46,
+   "fim": 56.98,
+   "texto": "Abriram caminho entre as pedras e chegaram aos campos."
+  },
+  {
+   "id": "L11",
+   "inicio": 57.58,
+   "fim": 63.66,
+   "texto": "Onde passavam, nascia capim, depois árvores, depois bichos de toda cor."
+  },
+  {
+   "id": "L12",
+   "inicio": 64.56,
+   "fim": 70.56,
+   "texto": "Por isso muitos chamam Iemanjá de mãe: tudo que bebe água vem dela."
+  },
+  {
+   "id": "L13",
+   "inicio": 71.76,
+   "fim": 80.08,
+   "texto": "Mas um dia o mais forte dos orixás sumiu na mata. Isso fica para a próxima Parte."
+  }
+ ]
+}

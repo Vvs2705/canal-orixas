@@ -1,0 +1,77 @@
+{
+ "duracao_total": 85.74,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.5,
+   "fim": 6.26,
+   "texto": "O orixá do pano branco foi preso sem ter feito nada."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.71,
+   "fim": 13.75,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 14.65,
+   "fim": 20.65,
+   "texto": "Numa das versões, Oxalufã, o Oxalá já velho, quis visitar o rei de Oyó."
+  },
+  {
+   "id": "L04",
+   "inicio": 21.1,
+   "fim": 30.7,
+   "texto": "Antes de partir, recebeu um aviso: o caminho seria duro, e ele devia manter a calma."
+  },
+  {
+   "id": "L05",
+   "inicio": 31.4,
+   "fim": 36.12,
+   "texto": "Vestiu o pano branco, pegou o opaxorô e seguiu a pé."
+  },
+  {
+   "id": "L06",
+   "inicio": 36.57,
+   "fim": 41.13,
+   "texto": "No caminho, alguém lhe pediu ajuda, e ele ajudou."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.73,
+   "fim": 47.49,
+   "texto": "Mais adiante, um homem derramou dendê no pano branco. O velho não reclamou."
+  },
+  {
+   "id": "L08",
+   "inicio": 48.09,
+   "fim": 54.01,
+   "texto": "Perto de Oyó, viu o cavalo do rei, solto, e quis levá-lo de volta."
+  },
+  {
+   "id": "L09",
+   "inicio": 54.46,
+   "fim": 59.74,
+   "texto": "Os guardas viram um velho puxando o cavalo do rei e gritaram: ladrão!"
+  },
+  {
+   "id": "L10",
+   "inicio": 60.44,
+   "fim": 65.4,
+   "texto": "Ninguém quis ouvi-lo. Calado, ele foi levado pelo portão da cidade."
+  },
+  {
+   "id": "L11",
+   "inicio": 66.0,
+   "fim": 71.36,
+   "texto": "Na cela escura, o velho de branco sentou-se, pois sabia esperar."
+  },
+  {
+   "id": "L12",
+   "inicio": 72.36,
+   "fim": 79.24,
+   "texto": "Só que ninguém em Oyó sabia quem ele era. E a cidade logo sentiria isso."
+  }
+ ]
+}

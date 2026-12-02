@@ -1,0 +1,273 @@
+{
+ "datilologia": [
+  "IORUBA",
+  "IEMANJA"
+ ],
+ "nota": "RASCUNHO sem revisão humana. Cada fala tem uma cadeia do mais enxuto (nível 0) ao completo (último nível); montar_libras.py começa tudo no nível 0 a 2x e os 'passos' devolvem palavras na ordem de prioridade, cada um só se a faixa ainda couber. Sinais substitutos propostos (a confirmar com pessoa fluente em Libras, de preferência surda): Obatalá/Oxalá = ORIXÁ BRANCO; Oxalufã = VELHO BRANCO; Xangô = REI TROVÃO; Oxum = RIO SENHORA; Ogum = FERRO ORIXÁ; Iemanjá = MULHER MAR; Nanã = MULHER VELHA ÁGUA; Ibeji = GÊMEOS; Ejigbô e Abeokutá = CIDADE; opaxorô = CAJADO BRANCO; Olodumarê = SUPREMO (nunca com corpo). Números de Parte escritos dígito a dígito (13 = 1 3).",
+ "falas": {
+  "L01": [
+   [
+    "RIO ONDE",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "RIO MUNDO ONDE VIR",
+    ""
+   ],
+   [
+    "ONDE VIR RIO MUNDO",
+    ""
+   ]
+  ],
+  "L02": [
+   [
+    "POVO ÁFRICA",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "POVO IORUBA ÁFRICA",
+    "sem HISTÓRIA e GERAÇÃO"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA GERAÇÃO",
+    "mesma cadeia do Ep. 1 (L03B)"
+   ],
+   [
+    "HISTÓRIA POVO IORUBA ÁFRICA CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    "sem VIR e OCIDENTAL"
+   ],
+   [
+    "HISTÓRIA VIR POVO IORUBA ÁFRICA OCIDENTAL CONTAR&ESTÓRIA GERAÇÃO GERAÇÃO",
+    ""
+   ]
+  ],
+  "L03": [
+   [
+    "MULHER MAR MÃE ÁGUA",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "MAR SENHORA MULHER MAR MÃE ÁGUA",
+    "Iemanjá = MULHER MAR (substituto); sem VERSÃO"
+   ],
+   [
+    "VERSÃO MAR SENHORA MULHER MAR MÃE ÁGUA",
+    ""
+   ]
+  ],
+  "L04": [
+   [
+    "AZUL CLARO AMANHECER PEIXE",
+    "sem ELA, COMO, CUIDAR, TODO e MAR"
+   ],
+   [
+    "ELA AZUL CLARO COMO AMANHECER CUIDAR TODO PEIXE MAR",
+    ""
+   ]
+  ],
+  "L05": [
+   [
+    "TERRA SECO",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "TERRA SECO QUIETO RIACHO NÃO_TER",
+    "sem JÁ e EXISTIR"
+   ],
+   [
+    "TERRA JÁ EXISTIR SECO QUIETO NÃO_TER RIACHO",
+    ""
+   ]
+  ],
+  "L06": [
+   [
+    "FALTAR ÁGUA CORRER VIDA",
+    "sem DAR, TODO e SER"
+   ],
+   [
+    "FALTAR ÁGUA CORRER DAR VIDA TODO SER",
+    ""
+   ]
+  ],
+  "L07": [
+   [
+    "MULHER MAR OLHAR TERRA COMPAIXÃO",
+    "sem SENTIR"
+   ],
+   [
+    "MULHER MAR OLHAR TERRA SENTIR COMPAIXÃO",
+    ""
+   ]
+  ],
+  "L08": [
+   [
+    "ÁGUA DELA RIO NASCER",
+    "sem ENTÃO e PRÓPRIO"
+   ],
+   [
+    "ENTÃO ÁGUA PRÓPRIO DELA RIO NASCER",
+    ""
+   ]
+  ],
+  "L09": [
+   [
+    "RIO CORRER",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "RIO CORRER BRILHAR PRATA",
+    "sem BROTAR, TODO, DIREÇÃO, COMO e FITA"
+   ],
+   [
+    "RIO BROTAR CORRER TODO DIREÇÃO BRILHAR COMO FITA PRATA",
+    ""
+   ]
+  ],
+  "L10": [
+   [
+    "RIO CAMINHO",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "RIO ABRIR CAMINHO PEDRA CAMPO",
+    "sem ENTRE e CHEGAR"
+   ],
+   [
+    "RIO ABRIR CAMINHO ENTRE PEDRA CHEGAR CAMPO",
+    ""
+   ]
+  ],
+  "L11": [
+   [
+    "ÁRVORE BICHO NASCER",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "CAPIM ÁRVORE BICHO NASCER",
+    "sem ONDE, PASSAR, DEPOIS, TODO e COR"
+   ],
+   [
+    "ONDE PASSAR CAPIM NASCER DEPOIS ÁRVORE DEPOIS BICHO TODO COR",
+    ""
+   ]
+  ],
+  "L12": [
+   [
+    "MÃE ÁGUA",
+    "nivel0 encurtado 25/11 para caber, revisar"
+   ],
+   [
+    "MULHER MAR MÃE ÁGUA TUDO",
+    "sem POR_ISSO, CHAMAR, BEBER, VIR e ELA"
+   ],
+   [
+    "POR_ISSO CHAMAR MULHER MAR MÃE TUDO BEBER ÁGUA VIR ELA",
+    ""
+   ]
+  ],
+  "L13": [
+   [
+    "ORIXÁ FORTE SUMIR MATA PRÓXIMO PARTE",
+    "sem UM, DIA, MAIS, ISSO e FICAR"
+   ],
+   [
+    "UM DIA MAIS FORTE ORIXÁ SUMIR MATA ISSO FICAR PRÓXIMO PARTE",
+    ""
+   ]
+  ]
+ },
+ "passos": [
+  [
+   "L01",
+   1
+  ],
+  [
+   "L02",
+   1
+  ],
+  [
+   "L03",
+   1
+  ],
+  [
+   "L05",
+   1
+  ],
+  [
+   "L09",
+   1
+  ],
+  [
+   "L10",
+   1
+  ],
+  [
+   "L11",
+   1
+  ],
+  [
+   "L12",
+   1
+  ],
+  [
+   "L13",
+   1
+  ],
+  [
+   "L05",
+   2
+  ],
+  [
+   "L02",
+   2
+  ],
+  [
+   "L11",
+   2
+  ],
+  [
+   "L03",
+   2
+  ],
+  [
+   "L12",
+   2
+  ],
+  [
+   "L04",
+   1
+  ],
+  [
+   "L09",
+   2
+  ],
+  [
+   "L06",
+   1
+  ],
+  [
+   "L07",
+   1
+  ],
+  [
+   "L08",
+   1
+  ],
+  [
+   "L10",
+   2
+  ],
+  [
+   "L01",
+   2
+  ],
+  [
+   "L02",
+   3
+  ],
+  [
+   "L02",
+   4
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L06": 1.0, "L07": 1.0, "L08": 1.0, "L10": 1.0, "L11": 1.0},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08"],
+  "P6": ["L09", "L10"],
+  "P7": ["L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "vento_alto", "em": 0, "lufs": -27, "ate": "P2", "fade": 1.5},
+  {"nome": "passos_folhas", "em": "L04", "lufs": -24, "ate": "P3", "fade": 1.0},
+  {"nome": "mata_densa", "em": "P3", "lufs": -27, "ate": "P4", "fade": 1.0},
+  {"nome": "clarao_floresta", "em": "L07", "desloca": 2.5, "lufs": -21},
+  {"nome": "chuva_mansa", "em": "L10", "desloca": 2.0, "lufs": -26, "ate": "P8", "fade": 1.5},
+  {"nome": "trovao_distante", "em": "L10", "desloca": 3.0, "lufs": -24},
+  {"nome": "sinos_opaxoro", "em": "L11", "desloca": 3.0, "lufs": -26},
+  {"nome": "brilho_magico", "em": "L12", "desloca": 5.5, "lufs": -25},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -22}
+ ],
+ "sfx_novos": {
+  "passos_folhas": ["Slow lonely footsteps walking on dry leaves and twigs in a quiet forest, soft and distant, no voice, no music", 8],
+  "clarao_floresta": ["Night forest suddenly lit by a lightning flash with a long rolling thunder roar echoing over the treetops, mysterious and majestic, no voice, no music", 6]
+ },
+ "trilha": ["Instrumental fairy tale score, solemn and tender, light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings; a quiet sorrowful opening as the king walks away, a searching hushed middle through the forest, a thunderous mystic swell at the lightning flash, then a warm hopeful resolution with shimmering strings as he becomes an orisha, ends on a suspended mysterious note. No vocals, no choir.", 85]
+}

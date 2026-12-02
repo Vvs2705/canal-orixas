@@ -1,0 +1,37 @@
+{
+ "inicio": 0.6,
+ "pausa": 0.5,
+ "pausa_depois": {"L02": 0.9, "L04": 0.9, "L06": 1.0, "L07": 0.9, "L09": 0.9, "L11": 0.9, "L12": 1.1},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08", "L09"],
+  "P6": ["L10", "L11"],
+  "P7": ["L12"],
+  "P8": ["L13"]
+ },
+ "sfx": [
+  {"nome": "mata_parada", "em": 0, "lufs": -26, "ate": "P2", "fade": 1.5},
+  {"nome": "vento_grave", "em": "P2", "lufs": -27, "ate": "P4", "fade": 1.2},
+  {"nome": "corrente_ouro", "em": "L07", "desloca": 0.2, "lufs": -24},
+  {"nome": "pulso_luz", "em": "L07", "desloca": 2.5, "lufs": -24},
+  {"nome": "mel_pingando", "em": "L08", "desloca": 3.2, "lufs": -22},
+  {"nome": "abelhas_zumbindo", "em": "L09", "desloca": 2.8, "lufs": -26, "ate": "P6", "fade": 1.0},
+  {"nome": "mel_pingando", "em": "L10", "desloca": 2.3, "lufs": -24},
+  {"nome": "brilho_magico", "em": "L11", "desloca": 0.2, "lufs": -25},
+  {"nome": "ferro_forja", "em": "L11", "desloca": 3.3, "lufs": -23},
+  {"nome": "passos_estrada", "em": "L12", "desloca": 2.2, "lufs": -25, "ate": "P8", "fade": 1.0},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L13.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "mata_parada": ["Deep still forest ambience, almost silent, faint distant insects and a very soft breeze through leaves, eerie hush, no voice, no music", 12],
+  "abelhas_zumbindo": ["Gentle buzzing of a few bees hovering close around a honey pot, soft and warm, calm forest, no voice, no music", 8],
+  "mel_pingando": ["Thick golden honey slowly dripping and stirring in a clay pot, soft sticky sounds, close and warm, magical shimmer at the end, no voice, no music", 5],
+  "ferro_forja": ["A blacksmith hammer ringing on an iron anvil a few times, then a machete being lifted from the ground, metallic ring, no voice, no music", 5]
+ },
+ "trilha": ["Instrumental fairy tale score, hushed and heavy at first, then gentle honeyed warmth when Oxum arrives with soft kalimba and strings, melting into a hopeful, cheerful walking rhythm at the end; light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings, ends on a mysterious suspended note. No vocals, no choir.", 85]
+}

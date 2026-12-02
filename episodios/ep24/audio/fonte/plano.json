@@ -1,0 +1,35 @@
+{
+ "inicio": 0.8,
+ "pausa": 0.6,
+ "pausa_depois": {"L02": 1.0, "L04": 1.0, "L06": 1.0, "L07": 0.9, "L09": 1.0, "L11": 0.9, "L12": 1.2},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08", "L09"],
+  "P6": ["L10", "L11"],
+  "P7": ["L12"],
+  "P8": ["L13"]
+ },
+ "sfx": [
+  {"nome": "terra_seca_vento", "em": 0, "lufs": -26, "ate": "P2", "fade": 1.5},
+  {"nome": "ondas_calmas", "em": "P2", "lufs": -24, "ate": "P3", "fade": 1.5},
+  {"nome": "sinos_opaxoro", "em": "L04", "desloca": 1.0, "lufs": -26},
+  {"nome": "terra_seca_vento", "em": "P3", "lufs": -25, "ate": "P4", "fade": 1.0},
+  {"nome": "pulso_luz", "em": "L07", "desloca": 1.0, "lufs": -25},
+  {"nome": "agua_brotando", "em": "L08", "desloca": 0.8, "lufs": -22},
+  {"nome": "rio_dourado", "em": "L09", "lufs": -25, "ate": "P7", "fade": 1.5},
+  {"nome": "brilho_magico", "em": "L09", "desloca": 2.0, "lufs": -25},
+  {"nome": "mata_crescendo", "em": "L11", "lufs": -24, "ate": "P7", "fade": 1.0},
+  {"nome": "amanhecer_passaros", "em": "P7", "lufs": -27, "ate": "P8", "fade": 1.0},
+  {"nome": "sinos_opaxoro", "em": "L12", "desloca": 3.5, "lufs": -25},
+  {"nome": "sombra_fria", "em": "P8", "lufs": -25, "ate": "L13.fim", "fade": 1.0},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21}
+ ],
+ "sfx_novos": {
+  "agua_brotando": ["Clear water bubbling up from dry cracked ground and spilling into small streams, gentle gushing and trickling, fresh and magical, no voice, no music", 5]
+ },
+ "trilha": ["Instrumental fairy tale score about the birth of rivers, calm and luminous: gentle marimba and kalimba melody that flows like water, light Yoruba percussion (shekere, soft dundun talking drum), warm soft strings and a shimmering harp-like texture. Starts quiet and still like dry land, becomes flowing and joyful when the rivers are born, resolves warmly and ends on a suspended mysterious note. No vocals, no choir.", 85]
+}

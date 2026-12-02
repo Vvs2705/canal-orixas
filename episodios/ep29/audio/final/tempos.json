@@ -1,0 +1,83 @@
+{
+ "duracao_total": 89.4,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 4.48,
+   "texto": "Uma criança nasceu com um pé no rio e o outro na mata."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.08,
+   "fim": 12.2,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.2,
+   "fim": 17.76,
+   "texto": "Numa das versões, o pai era Oxóssi, o caçador que vive na mata."
+  },
+  {
+   "id": "L04",
+   "inicio": 18.36,
+   "fim": 21.72,
+   "texto": "A mãe era Oxum, a senhora do rio."
+  },
+  {
+   "id": "L05",
+   "inicio": 22.72,
+   "fim": 27.68,
+   "texto": "Os dois se encontraram na beira da água, e dali nasceu Logunedé."
+  },
+  {
+   "id": "L06",
+   "inicio": 28.28,
+   "fim": 36.52,
+   "texto": "Das duas famílias, herdou o dourado da mãe e o azul-turquesa do pai."
+  },
+  {
+   "id": "L07",
+   "inicio": 37.52,
+   "fim": 40.8,
+   "texto": "Mas o rio e a mata ficam longe um do outro."
+  },
+  {
+   "id": "L08",
+   "inicio": 41.4,
+   "fim": 45.8,
+   "texto": "Então, numa parte do tempo, o filho morava com o pai, na mata."
+  },
+  {
+   "id": "L09",
+   "inicio": 46.4,
+   "fim": 52.8,
+   "texto": "Ali aprendia a andar em silêncio e a seguir o rastro dos animais."
+  },
+  {
+   "id": "L10",
+   "inicio": 53.8,
+   "fim": 59.72,
+   "texto": "Na outra parte do tempo, voltava ao rio, junto da mãe."
+  },
+  {
+   "id": "L11",
+   "inicio": 60.32,
+   "fim": 67.76,
+   "texto": "Ali aprendia a nadar, a pescar e a brilhar como o sol na água."
+  },
+  {
+   "id": "L12",
+   "inicio": 68.76,
+   "fim": 74.6,
+   "texto": "Por isso dizem que Logunedé pertence ao rio e à mata, sem escolher só um."
+  },
+  {
+   "id": "L13",
+   "inicio": 75.7,
+   "fim": 82.9,
+   "texto": "Enquanto isso, a água da terra ainda procurava um caminho até o céu."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "inicio": 0.6,
+ "pausa": 0.5,
+ "pausa_depois": {"L02": 0.9, "L04": 0.9, "L06": 0.9, "L08": 1.0, "L09": 0.8, "L10": 0.8, "L11": 1.1},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07", "L08"],
+  "P5": ["L09"],
+  "P6": ["L10"],
+  "P7": ["L11"],
+  "P8": ["L12", "L13"]
+ },
+ "sfx": [
+  {"nome": "pote_quebrando", "em": "L01", "desloca": 0.7, "lufs": -22},
+  {"nome": "rio_nascendo", "em": "L01", "desloca": 3.0, "lufs": -25, "ate": "P2", "fade": 1.5},
+  {"nome": "festa_longe", "em": "P2", "lufs": -26, "ate": "P3", "fade": 1.5},
+  {"nome": "passos_estrada", "em": "L06", "desloca": 0.2, "lufs": -24, "ate": "P5", "fade": 1.0},
+  {"nome": "vento_alto", "em": "L07", "lufs": -26, "ate": "P5", "fade": 1.0},
+  {"nome": "pote_quebrando", "em": "L08", "desloca": 3.2, "lufs": -21},
+  {"nome": "rio_nascendo", "em": "L09", "lufs": -23, "ate": "P7", "fade": 1.5},
+  {"nome": "brilho_magico", "em": "L09", "desloca": 0.3, "lufs": -25},
+  {"nome": "sinos_opaxoro", "em": "L11", "desloca": 0.4, "lufs": -26},
+  {"nome": "ondas_calmas", "em": "L12", "lufs": -24, "ate": "L13.fim", "fade": 2.0},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L13.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "pote_quebrando": ["Clay pot falling and shattering on hard dry earth, ceramic pieces scattering, then water splashing out, no voice, no music", 4],
+  "rio_nascendo": ["Fresh spring water gushing out of the ground and growing into a flowing stream, bubbling and rushing, magical, no voice, no music", 10],
+  "ondas_calmas": ["Gentle calm ocean waves rolling onto a sandy beach, soft distant seagulls, peaceful and wide, no voice, no music", 12]
+ },
+ "trilha": ["Instrumental fairy tale score, longing and wistful at first, then tense and running in the middle, then flowing and liberating when a river is born, ending peaceful and wide like the sea; light Yoruba percussion (dundun talking drum, shekere), marimba and kalimba melody, soft warm strings. No vocals, no choir.", 85]
+}

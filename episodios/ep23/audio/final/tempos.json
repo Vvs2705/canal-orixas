@@ -1,0 +1,83 @@
+{
+ "duracao_total": 79.54,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.5,
+   "fim": 4.18,
+   "texto": "Em Oyó, fazia sete anos que a chuva não vinha."
+  },
+  {
+   "id": "L02",
+   "inicio": 4.68,
+   "fim": 10.92,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 11.82,
+   "fim": 16.78,
+   "texto": "Numa das versões, o velho Oxalufã estava preso no palácio de Xangô."
+  },
+  {
+   "id": "L04",
+   "inicio": 17.28,
+   "fim": 21.44,
+   "texto": "Ele tinha sido tomado por ladrão, mas não havia feito mal a ninguém."
+  },
+  {
+   "id": "L05",
+   "inicio": 22.14,
+   "fim": 27.34,
+   "texto": "Desde que ele fora trancado, o rio secou e as colheitas murcharam."
+  },
+  {
+   "id": "L06",
+   "inicio": 27.84,
+   "fim": 31.6,
+   "texto": "As crianças adoeciam, e ninguém sabia dizer por quê."
+  },
+  {
+   "id": "L07",
+   "inicio": 32.2,
+   "fim": 37.4,
+   "texto": "Então Xangô mandou procurar a causa, porque não suportava ver o povo sofrer."
+  },
+  {
+   "id": "L08",
+   "inicio": 37.9,
+   "fim": 43.98,
+   "texto": "Descobriram que o velho de roupa branca, preso por engano, era um orixá muito antigo."
+  },
+  {
+   "id": "L09",
+   "inicio": 44.58,
+   "fim": 48.98,
+   "texto": "Xangô correu até a prisão e, ao ver o velho, baixou a cabeça."
+  },
+  {
+   "id": "L10",
+   "inicio": 49.48,
+   "fim": 54.28,
+   "texto": "Pediu perdão e levou o velho nos próprios ombros, de volta ao caminho."
+  },
+  {
+   "id": "L11",
+   "inicio": 54.88,
+   "fim": 61.6,
+   "texto": "Oxalufã não guardou raiva, pois a calma era a sua força."
+  },
+  {
+   "id": "L12",
+   "inicio": 62.2,
+   "fim": 68.28,
+   "texto": "Naquele dia, nuvens brancas cobriram Oyó, e a chuva caiu mansa sobre a terra."
+  },
+  {
+   "id": "L13",
+   "inicio": 69.28,
+   "fim": 73.04,
+   "texto": "A saga da criação continua na Parte 13."
+  }
+ ]
+}

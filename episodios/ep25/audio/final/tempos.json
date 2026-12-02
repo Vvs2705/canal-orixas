@@ -1,0 +1,83 @@
+{
+ "duracao_total": 86.88,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.6,
+   "fim": 5.0,
+   "texto": "Um pote caiu no chão, e dele nasceu um rio."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.5,
+   "fim": 11.98,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.88,
+   "fim": 18.56,
+   "texto": "Numa das versões, Iemanjá vivia em Abeokutá, longe do mar que ela sentia chamar."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.06,
+   "fim": 25.38,
+   "texto": "Ali ela não era feliz, pois o marido a tratava com desprezo."
+  },
+  {
+   "id": "L05",
+   "inicio": 26.28,
+   "fim": 32.76,
+   "texto": "Um dia, Iemanjá decidiu partir. Pegou um pote e saiu sem olhar para trás."
+  },
+  {
+   "id": "L06",
+   "inicio": 33.26,
+   "fim": 41.02,
+   "texto": "Ela corria pela estrada, e o marido, ao perceber a fuga, foi atrás."
+  },
+  {
+   "id": "L07",
+   "inicio": 41.92,
+   "fim": 45.2,
+   "texto": "Ele era mais rápido e já estava quase alcançando."
+  },
+  {
+   "id": "L08",
+   "inicio": 45.7,
+   "fim": 50.98,
+   "texto": "Cansada, Iemanjá tropeçou, e o pote se quebrou no chão."
+  },
+  {
+   "id": "L09",
+   "inicio": 51.98,
+   "fim": 56.7,
+   "texto": "Da água do pote nasceu um rio, que correu em direção ao horizonte."
+  },
+  {
+   "id": "L10",
+   "inicio": 57.5,
+   "fim": 63.18,
+   "texto": "Iemanjá seguiu a correnteza, e o marido ficou para trás, parado como um morro."
+  },
+  {
+   "id": "L11",
+   "inicio": 63.98,
+   "fim": 69.9,
+   "texto": "O povo chamou esse rio de rio Ogum, e ele levou Iemanjá até o mar."
+  },
+  {
+   "id": "L12",
+   "inicio": 71.0,
+   "fim": 76.2,
+   "texto": "Lá, ela finalmente descansou, de frente para o azul infinito."
+  },
+  {
+   "id": "L13",
+   "inicio": 76.7,
+   "fim": 80.38,
+   "texto": "A saga da criação continua na Parte 14."
+  }
+ ]
+}

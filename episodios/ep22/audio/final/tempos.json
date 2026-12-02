@@ -1,0 +1,77 @@
+{
+ "duracao_total": 83.591,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 6.0,
+   "texto": "O rei de Oyó deixou o palácio e nunca mais voltou para casa."
+  },
+  {
+   "id": "L02",
+   "inicio": 6.6,
+   "fim": 12.92,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 13.92,
+   "fim": 19.44,
+   "texto": "Depois do raio que queimou sua casa, Xangô ficou calado e triste."
+  },
+  {
+   "id": "L04",
+   "inicio": 20.04,
+   "fim": 24.44,
+   "texto": "Ele deixou o trono vazio e caminhou sozinho para a mata."
+  },
+  {
+   "id": "L05",
+   "inicio": 25.44,
+   "fim": 29.68,
+   "texto": "Os que o amavam foram atrás, chamando por ele entre as árvores."
+  },
+  {
+   "id": "L06",
+   "inicio": 30.28,
+   "fim": 34.6,
+   "texto": "Mas o rei já estava longe, e a trilha terminou num grande silêncio."
+  },
+  {
+   "id": "L07",
+   "inicio": 35.6,
+   "fim": 41.12,
+   "texto": "Naquela noite, o céu rugiu, e um clarão desceu sobre a floresta."
+  },
+  {
+   "id": "L08",
+   "inicio": 42.12,
+   "fim": 47.044,
+   "texto": "Alguns choraram e disseram que o grande rei tinha chegado ao fim."
+  },
+  {
+   "id": "L09",
+   "inicio": 48.044,
+   "fim": 54.091,
+   "texto": "Mas os amigos de Xangô responderam, com firmeza: ele não morreu."
+  },
+  {
+   "id": "L10",
+   "inicio": 54.691,
+   "fim": 59.891,
+   "texto": "Para eles, ele agora falava no trovão que anuncia a chuva sobre Oyó."
+  },
+  {
+   "id": "L11",
+   "inicio": 60.891,
+   "fim": 66.491,
+   "texto": "Desde então, o povo diz: Obá Kossô, o rei não morreu."
+  },
+  {
+   "id": "L12",
+   "inicio": 67.491,
+   "fim": 77.091,
+   "texto": "Xangô tinha virado orixá. E de onde vieram os rios que molhavam essa terra? Isso fica para a próxima Parte."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "inicio": 0.5,
+ "pausa": 0.5,
+ "pausa_depois": {"L02": 0.9, "L04": 0.7, "L06": 0.6, "L08": 0.6, "L10": 0.6, "L11": 0.6, "L12": 1.0},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07", "L08"],
+  "P5": ["L09", "L10"],
+  "P6": ["L11"],
+  "P7": ["L12"],
+  "P8": ["L13"]
+ },
+ "sfx": [
+  {"nome": "terra_seca_vento", "em": 0, "lufs": -25, "ate": "P2", "fade": 1.5},
+  {"nome": "cela_eco", "em": "P2", "lufs": -26, "ate": "P3", "fade": 1.2},
+  {"nome": "campo_murcho", "em": "P3", "lufs": -25, "ate": "P4", "fade": 1.2},
+  {"nome": "correria_passos", "em": "L07", "desloca": 2.6, "lufs": -23},
+  {"nome": "correria_passos", "em": "L09", "desloca": 0.1, "lufs": -22},
+  {"nome": "sinos_opaxoro", "em": "L11", "desloca": 0.4, "lufs": -26},
+  {"nome": "chuva_mansa", "em": "L12", "desloca": 1.0, "lufs": -22, "ate": "L13.fim", "fade": 2.0},
+  {"nome": "brilho_magico", "em": "L12", "desloca": 0.2, "lufs": -25},
+  {"nome": "impacto_final", "em": "L13.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L13.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "terra_seca_vento": ["Hot dry wind blowing over cracked barren earth, faint dry dust rustle, desolate and still, no voice, no music", 14],
+  "campo_murcho": ["Withered dry crops rustling in a weak hot wind, quiet village, a wooden door creaking faintly in the distance, sad and still, no voice, no music", 12],
+  "correria_passos": ["Hurried footsteps of several people running on a stone floor in a large hall, echoing, no voice, no music", 4],
+  "chuva_mansa": ["Gentle soft rain starting to fall on dry earth and leaves, light raindrops slowly growing, relaxing and hopeful, no thunder, no voice, no music", 16]
+ },
+ "trilha": ["Instrumental fairy tale score, begins sparse and dry with sad sustained strings and a lonely kalimba, tension softens as the truth is discovered, redemption builds with warm marimba and gentle Yoruba percussion (dundun talking drum, shekere), the final part opens into hopeful shimmering marimba like falling rain, ends warm and peaceful on a suspended note. No vocals, no choir.", 84]
+}

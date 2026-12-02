@@ -1,0 +1,83 @@
+{
+ "duracao_total": 86.08,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 3.92,
+   "texto": "Existe um rio que é também uma orixá."
+  },
+  {
+   "id": "L02",
+   "inicio": 4.52,
+   "fim": 11.0,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 12.1,
+   "fim": 18.9,
+   "texto": "Na tradição de Oxogbô, ela é Oxum, a senhora das águas doces."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.5,
+   "fim": 23.74,
+   "texto": "Dizem que ela é bela como o ouro e doce como o mel."
+  },
+  {
+   "id": "L05",
+   "inicio": 24.84,
+   "fim": 28.76,
+   "texto": "Um dia, um grupo de viajantes procurava um lugar para viver."
+  },
+  {
+   "id": "L06",
+   "inicio": 29.36,
+   "fim": 34.56,
+   "texto": "O chefe deles se chamava Larô, e todos pararam à margem do rio."
+  },
+  {
+   "id": "L07",
+   "inicio": 35.66,
+   "fim": 40.38,
+   "texto": "A terra era boa, mas a margem ficava perto demais da correnteza."
+  },
+  {
+   "id": "L08",
+   "inicio": 40.98,
+   "fim": 46.1,
+   "texto": "Dizem que o próprio rio lhes mostrou o lugar certo, um pouco mais longe da água."
+  },
+  {
+   "id": "L09",
+   "inicio": 47.2,
+   "fim": 52.64,
+   "texto": "Larô e seu povo entenderam, e ergueram ali as primeiras casas."
+  },
+  {
+   "id": "L10",
+   "inicio": 53.24,
+   "fim": 59.64,
+   "texto": "Assim nasceu a cidade de Oxogbô, a poucos passos do rio."
+  },
+  {
+   "id": "L11",
+   "inicio": 60.74,
+   "fim": 67.22,
+   "texto": "Desde então, dizem os iorubás, Oxum cuida da cidade, e a cidade cuida do rio."
+  },
+  {
+   "id": "L12",
+   "inicio": 67.82,
+   "fim": 73.98,
+   "texto": "Até hoje, a mata que fica junto da água é guardada com carinho."
+  },
+  {
+   "id": "L13",
+   "inicio": 75.18,
+   "fim": 79.58,
+   "texto": "Mas ainda havia uma reunião em que os orixás a deixariam de fora."
+  }
+ ]
+}

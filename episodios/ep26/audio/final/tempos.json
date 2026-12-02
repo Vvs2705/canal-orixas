@@ -1,0 +1,83 @@
+{
+ "duracao_total": 82.424,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.6,
+   "fim": 2.92,
+   "texto": "De repente, o mundo parou."
+  },
+  {
+   "id": "L02",
+   "inicio": 3.42,
+   "fim": 10.06,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 10.96,
+   "fim": 17.12,
+   "texto": "Na tradição, Ogum, o orixá do ferro, se cansou do barulho e se recolheu na mata."
+  },
+  {
+   "id": "L04",
+   "inicio": 17.62,
+   "fim": 22.26,
+   "texto": "Sem ele, ninguém abria caminho, e as ferramentas ficaram paradas."
+  },
+  {
+   "id": "L05",
+   "inicio": 23.16,
+   "fim": 28.52,
+   "texto": "Os orixás foram chamá-lo, um por um, com força e com promessas."
+  },
+  {
+   "id": "L06",
+   "inicio": 29.02,
+   "fim": 32.54,
+   "texto": "Ele não ouviu ninguém e foi para mais fundo na mata."
+  },
+  {
+   "id": "L07",
+   "inicio": 33.54,
+   "fim": 38.58,
+   "texto": "Então veio Oxum, a senhora do rio, vestida de amarelo-ouro."
+  },
+  {
+   "id": "L08",
+   "inicio": 39.48,
+   "fim": 44.273,
+   "texto": "Ela não trouxe pressa nem ordem. Trouxe um pote de mel."
+  },
+  {
+   "id": "L09",
+   "inicio": 44.773,
+   "fim": 49.973,
+   "texto": "Sentou-se perto dele, em silêncio, e as abelhas vieram rondar."
+  },
+  {
+   "id": "L10",
+   "inicio": 50.873,
+   "fim": 54.793,
+   "texto": "Com voz suave, ela o convidou a provar a doçura."
+  },
+  {
+   "id": "L11",
+   "inicio": 55.293,
+   "fim": 60.244,
+   "texto": "Ogum provou, e a dureza dele amoleceu como ferro na forja."
+  },
+  {
+   "id": "L12",
+   "inicio": 61.144,
+   "fim": 65.384,
+   "texto": "Ele se levantou, pegou o facão e voltou com ela ao caminho."
+  },
+  {
+   "id": "L13",
+   "inicio": 66.484,
+   "fim": 75.924,
+   "texto": "O mundo voltou a andar. Mas ninguém ainda sabia o valor de Oxum. Isso fica para a próxima Parte."
+  }
+ ]
+}

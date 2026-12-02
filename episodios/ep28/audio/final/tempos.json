@@ -1,0 +1,83 @@
+{
+ "duracao_total": 87.44,
+ "falas": [
+  {
+   "id": "L01",
+   "inicio": 0.8,
+   "fim": 5.28,
+   "texto": "Quando os orixás se reuniram para decidir, uma deles ficou de fora."
+  },
+  {
+   "id": "L02",
+   "inicio": 5.88,
+   "fim": 13.0,
+   "texto": "Essa história vem do povo iorubá, da África Ocidental, e é contada de geração em geração."
+  },
+  {
+   "id": "L03",
+   "inicio": 14.1,
+   "fim": 19.38,
+   "texto": "Numa das versões, os orixás desceram à terra para organizar o mundo."
+  },
+  {
+   "id": "L04",
+   "inicio": 19.98,
+   "fim": 26.46,
+   "texto": "Entre eles, só uma mulher: Oxum, a senhora das águas doces."
+  },
+  {
+   "id": "L05",
+   "inicio": 27.56,
+   "fim": 32.76,
+   "texto": "Os homens se reuniram para decidir tudo, mas não deixaram Oxum entrar."
+  },
+  {
+   "id": "L06",
+   "inicio": 33.36,
+   "fim": 38.72,
+   "texto": "Oxum não brigou. Apenas se afastou, e a água foi com ela."
+  },
+  {
+   "id": "L07",
+   "inicio": 39.82,
+   "fim": 45.5,
+   "texto": "Sem ela, nada dava certo. A chuva não vinha e os rios secavam."
+  },
+  {
+   "id": "L08",
+   "inicio": 46.1,
+   "fim": 51.3,
+   "texto": "As sementes não brotavam, e a conversa dos orixás não levava a lugar nenhum."
+  },
+  {
+   "id": "L09",
+   "inicio": 52.4,
+   "fim": 58.16,
+   "texto": "Cansados, subiram até Olodumarê, a luz que está acima de tudo."
+  },
+  {
+   "id": "L10",
+   "inicio": 58.76,
+   "fim": 62.76,
+   "texto": "A luz respondeu que, sem Oxum, nada floresceria na terra."
+  },
+  {
+   "id": "L11",
+   "inicio": 63.86,
+   "fim": 68.82,
+   "texto": "Então os orixás reconheceram o erro e foram chamar Oxum."
+  },
+  {
+   "id": "L12",
+   "inicio": 69.42,
+   "fim": 75.34,
+   "texto": "Quando ela entrou na reunião, a chuva voltou e as sementes brotaram."
+  },
+  {
+   "id": "L13",
+   "inicio": 76.54,
+   "fim": 80.94,
+   "texto": "Mas a água da terra ainda precisava de um caminho de volta ao céu."
+  }
+ ]
+}

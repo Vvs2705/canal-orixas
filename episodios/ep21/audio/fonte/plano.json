@@ -1,0 +1,38 @@
+{
+ "inicio": 0.5,
+ "pausa": 0.45,
+ "pausa_depois": {"L02": 0.9, "L04": 0.7, "L06": 0.6, "L07": 0.6, "L09": 0.7, "L10": 0.6, "L11": 1.0},
+ "fim_extra": 6.5,
+ "planos": {
+  "P1": ["L01", "L02"],
+  "P2": ["L03", "L04"],
+  "P3": ["L05", "L06"],
+  "P4": ["L07"],
+  "P5": ["L08", "L09"],
+  "P6": ["L10"],
+  "P7": ["L11"],
+  "P8": ["L12"]
+ },
+ "sfx": [
+  {"nome": "cela_eco", "em": 0, "lufs": -25, "ate": "P2", "fade": 1.5},
+  {"nome": "sinos_opaxoro", "em": "L05", "desloca": 2.0, "lufs": -26},
+  {"nome": "passos_estrada", "em": "P3", "lufs": -25, "ate": "P4", "fade": 1.2},
+  {"nome": "dende_derramando", "em": "L07", "desloca": 2.2, "lufs": -22},
+  {"nome": "cavalo_solto", "em": "L08", "desloca": 2.3, "lufs": -23},
+  {"nome": "portao_fechando", "em": "L10", "desloca": 3.7, "lufs": -21},
+  {"nome": "cela_eco", "em": "P7", "lufs": -26, "ate": "P8", "fade": 1.2},
+  {"nome": "brilho_magico", "em": "L11", "desloca": 3.5, "lufs": -26},
+  {"nome": "vento_grave", "em": "P8", "lufs": -26, "ate": "L12.fim", "fade": 1.0},
+  {"nome": "pulso_luz", "em": "P8", "desloca": 1.5, "lufs": -25},
+  {"nome": "impacto_final", "em": "L12.fim", "desloca": 0.3, "lufs": -21},
+  {"nome": "sinos_opaxoro", "em": "L12.fim", "desloca": 1.0, "lufs": -25}
+ ],
+ "sfx_novos": {
+  "cela_eco": ["Cold stone prison cell ambience, deep quiet room tone with faint distant water drips and a low hollow echo, no voice, no music", 16],
+  "passos_estrada": ["Slow steady footsteps of an old man walking on a dry dusty dirt road with a wooden staff tapping, soft evening crickets, no voice, no music", 14],
+  "dende_derramando": ["Thick red palm oil being poured and splashing onto cloth, viscous liquid, close, no voice, no music", 4],
+  "cavalo_solto": ["A horse snorting and giving a soft neigh with hooves shifting on dry dirt and a rope creaking under tension, close, no voice, no music", 6],
+  "portao_fechando": ["Heavy wooden city gate closing with a deep thud and an iron latch clang, echoing against stone walls, no voice, no music", 5]
+ },
+ "trilha": ["Instrumental fairy tale score, serene and patient with growing unease: starts mysterious in a stone cell, then a gentle travelling theme with soft kalimba and marimba over a light walking pulse of Yoruba percussion (dundun talking drum, shekere), warm strings, tension rising softly at the city gate, ends on a quiet suspended mysterious note with a faint glow. No vocals, no choir.", 88]
+}
