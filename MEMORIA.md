@@ -173,3 +173,37 @@ Toda thread, ao terminar por completo, atualiza a memória do projeto e este MEM
 - **Fica fora do git:** `VIDEOS FINAIS/*.mp4` (ficam no PC até postar), os 55 `episodios/epNN/libras/libras.mov` (27,7 GB, mestre ProRes; o render usa o `libras_252.webm`), `episodios/ep31/libras/libras.mov.parcial` (474 MB, download incompleto) e `videos/` (Ep. 1 a 5 provisórios antigos, 0,77 GB, substituídos pelos de VIDEOS FINAIS).
 - **Depois de subir `episodios/`, para liberar o HD (precisa do OK do Vinicius, item por item):** conferir no servidor (`gh api repos/Vvs2705/canal-orixas/git/trees/acervo?recursive=1`) e apagar do PC tudo menos `VIDEOS FINAIS/` e este MEMORIA.md, inclusive a pasta `.git` (~4 GB); apagar os `libras.mov`, o `.parcial` e `videos/`. Ganho estimado: ~37 GB. Os vídeos de `VIDEOS FINAIS` saem à medida que forem postados no YouTube e no TikTok.
 - Restaurar: `git clone -b acervo https://github.com/Vvs2705/canal-orixas.git`.
+
+## Coleta de métricas, 03/12/2026 (thread de dados, só leitura)
+
+- Arquivo com todos os números: `ANALISE/dados_redes_2026-12-03.md` (prints em `ANALISE/prints/`).
+- YouTube: 22 inscritos, 1,8 mil views e 14,9 h em 28 dias; 20 Shorts (16 públicos, Ep. 17–20 programados até 04/12 19h). **Nada agendado a partir de 05/12 (Ep. 21–55 ainda não subiram).** Recursos intermediários **ativados** (miniaturas personalizadas liberadas). 72,5% feed de Shorts, 20,4% pesquisa ("ogum" 4,8%). Público 25–64 anos, 58% homens.
+- TikTok: a conta é **@contos.ancestrais3**; 35 seguidores, 304 curtidas, 3,5 mil views; 11 publicados (Ep. 1–11) e 24 agendados (Ep. 12–35 até 11/12 13h). Retenção muito baixa: tempo médio 5,6–20,7 s, 0,3–3,6% assistem até o fim, "maioria parou em 0:02". Público 18–34 anos.
+- Achados para corrigir: link do Ep. 1 em `fila.csv` está errado (`S6C-Irxnisw`; o certo é `S6C-lrxnisw`); `fila.csv` não marca nada como postado; Ep. 20 (bloqueado por Libras) está programado no YouTube e Ep. 20/24/29/34 agendados no TikTok; capa do post do TikTok de 11/12 13h aparece quase preta.
+
+## Agendamento YouTube Ep. 21–35, 06/12/2026
+
+- **Programados (10):** Ep. 21 a 30, de 06/12 13h a 09/12 13h (3 por dia, 8h/13h/19h, GMT-3), com título, descrição, "não é para crianças" e "conteúdo alterado = Não". IDs na `agenda_youtube.json` e no `fila.csv`. Print: `ANALISE/prints/yt_agenda_21_35.jpg`.
+- **Capa:** só Ep. 21, 22 e 23 ficaram com a capa 9:16. Do Ep. 24 em diante o YouTube recusou em silêncio: o canal tem limite diário de miniaturas personalizadas e pede a "verificação única" (feita pelo dono). Os Ep. 24–30 estão com quadro automático.
+- **Não subiram:** Ep. 31 a 35. No 11º envio do dia o Studio mostrou "O limite diário de envios foi alcançado" (o mesmo limite de 10 por dia). Não ficou rascunho. Grade prevista: Ep. 31 09/12 19h, 32–34 10/12 8/13/19h, 35 11/12 8h. Status "pendente" na agenda.
+- **Próximo passo:** a partir de 07/12 ~11h (24 h depois), subir os Ep. 31–35 e pôr as capas dos Ep. 24–30 pela página de edição de cada vídeo (antes da hora de cada um ir ao ar: o Ep. 24 sai em 07/12 13h). Ou, se o dono fizer a verificação única, tudo de uma vez.
+- `fila.csv` (YouTube): Ep. 1–20 = postado com link (link do Ep. 1 corrigido para `S6C-lrxnisw`), Ep. 21–30 = agendado com link e data/hora reais, Ep. 31–35 com a data/hora nova e status antigo (pronto/bloqueado).
+- Método que funcionou: JS no Studio que roda o episódio inteiro (fetch do mp4/capa em 127.0.0.1:8765, data pelo `span.calendar-day` do `ytcp-scrollable-calendar`, hora pelo `tp-yt-paper-item` da lista) disparado sem esperar (`.then` guarda o resultado em `window.__results`), porque chamadas que passam de 45 s derrubam a ferramenta.
+
+## Kit de aplicação no YouTube, 19/12/2026 (thread do kit, em andamento)
+
+- Kit seguido: `ANALISE/KIT_APLICACAO_2026-12-19.md`. Registro de tudo que foi aplicado: `ANALISE/aplicacao_youtube_2026-12-19.md`; IDs dos novos envios: `ANALISE/yt_ids_2026-12-19.json`.
+- **Feito no Studio:** títulos novos e 1ª linha nova da descrição nos Ep. 01–30; 12 playlists (IDs no registro); banner, descrição do canal, palavras-chave, país Brasil e padrão de envio; comentário com a próxima parte postado nos Ep. 01–30. Em todo envio, "conteúdo alterado ou sintético" = **Não**; nenhum texto cita IA.
+- **Agendados (18h, remontados sem cartela PARTE, sem cartela de fim, sem a fala L02 "Essa história..." e com pergunta no fim):** Ep. 31–40, de 21/12 a 05/01/2027, cada um com playlists e capa.
+- **Longo 1 pronto, não enviado:** `VIDEOS FINAIS/Longos/Longo 01 - A criação do mundo segundo os iorubás.mp4` (17:43, 16:9, Libras no canto, legenda gravada, -14 LUFS) + `.srt`, `- capitulos.txt`, `- descricao.txt`; capa `Longos/capas/longo01_capa_a.jpg` (b e c de reserva). Montagem: `pipeline_anime80/montar_longo01.py`; descrição: `ferramentas/publicacao/descricao_longo01.py`. Job de envio: `VIDEOS FINAIS/_jobs_longo.json` (26/12 16h, público).
+- **Dúvidas 07 e 08 prontas, não enviadas:** `VIDEOS FINAIS/Dúvidas/` (+ `capas/`), scripts `pipeline_anime80/d07.py` e `d08.py`, capas por `gen_capas_duvidas.py`. Job: `VIDEOS FINAIS/_jobs_duvidas.json` (29/12 e 31/12 10h). Na D08, 2 imagens (B5 e B6) usam substitutas porque os créditos da ElevenLabs acabaram; prompts em `docs/fila_imagens.json` (ids 432 e 433). Glosas de Libras são rascunho.
+- **Bloqueios:** limite de 10 envios por dia (o Longo 1 bateu no limite em 19/12; a "verificação única" que tira o limite é do dono). Fixar comentário e "Vídeo relacionado" pedem o documento de identidade, que está em análise (~24 h).
+- **Falta:** enviar Longo 1 (com o `.srt` como legenda), D07, D08 e Ep. 41–55 (10 por dia); depois a 2ª linha nos comentários fixados dos Ep. pares 02–22 com o link do longo, o layout da página do canal, fixar comentários e o vídeo relacionado.
+- Mudanças no pipeline: `render_ep.py` aceita `dNN` e `NOLIBRAS`; `animelib.py` aceita `NOCARD`; `remontar_short.py` remonta um Short no formato novo. Originais dos Shorts remontados em `_render_tmp/originais_2026-12-19`.
+## Limpeza de vídeos publicados, 20/12/2026
+
+- **Apagados do PC:** os 30 vídeos já publicados (Ep. 01 a 30 de `VIDEOS FINAIS/A Criação` e `VIDEOS FINAIS/Origens`; no ar no YouTube até 09/12 e no TikTok até 11/12). 4,03 GB liberados (C: de 68,6 para 72,6 GB livres).
+- **Onde ficaram:** Google Drive, pasta **"Contos Ancestrais - vídeos publicados"** no Meu Drive (https://drive.google.com/drive/folders/1yv6Lj0uBH-XYQmFI111fB_0UBYnXj_QL). Cada cópia foi conferida byte a byte pelo tamanho antes de apagar o arquivo local.
+- **Por que a cópia:** as cópias que já existiam no Drive eram só o backup do computador ("Meu laptop", Drive para computador). Apagar no PC tira o arquivo desse backup também, então elas não contavam como segunda cópia. A pasta nova no Meu Drive é independente do PC.
+- **Ficaram no PC (não publicados ou só agendados):** Ep. 31 a 55, Longo 01, Dúvidas 07 e 08. Saem quando forem publicados, pelo mesmo método (copiar do backup para a pasta do Meu Drive, conferir tamanho, apagar local).
+- **Não tocados, candidatos a próxima limpeza (pedir OK):** `_render_tmp/longo01/vert` (12 cópias verticais dos Ep. 01–22, ~1,6 GB), `_render_tmp/originais_2026-12-19` (originais antes da remontagem dos Ep. 31–52, ~2,7 GB), `_render_tmp/ep53/seg*.mp4` (~0,6 GB), `videos/` (versões provisórias antigas dos Ep. 1–5, ~0,7 GB).
